@@ -112,7 +112,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 ## Ruby
 * **[Cross-browser ruby annotations using CSS](http://www.useragentman.com/blog/2010/10/29/cross-browser-html5-ruby-annotations-using-css/)** by Zoltan Du Lac
-* None yet! Though here's some **[[basic CSS fallback |http://sideshowbarker.net/2009/11/13/html5-ruby/#comment-3388]]**
+* Here’s a **[[basic CSS fallback |http://sideshowbarker.net/2009/11/13/html5-ruby/#comment-3388]]**
 
 ## Support for `<details>` and `<summary>`
 * **[[<details> fallback via jQuery|http://mathiasbynens.be/notes/html5-details-jquery]]** by Mathias Bynens
