@@ -68,7 +68,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[webforms2|http://code.google.com/p/webforms2/]]** by weston ruter
 * **[[h5Validate|http://ericleads.com/h5validate/]]** by Eric Hamilton
 * **[[html5 forms |http://dl.dropbox.com/u/598365/html5forms/html5forms.html]]** by diego perini
-* **[[html5widgets |http://www.useragentman.com/blog/2010/07/27/cross-browser-html5-forms-using-modernizr-webforms2-and-html5widgets/]]** by zoltan hawryluk
+* **[[html5widgets |http://www.useragentman.com/blog/2010/07/27/cross-browser-html5-forms-using-modernizr-webforms2-and-html5widgets/]]** by Zoltan Hawryluk
   * uses webforms2 a few other battle-tested scripts for datepicker and colorpicker.
 * **[[H5F |http://github.com/ryanseddon/H5F]]** by ryan seddon
 * **[[jquery html5 placeholder |http://github.com/miketaylr/jQuery-html5-placeholder]]** by miketaylr
@@ -111,7 +111,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 
 ## Ruby
-* **[Cross-browser ruby annotations using CSS](http://www.useragentman.com/blog/2010/10/29/cross-browser-html5-ruby-annotations-using-css/)** by Zoltan Du Lac
+* **[Cross-browser ruby annotations using CSS](http://www.useragentman.com/blog/2010/10/29/cross-browser-html5-ruby-annotations-using-css/)** by Zoltan Hawryluk
 * Here’s a **[[basic CSS fallback |http://sideshowbarker.net/2009/11/13/html5-ruby/#comment-3388]]**
 
 ## Support for `<details>` and `<summary>`
