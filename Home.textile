@@ -1,1 +1,5 @@
 Welcome to the Modernizr wiki!
+
+
+from miktaylor:
+I've thrown together a demo page for most everything shiny and new at http://miketaylr.com/pres/html5/forms2.html, including autofocus. Might be helpful for testing.
