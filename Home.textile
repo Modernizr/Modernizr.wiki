@@ -48,5 +48,8 @@ pre. supportsCaller = (function(undefined) { function test() { return test.calle
 "file api test":http://github.com/IPGlider/Modernizr/commit/86e757bc3a42b787f79889ed4cf36f5eb4718b85
 "elem.dataset test":http://pastie.org/1098083 from phiggins/dojo
 
+html5forms
+ - http://dl.dropbox.com/u/598365/html5forms/html5forms.html by diego
+ - html5widgets by zoltan
 
 lots of other small modernizr tests already in the issue tracker.
