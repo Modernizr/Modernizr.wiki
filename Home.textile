@@ -1,6 +1,11 @@
 Modernizr - JavaScript toolkit allowing you to use CSS3 & HTML5 while maintaining control over unsupported browsers 
 (thx @songvang)
 
+
+test page from lucideer: 
+http://xn--pn-hpab76l1aa8w.lucideer.com/Modernizr
+
+
 for testing inputs http://miketaylr.com/pres/html5/forms2.html
 
 *good for tests outside of modernizr core:*
