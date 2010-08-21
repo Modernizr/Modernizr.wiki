@@ -26,3 +26,5 @@ Modernizr.addTest('textshadow',function(){
 Modernizr.addTest('ie8compat',function(){
     return !window.addEventListener && document.documentMode && document.documentMode == 7;
 });
+
+tests for boxshadow inset and spread: http://pastie.org/967149
