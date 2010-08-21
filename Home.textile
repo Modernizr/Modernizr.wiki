@@ -43,3 +43,5 @@ webkitDisplayingFullscreen: false
 webkitSupportsFullscreen: true
 
 Function.caller `supportsCaller = (function(undefined) { function test() { return test.caller !== undefined } return test() })()`
+
+http://pastie.org/1068045 modernizr lite. prefix testing 
