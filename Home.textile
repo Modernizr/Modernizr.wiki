@@ -41,3 +41,5 @@ http://pastie.org/1034786  min-device-pixel-ratio media query
 fullscreen video support.. 
 webkitDisplayingFullscreen: false
 webkitSupportsFullscreen: true
+
+Function.caller `supportsCaller = (function(undefined) { function test() { return test.caller !== undefined } return test() })()`
