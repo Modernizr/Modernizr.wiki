@@ -3,45 +3,48 @@ Modernizr - a JavaScript library allowing you to use CSS3 & HTML5 while maintain
 
 
 test page from lucideer: 
-http://stuff.lucideer.com/Modernizr
-
-
-for testing inputs http://miketaylr.com/pres/html5/forms2.html
+"http://stuff.lucideer.com/Modernizr":http://stuff.lucideer.com/Modernizr 
 
 *good for tests outside of modernizr core:*
-webgl
-ie8 compat mode http://github.com/Modernizr/Modernizr/issues#issue/46
-font smoothing
-enhancejs stuff
-mp3 play detection via data uri http://gist.github.com/253174 
+* webgl
+* ie8 compat mode "http://github.com/Modernizr/Modernizr/issues#issue/46":http://github.com/Modernizr/Modernizr/issues#issue/46 
+* font smoothing
+* enhancejs stuff
+* mp3 play detection via data uri "http://gist.github.com/253174":http://gist.github.com/253174  
 
 
 
 
-Modernizr.addTest('textshadow',function(){ 
+pre. Modernizr.addTest('textshadow',function(){ 
     return document.createElement('div').style.textShadow === '';
 })
 
 
-Modernizr.addTest('ie8compat',function(){
+pre. Modernizr.addTest('ie8compat',function(){
     return !window.addEventListener && document.documentMode && document.documentMode == 7;
 });
 
-tests for boxshadow inset and spread: http://pastie.org/967149
+tests for boxshadow inset and spread: "http://pastie.org/967149":http://pastie.org/967149 
 
 
-var hasStrictMode = (function(){ "use strict"; return !this; })(); // via kangax
+pre. var hasStrictMode = (function(){ "use strict"; return !this; })(); // via kangax
 
 
-http://gist.github.com/441842 :target selector support (and all other selectors)
+"http://gist.github.com/441842":http://gist.github.com/441842  :target selector support (and all other selectors)
 
 
-http://pastie.org/1034786  min-device-pixel-ratio media query
+"http://pastie.org/1034786":http://pastie.org/1034786   min-device-pixel-ratio media query
 
 fullscreen video support.. 
 webkitDisplayingFullscreen: false
 webkitSupportsFullscreen: true
+mozilla appears to have nothing like this exposed.
 
-Function.caller `supportsCaller = (function(undefined) { function test() { return test.caller !== undefined } return test() })()`
+Function.caller
 
-http://pastie.org/1068045 modernizr lite. prefix testing 
+pre. supportsCaller = (function(undefined) { function test() { return test.caller !== undefined } return test() })()`
+
+"http://pastie.org/1068045":http://pastie.org/1068045  modernizr lite. prefix testing  -- similar lite version done here "http://github.com/Modernizr/Modernizr/issues#issue/89":http://github.com/Modernizr/Modernizr/issues#issue/89
+
+
+lots of other small modernizr tests already in the issue tracker.
