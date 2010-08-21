@@ -10,6 +10,6 @@ for testing inputs http://miketaylr.com/pres/html5/forms2.html
 
 *good for tests outside of modernizr core:*
 webgl
-ie8 compat mode
+ie8 compat mode http://github.com/Modernizr/Modernizr/issues#issue/46
 font smoothing
 enhancejs stuff
