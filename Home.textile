@@ -1,4 +1,4 @@
-Modernizr - JavaScript toolkit allowing you to use CSS3 & HTML5 while maintaining control over unsupported browsers 
+Modernizr - a JavaScript library allowing you to use CSS3 & HTML5 while maintaining control over unsupported browsers 
 (thx @songvang)
 
 
