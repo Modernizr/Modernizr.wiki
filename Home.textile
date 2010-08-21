@@ -21,3 +21,8 @@ mp3 play detection via data uri http://gist.github.com/253174
 Modernizr.addTest('textshadow',function(){ 
     return document.createElement('div').style.textShadow === '';
 })
+
+
+Modernizr.addTest('ie8compat',function(){
+    return !window.addEventListener && document.documentMode && document.documentMode == 7;
+});
