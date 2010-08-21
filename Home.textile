@@ -37,3 +37,7 @@ http://gist.github.com/441842 :target selector support (and all other selectors)
 
 
 http://pastie.org/1034786  min-device-pixel-ratio media query
+
+fullscreen video support.. 
+webkitDisplayingFullscreen: false
+webkitSupportsFullscreen: true
