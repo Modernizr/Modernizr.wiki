@@ -53,3 +53,4 @@ html5forms
  - html5widgets by zoltan
 
 lots of other small modernizr tests already in the issue tracker.
+and tests at: http://diveintohtml5.org/peeks-pokes-and-pointers.html and mark's main detection page.
