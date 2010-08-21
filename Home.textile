@@ -28,3 +28,6 @@ Modernizr.addTest('ie8compat',function(){
 });
 
 tests for boxshadow inset and spread: http://pastie.org/967149
+
+
+var hasStrictMode = (function(){ "use strict"; return !this; })(); // via kangax
