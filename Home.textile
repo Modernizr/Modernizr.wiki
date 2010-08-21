@@ -1,5 +1,7 @@
-Welcome to the Modernizr wiki!
+for testing inputs http://miketaylr.com/pres/html5/forms2.html
 
-
-from miktaylor:
-I've thrown together a demo page for most everything shiny and new at http://miketaylr.com/pres/html5/forms2.html, including autofocus. Might be helpful for testing.
+*good for tests outside of modernizr core:*
+webgl
+ie8 compat mode
+font smoothing
+enhancejs stuff
