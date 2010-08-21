@@ -31,3 +31,6 @@ tests for boxshadow inset and spread: http://pastie.org/967149
 
 
 var hasStrictMode = (function(){ "use strict"; return !this; })(); // via kangax
+
+
+http://gist.github.com/441842 :target selector support (and all other selectors)
