@@ -46,5 +46,7 @@ pre. supportsCaller = (function(undefined) { function test() { return test.calle
 
 "http://pastie.org/1068045":http://pastie.org/1068045  modernizr lite. prefix testing  -- similar lite version done here "http://github.com/Modernizr/Modernizr/issues#issue/89":http://github.com/Modernizr/Modernizr/issues#issue/89
 "file api test":http://github.com/IPGlider/Modernizr/commit/86e757bc3a42b787f79889ed4cf36f5eb4718b85
+"elem.dataset test":http://pastie.org/1098083 from phiggins/dojo
+
 
 lots of other small modernizr tests already in the issue tracker.
