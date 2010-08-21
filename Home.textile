@@ -3,7 +3,7 @@ Modernizr - JavaScript toolkit allowing you to use CSS3 & HTML5 while maintainin
 
 
 test page from lucideer: 
-http://xn--pn-hpab76l1aa8w.lucideer.com/Modernizr
+http://stuff.lucideer.com/Modernizr
 
 
 for testing inputs http://miketaylr.com/pres/html5/forms2.html
