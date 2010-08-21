@@ -13,3 +13,4 @@ webgl
 ie8 compat mode http://github.com/Modernizr/Modernizr/issues#issue/46
 font smoothing
 enhancejs stuff
+mp3 play detection via data uri http://gist.github.com/253174 
