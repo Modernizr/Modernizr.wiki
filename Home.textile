@@ -15,7 +15,9 @@ test page from lucideer:
 * enhancejs stuff
 * mp3 play detection via data uri "http://gist.github.com/253174":http://gist.github.com/253174  
 
-
+pre. Modernizr.addTest('orientation',function(){ 
+    return 'ondeviceorientation' in window;
+})
 
 
 pre. Modernizr.addTest('textshadow',function(){ 
@@ -50,6 +52,7 @@ pre. supportsCaller = (function(undefined) { function test() { return test.calle
 "http://pastie.org/1068045":http://pastie.org/1068045  modernizr lite. prefix testing  -- similar lite version done here "http://github.com/Modernizr/Modernizr/issues#issue/89":http://github.com/Modernizr/Modernizr/issues#issue/89
 "file api test":http://github.com/IPGlider/Modernizr/commit/86e757bc3a42b787f79889ed4cf36f5eb4718b85
 "elem.dataset test":http://pastie.org/1098083 from phiggins/dojo
+
 
 html5forms
  - http://dl.dropbox.com/u/598365/html5forms/html5forms.html by diego
