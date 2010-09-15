@@ -1,6 +1,9 @@
 Modernizr - a JavaScript library allowing you to use CSS3 & HTML5 while maintaining control over unsupported browsers 
 (thx @songvang)
 
+
+[[Shims and fallbacks]]
+
 Modernizr is used by
 * http://polymaps.org/
 * http://www.useragentman.com/blog/2010/07/27/cross-browser-html5-forms-using-modernizr-webforms2-and-html5widgets/
