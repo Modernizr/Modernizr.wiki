@@ -1,8 +1,3 @@
-places to pull from for now:
-
-* [[http://www.html5patch.org/]]
-* [[http://code.google.com/p/html5-shims/wiki/LinksandResources]]
-* [[http://www.delicious.com/paul.irish/html5]]
 
 basically want.. for all (yes, all) html5 features:  
 
@@ -21,16 +16,23 @@ basically want.. for all (yes, all) html5 features:
 * canvas-text [[http://code.google.com/p/canvas-text/]] *only neccessary for canvastext in IE, really*
 
 ### web storage
-* realStorage [[http://code.google.com/p/realstorage/]] *doesnt use html5 api*
 * sessionstorage [[http://code.google.com/p/sessionstorage/]]
 * ssw [[http://github.com/molily/javascript-client-side-session-storage]] *doesnt use html5 api*
-
+* storage polyfill [[http://gist.github.com/350433]]
+* lawnchair [[http://blog.westcoastlogic.com/lawnchair/]] *doesnt use html5 api*
+* jStorage [[http://www.jstorage.info/]] *doesnt use html5 api*
+* realStorage [[http://code.google.com/p/realstorage/]] *doesnt use html5 api*
 
 ### sectioning elements
 * html5shim [[http://code.google.com/p/html5shim]] 
 
 ### video
+* mediaelement.js [[http://mediaelementjs.com/]]
+  * custom swf player. consistent UI across browsers and flash
 * html5media [[http://github.com/etianen/html5media]] *uses flowplayer swf for fallback*
+
+#### video timed track (subtitles)
+* videosub [[http://www.storiesinflight.com/js_videosub/]]
 
 ### web sql database
 * clientdb.js [[http://bitbucket.org/malde/bespin-malde/src/16664c5e59e4/frontend/js/db/clientdb.js]] *requires gears. non-html5 api*
@@ -48,12 +50,35 @@ basically want.. for all (yes, all) html5 features:
 
 ### websockets
 * web-socket-js [[http://github.com/gimite/web-socket-js/]]
+* atmosphere jquery plugin [[http://jfarcand.wordpress.com/2010/06/15/using-atmospheres-jquery-plug-in-to-build-applicationsupporting-both-websocket-and-comet/]]
+  * fallback to comet long-polling
 
-## application cache
+### geolocation
+* geolocation shim 
+* geo-location-javascript [[http://code.google.com/p/geo-location-javascript/]]
+  * nonstandard blackberry and webos tricks
+
+### application cache
 * html5-gears [[http://code.google.com/p/html5-gears/]]
+
+### css3 selectors
+* selectivizr [[http://selectivizr.com/]]
+  * ie6-8 support
+
+### css3 styles
+* css3pie [[http://css3pie.com/]]
+  * supports: border-radius, box-shadow, multiple backgrounds, basic linear gradients
 
 ### everything. :)
 * google chrome frame [[http://code.google.com/chrome/chromeframe/]]
+
+
+
+these were sourced from
+
+* [[http://www.html5patch.org/]]
+* [[http://code.google.com/p/html5-shims/wiki/LinksandResources]]
+* [[http://www.delicious.com/paul.irish/html5]]
 
 
 
