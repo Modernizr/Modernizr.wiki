@@ -1,4 +1,3 @@
-
 basically want.. for all (yes, all) html5 features:  
 
 * Fallback name
@@ -54,9 +53,9 @@ basically want.. for all (yes, all) html5 features:
   * fallback to comet long-polling
 
 ### geolocation
-* geolocation shim 
+* geolocation shim [[http://gist.github.com/366184]]
 * geo-location-javascript [[http://code.google.com/p/geo-location-javascript/]]
-  * nonstandard blackberry and webos tricks
+  * mobile-centric: nonstandard blackberry and webos tricks
 
 ### application cache
 * html5-gears [[http://code.google.com/p/html5-gears/]]
