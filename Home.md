@@ -57,6 +57,8 @@ tests for boxshadow inset and spread: [[http://pastie.org/967149]]
 
 [[elem.dataset test |http://pastie.org/1098083 from phiggins/dojo]]
 
+[[position:fixed|http://gist.github.com/581786]]
+
 
 html5forms
  - http://dl.dropbox.com/u/598365/html5forms/html5forms.html by diego
