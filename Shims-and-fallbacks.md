@@ -23,6 +23,9 @@ The general idea is that: we, as developers, should be able to develop with the 
 
 ### sectioning elements
 * html5shim [[http://code.google.com/p/html5shim]] 
+  * remy sharp, jon neal & community. enables for print use, as well.
+* innerShiv [[http://jdbartlett.github.com/innershiv/]]
+  * joe bartlett, enables elements for innerhtml use
 
 ### video
 * mediaelement.js [[http://mediaelementjs.com/]]
