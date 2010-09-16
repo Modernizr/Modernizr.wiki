@@ -42,6 +42,15 @@ basically want.. for all (yes, all) html5 features:
 * diego perini's forms [[http://dl.dropbox.com/u/598365/html5forms/html5forms.html]]
 * zoltan's html5widgets [[http://www.useragentman.com/blog/2010/07/27/cross-browser-html5-forms-using-modernizr-webforms2-and-html5widgets/]]
 
+### webworkers
+* fakeworker [[http://code.google.com/p/fakeworker-js/]]
+* web worker api shim [[http://html5-shims.googlecode.com/svn/trunk/demo/workers.html]]
+
+### websockets
+* web-socket-js [[http://github.com/gimite/web-socket-js/]]
+
+## application cache
+* html5-gears [[http://code.google.com/p/html5-gears/]]
 
 ### everything. :)
 * google chrome frame [[http://code.google.com/chrome/chromeframe/]]
