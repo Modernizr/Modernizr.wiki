@@ -71,7 +71,9 @@ The general idea is that: we, as developers, should be able to develop with the 
 * google chrome frame [[http://code.google.com/chrome/chromeframe/]]
 
 
-General template.. for all (yes, all) html5 features:  
+## page maintenence
+
+#### General template.. for all (yes, all) html5 features:  
 
     ### feature name
     * name of script [[link to script]]
@@ -80,7 +82,7 @@ General template.. for all (yes, all) html5 features:
 
 
 
-many of these were sourced from
+## many of these were sourced from
 
 * [[http://www.html5patch.org/]]
 * [[http://code.google.com/p/html5-shims/wiki/LinksandResources]]
