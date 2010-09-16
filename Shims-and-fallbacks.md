@@ -1,9 +1,8 @@
-basically want.. for all (yes, all) html5 features:  
+So here we're collecting all the shims, fallbacks, and polyfills in order to supplant html5 functionality in browsers that don't natively support them.
 
-* Fallback name
-* author
-* jquery/dojo/plain javascript based
-* associated feature detection.
+The general idea is that: we, as developers, should be able to develop with the HTML5 apis, and scripts can create the methods and objects that should exist. Developing in this future-proof way means as users upgrade, your code doesn't have to change but users will move to the better, native experience cleanly.
+
+## ... and here we go!
 
 ### svg 
 * svgweb: [[http://code.google.com/p/svgweb/]]
@@ -72,8 +71,16 @@ basically want.. for all (yes, all) html5 features:
 * google chrome frame [[http://code.google.com/chrome/chromeframe/]]
 
 
+General template.. for all (yes, all) html5 features:  
 
-these were sourced from
+    ### feature name
+    * name of script [[link to script]]
+      * author, relevant notes, jquery/dojo dependency?
+    **associated feature detection**
+
+
+
+many of these were sourced from
 
 * [[http://www.html5patch.org/]]
 * [[http://code.google.com/p/html5-shims/wiki/LinksandResources]]
