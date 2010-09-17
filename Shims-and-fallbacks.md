@@ -29,6 +29,10 @@ The general idea is that: we, as developers, should be able to develop with the 
 * jStorage [[http://www.jstorage.info/]] *doesnt use html5 api*
 * realStorage [[http://code.google.com/p/realstorage/]] *doesnt use html5 api*
 
+### Ruby
+* Ruby inline-table CSS fallback [[http://sideshowbarker.net/2009/11/13/html5-ruby/#comment-3388]]
+  * May not work in Chrome
+
 ### sectioning elements
 * html5shim [[http://code.google.com/p/html5shim]] 
   * remy sharp, jon neal & community. enables for print use, as well.
