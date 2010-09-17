@@ -67,8 +67,9 @@ The general idea is that: we, as developers, should be able to develop with the 
 * fakeworker [[http://code.google.com/p/fakeworker-js/]]
 * web worker api shim [[http://html5-shims.googlecode.com/svn/trunk/demo/workers.html]]
 
-### websockets
+### websockets, CORS (Cross Origin Resource Sharing)
 * web-socket-js [[http://github.com/gimite/web-socket-js/]]
+  * supports CORS fallback
 * atmosphere jquery plugin [[http://jfarcand.wordpress.com/2010/06/15/using-atmospheres-jquery-plug-in-to-build-applicationsupporting-both-websocket-and-comet/]]
   * fallback to comet long-polling
 
