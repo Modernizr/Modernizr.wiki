@@ -14,7 +14,7 @@ The general idea is that: we, as developers, should be able to develop with the 
 * canvas-text [[http://code.google.com/p/canvas-text/]] *only neccessary for canvastext in IE, really*
 
 ### hashchanged / AJAX session history
-* Ben Alman's jQuery hashchanged plugin [[http://benalman.com/projects/jquery-hashchange-plugin/]]
+* Ben Alman's hashchange jQuery plugin [[http://benalman.com/projects/jquery-hashchange-plugin/]]
 
 ### web storage
 * sessionstorage [[http://code.google.com/p/sessionstorage/]]
