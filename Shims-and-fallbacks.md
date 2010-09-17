@@ -48,6 +48,9 @@ The general idea is that: we, as developers, should be able to develop with the 
 * diego perini's forms [[http://dl.dropbox.com/u/598365/html5forms/html5forms.html]]
 * zoltan's html5widgets [[http://www.useragentman.com/blog/2010/07/27/cross-browser-html5-forms-using-modernizr-webforms2-and-html5widgets/]]
 
+### WebGL
+* WebGL Specification (work in progress) [[https://cvs.khronos.org/svn/repos/registry/trunk/public/webgl/doc/spec/WebGL-spec.html]]
+
 ### webworkers
 * fakeworker [[http://code.google.com/p/fakeworker-js/]]
 * web worker api shim [[http://html5-shims.googlecode.com/svn/trunk/demo/workers.html]]
