@@ -21,6 +21,9 @@ The general idea is that: we, as developers, should be able to develop with the 
 ### hashchanged / AJAX session history
 * Ben Alman's hashchange jQuery plugin [[http://benalman.com/projects/jquery-hashchange-plugin/]]
 
+### history.pushState, history.replaceState, window.onpopstate
+* Fortes's history.js http://github.com/fortes/history.js/
+
 ### web storage
 * sessionstorage [[http://code.google.com/p/sessionstorage/]]
 * ssw [[http://github.com/molily/javascript-client-side-session-storage]] *doesnt use html5 api*
