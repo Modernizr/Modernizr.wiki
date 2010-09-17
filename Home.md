@@ -59,6 +59,8 @@ tests for boxshadow inset and spread: [[http://pastie.org/967149]]
 
 [[position:fixed|http://gist.github.com/581786]]
 
+[[background-clip: text|http://github.com/Modernizr/Modernizr/issues#issue/89/comment/289104]]
+
 
 html5forms
  - http://dl.dropbox.com/u/598365/html5forms/html5forms.html by diego
