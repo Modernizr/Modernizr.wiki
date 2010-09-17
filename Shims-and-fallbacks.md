@@ -42,6 +42,10 @@ The general idea is that: we, as developers, should be able to develop with the 
 * innerShiv [[http://jdbartlett.github.com/innershiv/]]
   * joe bartlett, enables elements for innerhtml use
 
+### UndoManager
+* Specification [[http://dev.w3.org/html5/spec-author-view/dnd.html#the-undomanager-interface]]
+
+
 ### video
 * mediaelement.js [[http://mediaelementjs.com/]]
   * custom swf player. consistent UI across browsers and flash
