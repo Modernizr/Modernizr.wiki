@@ -22,7 +22,7 @@ The general idea is that: we, as developers, should be able to develop with the 
 * Ben Alman's hashchange jQuery plugin [[http://benalman.com/projects/jquery-hashchange-plugin/]]
 
 ### history.pushState, history.replaceState, window.onpopstate
-* Fortes's history.js http://github.com/fortes/history.js/
+* Fortes's history.js [[http://github.com/fortes/history.js/]]
 
 ### web storage
 * sessionstorage [[http://code.google.com/p/sessionstorage/]]
