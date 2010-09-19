@@ -18,11 +18,6 @@ The general idea is that: we, as developers, should be able to develop with the 
 * silverlight bridge [[http://blogs.msdn.com/b/delay/archive/2009/08/24/using-one-platform-to-build-another-html-5-s-canvas-tag-implemented-using-silverlight.aspx]] [[demo page|http://paulirish.com/work/canvasShims/]]
 * canvas-text [[http://code.google.com/p/canvas-text/]] *only neccessary for canvastext in IE, really*
 
-### hashchanged / AJAX session history
-* Ben Alman's hashchange jQuery plugin [[http://benalman.com/projects/jquery-hashchange-plugin/]]
-
-### history.pushState, history.replaceState, window.onpopstate
-* Fortes's history.js [[http://github.com/fortes/history.js/]]
 
 ### web storage
 * sessionstorage [[http://code.google.com/p/sessionstorage/]]
@@ -43,7 +38,7 @@ The general idea is that: we, as developers, should be able to develop with the 
   * joe bartlett, enables elements for innerhtml use
 
 ### UndoManager
-* Specification [[http://dev.w3.org/html5/spec-author-view/dnd.html#the-undomanager-interface]]
+* None yet! [[Specification|http://dev.w3.org/html5/spec-author-view/dnd.html#the-undomanager-interface]]
 
 
 ### video
@@ -85,6 +80,15 @@ The general idea is that: we, as developers, should be able to develop with the 
 ### application cache
 * html5-gears [[http://code.google.com/p/html5-gears/]]
 
+### hashchange / AJAX session history
+* Ben Alman's hashchange jQuery plugin [[http://benalman.com/projects/jquery-hashchange-plugin/]]
+
+### history.pushState, history.replaceState, window.onpopstate
+* Fortes's history.js [[http://github.com/fortes/history.js/]] *maybe?*
+
+### drag n drop
+* none!
+
 ### css3 selectors
 * selectivizr [[http://selectivizr.com/]]
   * ie6-8 support
@@ -92,6 +96,8 @@ The general idea is that: we, as developers, should be able to develop with the 
 ### css3 styles
 * css3pie [[http://css3pie.com/]]
   * supports: border-radius, box-shadow, multiple backgrounds, basic linear gradients
+
+
 
 ### everything. :)
 * google chrome frame [[http://code.google.com/chrome/chromeframe/]]
