@@ -13,6 +13,8 @@ The general idea is that: we, as developers, should be able to develop with the 
 * silverlight bridge [[http://blogs.msdn.com/b/delay/archive/2009/08/24/using-one-platform-to-build-another-html-5-s-canvas-tag-implemented-using-silverlight.aspx]] [[demo page|http://paulirish.com/work/canvasShims/]]
 * canvas-text [[http://code.google.com/p/canvas-text/]] *only neccessary for canvastext in IE, really*
 
+### EventSource
+* jQuery.EventSource [[http://github.com/rwldrn/jquery.eventsource]]
 
 ### web storage
 * sessionstorage [[http://code.google.com/p/sessionstorage/]]
