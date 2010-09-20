@@ -8,6 +8,9 @@ The general idea is that: we, as developers, should be able to develop with the 
 * svgweb: [[http://code.google.com/p/svgweb/]]
 * raphael: [[http://raphaeljs.com/]]
 
+### svg smil
+* fakesmil: [[http://leunen.d.free.fr/fakesmile/]]
+
 ### canvas
 * excanvas [[http://code.google.com/p/explorercanvas/]]
 * silverlight bridge [[http://blogs.msdn.com/b/delay/archive/2009/08/24/using-one-platform-to-build-another-html-5-s-canvas-tag-implemented-using-silverlight.aspx]] [[demo page|http://paulirish.com/work/canvasShims/]]
