@@ -99,7 +99,7 @@ The general idea is that: we, as developers, should be able to develop with the 
 
 ## UndoManager
 * None yet! [[w3c Specification|http://dev.w3.org/html5/spec-author-view/dnd.html#the-undomanager-interface]]
-
+* Michael Behan is working on a [[proof of concept for undoManager|http://pastie.org/1165455]]
 
 ## WebGL
 * no fallback yet, obviously... [[WebGL Spec  |https://cvs.khronos.org/svn/repos/registry/trunk/public/webgl/doc/spec/WebGL-spec.html]]
