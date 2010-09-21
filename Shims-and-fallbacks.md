@@ -25,9 +25,6 @@ The general idea is that: we, as developers, should be able to develop with the 
 * **[[jStorage |http://www.jstorage.info/]]**  *doesnt use html5 api*
 * **[[realStorage |http://code.google.com/p/realstorage/]]**  *doesnt use html5 api*
 
-### Ruby
-* **[[Ruby inline-table CSS fallback |http://sideshowbarker.net/2009/11/13/html5-ruby/#comment-3388]]**
-  * May not work in Chrome
 
 ### sectioning elements
 * **[[html5shim |http://code.google.com/p/html5shim]]** by remy sharp, jon neal & community
@@ -86,6 +83,11 @@ The general idea is that: we, as developers, should be able to develop with the 
 
 ### EventSource
 * **[[jQuery.EventSource |http://github.com/rwldrn/jquery.eventsource]]** by rick waldron
+
+
+### Ruby
+* None yet! Though here's some **[[basic CSS fallback |http://sideshowbarker.net/2009/11/13/html5-ruby/#comment-3388]]**
+
 
 ### Support for `<output>`, `<progress>`, `<meter>`, `<details>` and `<summary>`, `<menu>`, `<command>`, `<datalist>`, `<keygen>` elements..
 * none yet!
