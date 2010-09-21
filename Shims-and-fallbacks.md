@@ -2,22 +2,22 @@ So here we're collecting all the shims, fallbacks, and polyfills in order to sup
 
 The general idea is that: we, as developers, should be able to develop with the HTML5 apis, and scripts can create the methods and objects that should exist. Developing in this future-proof way means as users upgrade, your code doesn't have to change but users will move to the better, native experience cleanly.
 
-## ... and here we go!
+# The All-In-One Entirely-Not-Alphabetical No-Bullshit Guide to HTML5 Fallbacks
 
-### svg 
+## svg 
 * **[[svgweb |http://code.google.com/p/svgweb/]]** by brad neuberg & others
 * **[[raphael |http://raphaeljs.com/]]** by dmitry baranovsky
 
-### svg smil
+## svg smil
 * **[[fakesmil |http://leunen.d.free.fr/fakesmile/]]**
 
-### canvas
+## canvas
 * **[[excanvas |http://code.google.com/p/explorercanvas/]]** by google, erik arvidsson
 * **[[silverlight bridge |http://blogs.msdn.com/b/delay/archive/2009/08/24/using-one-platform-to-build-another-html-5-s-canvas-tag-implemented-using-silverlight.aspx]]**
   * [[demo page|http://paulirish.com/work/canvasShims/]]
 * **[[canvas-text |http://code.google.com/p/canvas-text/]]** *only necessary for canvastext in IE, really*
 
-### web storage
+## web storage
 * **[[storage polyfill |http://gist.github.com/350433]]** by remy sharp
 * **[[sessionstorage |http://code.google.com/p/sessionstorage/]]** by andrea giammarchi 
 * **[[ssw |http://github.com/molily/javascript-client-side-session-storage]]**   *doesnt use html5 api*
@@ -26,7 +26,7 @@ The general idea is that: we, as developers, should be able to develop with the 
 * **[[realStorage |http://code.google.com/p/realstorage/]]**  *doesnt use html5 api*
 
 
-### sectioning elements
+## sectioning elements
 * **[[html5shim |http://code.google.com/p/html5shim]]** by remy sharp, jon neal & community
   * enables for print use, as well.
 * **[[innerShiv |http://jdbartlett.github.com/innershiv/]]** by joe bartlett
@@ -34,32 +34,32 @@ The general idea is that: we, as developers, should be able to develop with the 
 
 
 
-### video
+## video
 * **[[mediaelement.js |http://mediaelementjs.com/]]** by john dyer
   * custom swf player. consistent UI across browsers and flash
 * **[[html5media |http://github.com/etianen/html5media]]** 
   * *uses flowplayer swf for fallback*
 
-#### video timed track (subtitles)
+### video timed track (subtitles)
 * **[[videosub |http://www.storiesinflight.com/js_videosub/]]**
 
-### web sql database
+## web sql database
 * **[[clientdb.js |http://bitbucket.org/malde/bespin-malde/src/16664c5e59e4/frontend/js/db/clientdb.js]]**   *requires gears. non-html5 api*
 * **[[webstorageportabilitylayer |http://code.google.com/p/webstorageportabilitylayer/]]** *requires gears. non-html5 api*
 * **[[SQLjs |http://code.google.com/p/sqljs/]]** *requires gears. non-html5 api*
 
-### webforms
+## webforms
 * **[[webforms2|http://code.google.com/p/webforms2/]]** by weston ruter
 * **[[html5 forms |http://dl.dropbox.com/u/598365/html5forms/html5forms.html]]** by diego perini
 * **[[html5widgets |http://www.useragentman.com/blog/2010/07/27/cross-browser-html5-forms-using-modernizr-webforms2-and-html5widgets/]]** by zoltan hawryluk
 
-### webworkers
+## webworkers
 * *(personally i can't think of a good reason to use fake workers.. just sayin')*
 * **[[fakeworker |http://code.google.com/p/fakeworker-js/]]**
 * **[[web worker api shim |http://html5-shims.googlecode.com/svn/trunk/demo/workers.html]]**
 
 
-### websockets
+## websockets
 * **[[socket.io | http://socket.io/]]** by guillermo rauch
   * abstracts API and adds features
 * **[[web-socket-js |http://github.com/gimite/web-socket-js/]]**
@@ -67,66 +67,65 @@ The general idea is that: we, as developers, should be able to develop with the 
 * **[[atmosphere jquery plugin |http://jfarcand.wordpress.com/2010/06/15/using-atmospheres-jquery-plug-in-to-build-applicationsupporting-both-websocket-and-comet/]]**
   * fallback to comet long-polling
 
-### geolocation
+## geolocation
 * **[[geolocation shim |http://gist.github.com/366184]]** by paul irish
 * **[[geo-location-javascript |http://code.google.com/p/geo-location-javascript/]]**
   * mobile-centric: non-standard blackberry and webos tricks
 
-### application cache
+## application cache
 * **[[html5-gears |http://code.google.com/p/html5-gears/]]** by brad neuberg
 
-### hashchange / AJAX session history
+## hashchange / AJAX session history
 * **[[hashchange jQuery event |http://benalman.com/projects/jquery-hashchange-plugin/]]** by ben alman
 
-### history.pushState, history.replaceState, window.onpopstate
+## history.pushState, history.replaceState, window.onpopstate
 * **[[Fortes's history.js |http://github.com/fortes/history.js/]]** *maybe?*
 
-### EventSource
+## EventSource
 * **[[jQuery.EventSource |http://github.com/rwldrn/jquery.eventsource]]** by rick waldron
 
 
-### Ruby
+## Ruby
 * None yet! Though here's some **[[basic CSS fallback |http://sideshowbarker.net/2009/11/13/html5-ruby/#comment-3388]]**
 
 
-### Support for `<output>`, `<progress>`, `<meter>`, `<details>` and `<summary>`, `<menu>`, `<command>`, `<datalist>`, `<keygen>` elements..
+## Support for `<output>`, `<progress>`, `<meter>`, `<details>` and `<summary>`, `<menu>`, `<command>`, `<datalist>`, `<keygen>` elements..
 * none yet!
 
-### drag n drop
+## drag n drop
 * none yet!
 
-### UndoManager
+## UndoManager
 * None yet! [[w3c Specification|http://dev.w3.org/html5/spec-author-view/dnd.html#the-undomanager-interface]]
 
 
-### WebGL
+## WebGL
 * no fallback yet, obviously... [[WebGL Spec  |https://cvs.khronos.org/svn/repos/registry/trunk/public/webgl/doc/spec/WebGL-spec.html]]
 
-### device element
+## device element
 * none yet! [[w3c device spec|http://dev.w3.org/html5/html-device/]]
 
-### Audio (data) API
+## Audio (data) API
 * none yet!
   * [[incubator group proposed spec|http://chromium.googlecode.com/svn/trunk/samples/audio/specification/specification.html]], [[Mozilla Audio Data API|https://wiki.mozilla.org/Audio_Data_API]] 
 
 
-### ECMAScript 5
+## ECMAScript 5
 * **[[es5-shim |http://github.com/kriskowal/es5-shim/]]** by kris kowal, tom robinson, community.
 
 
-### css3 selectors
+## css3 selectors
 * **[[selectivizr |http://selectivizr.com/]]**
 
-### css3 styles
+## css3 styles
 * **[[css3pie |http://css3pie.com/]]**
   * supports: border-radius, box-shadow, multiple backgrounds, basic linear gradients
 
 
 
-### everything. :)
+## everything. :)
 * **[[google chrome frame |http://code.google.com/chrome/chromeframe/]]**
   * not exactly a feature shim, but.. well.. it's good.
-
 
 
 
