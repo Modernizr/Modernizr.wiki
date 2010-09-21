@@ -6,7 +6,9 @@ The general idea is that: we, as developers, should be able to develop with the 
 
 ## svg 
 * **[[svgweb |http://code.google.com/p/svgweb/]]** by brad neuberg & others
-* **[[raphael |http://raphaeljs.com/]]** by dmitry baranovsky
+  * fallback via Flash
+* **[[Raphaël |http://raphaeljs.com/]]** by dmitry baranovsky
+  * abstracted API. adds features. fallback for IE via VML.
 
 ### svg smil
 * **[[fakesmil |http://leunen.d.free.fr/fakesmile/]]**
