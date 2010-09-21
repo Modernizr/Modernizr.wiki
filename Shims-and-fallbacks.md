@@ -89,7 +89,7 @@ The general idea is that: we, as developers, should be able to develop with the 
 ### history.pushState, history.replaceState, window.onpopstate
 * Fortes's history.js [[http://github.com/fortes/history.js/]] *maybe?*
 
-### `<output>`, `<progress>`, `<meter>`, `<details>` and `<summary>`, `<menu>`, `<command>`, `<datalist>', `<keygen>` elements..
+### Support for `<output>`, `<progress>`, `<meter>`, `<details>` and `<summary>`, `<menu>`, `<command>`, `<datalist>`, `<keygen>` elements..
 * none.
 
 ### drag n drop
