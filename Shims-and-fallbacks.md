@@ -8,7 +8,7 @@ The general idea is that: we, as developers, should be able to develop with the 
 * **[[svgweb |http://code.google.com/p/svgweb/]]** by brad neuberg & others
 * **[[raphael |http://raphaeljs.com/]]** by dmitry baranovsky
 
-## svg smil
+### svg smil
 * **[[fakesmil |http://leunen.d.free.fr/fakesmile/]]**
 
 ## canvas
