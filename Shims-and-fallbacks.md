@@ -100,6 +100,8 @@ The general idea is that: we, as developers, should be able to develop with the 
 * none yet!
   * [[HTML5 Audio Specification|http://dev.w3.org/html5/spec/Overview.html#audio]], [[Mozilla Audio Data API|https://wiki.mozilla.org/Audio_Data_API]] 
 
+### ECMAScript 5
+* es5-shim [[http://github.com/kriskowal/es5-shim/blob/master/es5-shim.js]]
 
 
 ### css3 selectors
