@@ -125,9 +125,9 @@ The general idea is that: we, as developers, should be able to develop with the 
 
 
 
-## everything. :)
+## everything!
 * **[[google chrome frame |http://code.google.com/chrome/chromeframe/]]**
-  * not exactly a feature shim, but.. well.. it's good.
+  * not exactly a feature shim, but.. well.. it's good. :)
 
 
 
