@@ -54,6 +54,8 @@ The general idea is that: we, as developers, should be able to develop with the 
 * **[[webforms2|http://code.google.com/p/webforms2/]]** by weston ruter
 * **[[html5 forms |http://dl.dropbox.com/u/598365/html5forms/html5forms.html]]** by diego perini
 * **[[html5widgets |http://www.useragentman.com/blog/2010/07/27/cross-browser-html5-forms-using-modernizr-webforms2-and-html5widgets/]]** by zoltan hawryluk
+  * uses webforms2 a few other battle-tested scripts for datepicker and colorpicker.
+* **[[H5F |http://github.com/ryanseddon/H5F]]** by ryan seddon
 
 ## webworkers
 * *(personally i can't think of a good reason to use fake workers.. just sayin')*
