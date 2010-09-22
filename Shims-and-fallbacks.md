@@ -41,6 +41,9 @@ The general idea is that: we, as developers, should be able to develop with the 
   * custom swf player. consistent UI across browsers and flash
 * **[[html5media |http://github.com/etianen/html5media]]** 
   * *uses flowplayer swf for fallback*
+* **[[videojs |http://videojs.com/]]**
+* **[[playr |http://www.delphiki.com/html5/playr/]]** 
+  * includes `<track>` support
 
 ### video timed track (subtitles)
 * **[[videosub |http://www.storiesinflight.com/js_videosub/]]**
