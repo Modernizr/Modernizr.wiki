@@ -57,7 +57,7 @@ tests for boxshadow inset and spread: [[http://pastie.org/967149]]
 
 [[elem.dataset test |http://pastie.org/1098083 from phiggins/dojo]]
 
-[[position:fixed|http://gist.github.com/581786]]
+[[position:fixed|http://gist.github.com/581815]]
 
 [[background-clip: text|http://github.com/Modernizr/Modernizr/issues#issue/89/comment/289104]]
 
