@@ -119,7 +119,8 @@ The general idea is that: we, as developers, should be able to develop with the 
 
 ## ECMAScript 5
 * **[[es5-shim |http://github.com/kriskowal/es5-shim/]]** by kris kowal, tom robinson, community.
-
+* **[[getters and setters |http://blogs.msdn.com/b/ie/archive/2010/09/07/transitioning-existing-code-to-the-es5-getter-setter-apis.aspx]]** by the IE team. 
+  * pick up get/set'ers for DOM elements in IE8
 
 ## css3 selectors
 * **[[selectivizr |http://selectivizr.com/]]**
