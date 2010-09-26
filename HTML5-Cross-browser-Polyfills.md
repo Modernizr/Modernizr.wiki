@@ -134,7 +134,8 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[css3pie |http://css3pie.com/]]**
   * supports: border-radius, box-shadow, multiple backgrounds, basic linear gradients
 
-
+## classList
+* **[[classList.js |http://gist.github.com/304213]]** by Eli Grey.
 
 ## everything!
 * **[[google chrome frame |http://code.google.com/chrome/chromeframe/]]**
