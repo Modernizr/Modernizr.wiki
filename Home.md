@@ -12,9 +12,9 @@ Modernizr - a JavaScript library allowing you to use CSS3 & HTML5 while maintain
 * [[http://twitter.com/]]
 * NFL, posterous, finishline, american eagle..  etc - [[http://trends.builtwith.com/javascript/Modernizr]]
 
-### modernizr lite! 
+### [[modernizr lite! |http://gist.github.com/598008]]
 
-[[http://pastie.org/1068045]] (similar lite version [[done here |http://github.com/Modernizr/Modernizr/issues/issue/89#issue/89/comment/289104]] )
+a similar lite version [[done here |http://github.com/Modernizr/Modernizr/issues/issue/89#issue/89/comment/289104]] 
 
 #### good for tests outside of modernizr core:
 * [[WebGL |http://github.com/KuraFire/Modernizr-1.2-branch/commit/aba5610fff#L0L251]]
