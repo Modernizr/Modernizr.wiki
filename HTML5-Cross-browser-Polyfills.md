@@ -122,6 +122,8 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 ## ECMAScript 5
 * **[[es5-shim |http://github.com/kriskowal/es5-shim/]]** by kris kowal, tom robinson, community.
+* **[[Xccessors |http://github.com/eligrey/Xccessors]]** by Eli Grey. 
+  * Implements ES5 accessors (getters and setters) for browsers supporting legacy methods and/or legacy methods for browsers supporting ES5.
 * **[[getters and setters |http://blogs.msdn.com/b/ie/archive/2010/09/07/transitioning-existing-code-to-the-es5-getter-setter-apis.aspx]]** by the IE team. 
   * pick up get/set'ers for DOM elements in IE8
 
