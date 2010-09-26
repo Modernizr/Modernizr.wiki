@@ -1,27 +1,35 @@
 Modernizr - a JavaScript library allowing you to use CSS3 & HTML5 while maintaining control over unsupported browsers 
-(thx @songvang)
 
+## [[HTML5 Cross browser Polyfills]]
 
-[[Shims and fallbacks]]
-
-Modernizr is used by projects like
+#### Modernizr is used by projects like
 
 * [[http://polymaps.org/]]
 * [[http://www.useragentman.com/blog/2010/07/27/cross-browser-html5-forms-using-modernizr-webforms2-and-html5widgets/]]
 
-Sites that use it:
+#### Sites that use it:
 
 * [[http://twitter.com/]]
 * NFL, posterous, finishline, american eagle..  etc - [[http://trends.builtwith.com/javascript/Modernizr]]
 
-test page from lucideer: [[http://stuff.lucideer.com/Modernizr]]
+### modernizr lite! 
+
+[[http://pastie.org/1068045]] (similar lite version [[done here |http://github.com/Modernizr/Modernizr/issues/issue/89#issue/89/comment/289104]] )
 
 #### good for tests outside of modernizr core:
-* webgl
+* [[WebGL |http://github.com/KuraFire/Modernizr-1.2-branch/commit/aba5610fff#L0L251]]
 * ie8 compat mode [[http://github.com/Modernizr/Modernizr/issues#issue/46]]
-* font smoothing
-* enhancejs stuff
+* [[font smoothing |http://www.useragentman.com/blog/2009/11/29/how-to-detect-font-smoothing-using-javascript/]]
 * mp3 play detection via data uri "http://gist.github.com/253174":http://gist.github.com/253174  
+* boxshadow inset and spread: [[http://pastie.org/967149]]
+* :target selector support (and all other selectors) [[http://gist.github.com/441842]]
+* min-device-pixel-ratio media query [[http://pastie.org/1034786]]
+* [[file api test|http://github.com/IPGlider/Modernizr/commit/86e757bc3a42b787f79889ed4cf36f5eb4718b85]]
+* [[elem.dataset test |http://pastie.org/1098083 from phiggins/dojo]]
+* [[position:fixed|http://gist.github.com/581815]]
+* [[background-clip: text|http://github.com/Modernizr/Modernizr/issues#issue/89/comment/289104]]
+
+##### some inline plugin tests
 
     Modernizr.addTest('orientation',function(){ 
         return 'ondeviceorientation' in window;
@@ -37,34 +45,17 @@ test page from lucideer: [[http://stuff.lucideer.com/Modernizr]]
         return !window.addEventListener && document.documentMode && document.documentMode == 7;
     });
 
-tests for boxshadow inset and spread: [[http://pastie.org/967149]]
-
-
     var hasStrictMode = (function(){ "use strict"; return !this; })(); // via kangax
 
-
-[[http://gist.github.com/441842]]  :target selector support (and all other selectors)
-
-
-[[http://pastie.org/1034786]]   min-device-pixel-ratio media query
 
     // Function.caller
     supportsCaller = (function(undefined) { function test() { return test.caller !== undefined } return test() })()`
 
-[[http://pastie.org/1068045]]  modernizr lite. prefix testing  -- similar lite version done here [[http://github.com/Modernizr/Modernizr/issues#issue/89]]
 
-[[file api test|http://github.com/IPGlider/Modernizr/commit/86e757bc3a42b787f79889ed4cf36f5eb4718b85]]
-
-[[elem.dataset test |http://pastie.org/1098083 from phiggins/dojo]]
-
-[[position:fixed|http://gist.github.com/581815]]
-
-[[background-clip: text|http://github.com/Modernizr/Modernizr/issues#issue/89/comment/289104]]
+### more feature tests..
+* lots of other small modernizr tests already in [[the issue tracker |http://github.com/Modernizr/Modernizr/issues]].
+* [[mark pilgrim's diveintohtml5 peeks pokes and pointers |http://diveintohtml5.org/peeks-pokes-and-pointers.html]] 
+* [[http://github.com/phiggins42/has.js]]
 
 
-html5forms
- - http://dl.dropbox.com/u/598365/html5forms/html5forms.html by diego
- - html5widgets by zoltan
-
-lots of other small modernizr tests already in the issue tracker.
-and tests at: [[http://diveintohtml5.org/peeks-pokes-and-pointers.html]] and mark's main detection page.
+*(thx @songvang for the library description)*
