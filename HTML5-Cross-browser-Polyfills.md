@@ -138,7 +138,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[classList.js |http://gist.github.com/304213]]** by Eli Grey.
 
 ## Cross-Document/Domain Messaging
-* **[[easyXDM | http://easyxdm.net/]]** by Sean Kinsey
+* **[[easyXDM | http://easyxdm.net/]]** by [[Sean Kinsey | http://github.com/oyvindkinsey/]]
   * Implements fast, secure and reliable XDM and RPC in most browsers since IE6, letting you easily work around the Same Origin Policy with very little code (no need to upload anything either).
   * Ships with an endpoint for exposing ajax across the domain boundary.
 
