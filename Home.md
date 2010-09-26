@@ -2,7 +2,7 @@ Modernizr - a JavaScript library allowing you to use CSS3 & HTML5 while maintain
 
 ## [[HTML5 Cross browser Polyfills]]
 
-#### Modernizr is used by projects like
+### Modernizr is used by projects like
 
 * [[http://polymaps.org/]]
 * [[http://www.useragentman.com/blog/2010/07/27/cross-browser-html5-forms-using-modernizr-webforms2-and-html5widgets/]]
@@ -29,7 +29,7 @@ Modernizr - a JavaScript library allowing you to use CSS3 & HTML5 while maintain
 * [[position:fixed|http://gist.github.com/581815]]
 * [[background-clip: text|http://github.com/Modernizr/Modernizr/issues#issue/89/comment/289104]]
 
-##### some inline plugin tests
+#### some inline plugin tests
 
     Modernizr.addTest('orientation',function(){ 
         return 'ondeviceorientation' in window;
