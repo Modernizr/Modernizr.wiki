@@ -114,7 +114,7 @@ The general idea is that: we, as developers, should be able to develop with the 
 * none yet! [[w3c device spec|http://dev.w3.org/html5/html-device/]]
 
 ## Audio (data) API
-* none yet!
+* [[dynamicaudio.js|http://github.com/bfirsh/dynamicaudio.js]]
   * [[incubator group proposed spec|http://chromium.googlecode.com/svn/trunk/samples/audio/specification/specification.html]], [[Mozilla Audio Data API|https://wiki.mozilla.org/Audio_Data_API]] 
 
 
