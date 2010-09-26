@@ -137,6 +137,10 @@ Looking for a way to conditionally load these scripts client-side based on featu
 ## classList
 * **[[classList.js |http://gist.github.com/304213]]** by Eli Grey.
 
+## Cross-Origin Resource Sharing
+* **[[pmxdr |http://github.com/eligrey/pmxdr]]** by Eli Grey.
+  * Implements a cross-domain XHR. Note that sites being requested must have a pmxdr host.
+
 ## everything!
 * **[[google chrome frame |http://code.google.com/chrome/chromeframe/]]**
   * not exactly a feature shim, but.. well.. it's good. :)
