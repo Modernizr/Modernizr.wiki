@@ -2,6 +2,8 @@ So here we're collecting all the shims, fallbacks, and polyfills in order to sup
 
 The general idea is that: we, as developers, should be able to develop with the HTML5 apis, and scripts can create the methods and objects that should exist. Developing in this future-proof way means as users upgrade, your code doesn't have to change but users will move to the better, native experience cleanly.
 
+Looking for a way to conditionally load these scripts client-side based on feature detects? See [[yepnope.js |http://github.com/SlexAxton/yepnope.js]] 
+
 # The All-In-One Entirely-Not-Alphabetical No-Bullshit Guide to HTML5 Fallbacks
 
 ## svg 
