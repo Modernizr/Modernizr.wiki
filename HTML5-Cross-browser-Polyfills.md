@@ -87,6 +87,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 ## hashchange / AJAX session history
 * **[[hashchange jQuery event |http://benalman.com/projects/jquery-hashchange-plugin/]]** by ben alman
+* **[[HistiryManager Mootools Plugin [http://mootools.net/forge/p/historymanager]]** by arieh glazer
 
 ## history.pushState, history.replaceState, window.onpopstate
 * **[[Fortes's history.js |http://github.com/fortes/history.js/]]** *maybe?*
