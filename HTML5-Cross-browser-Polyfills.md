@@ -11,6 +11,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
   * fallback via Flash
 * **[[Raphaël |http://raphaeljs.com/]]** by dmitry baranovsky
   * abstracted API. adds features. fallback for IE via VML.
+* **[[Ample SDK |http://www.amplesdk.com/examples/svg/]]** by Sergey ilinsky
 
 ### svg smil
 * **[[fakesmil |http://leunen.d.free.fr/fakesmile/]]**
@@ -46,6 +47,8 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[videojs |http://videojs.com/]]**
 * **[[playr |http://www.delphiki.com/html5/playr/]]** 
   * includes `<track>` support
+* **[[video for everybody| http://camendesign.com/code/video_for_everybody]]** by kroc camen
+  * the granddaddy of `<video>` fallbacks. markup-based solution, works without javascript. a must read.
 
 ### video timed track (subtitles)
 * **[[videosub |http://www.storiesinflight.com/js_videosub/]]**
