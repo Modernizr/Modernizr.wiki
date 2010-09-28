@@ -139,6 +139,9 @@ Looking for a way to conditionally load these scripts client-side based on featu
   * Implements a cross-domain XHR. Note that sites being requested must have a pmxdr host.
 * **[[flXHR |http://flxhr.flensed.com/]]** by kyle simpson
 
+## `document.head`
+
+* **[How to feature detect / emulate the `document.head` DOM tree accessor](http://mathiasbynens.be/notes/document-head)**
 
 ## ECMAScript 5
 * **[[es5-shim |http://github.com/kriskowal/es5-shim/]]** by kris kowal, tom robinson, community.
