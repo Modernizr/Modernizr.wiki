@@ -29,6 +29,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[lawnchair |http://blog.westcoastlogic.com/lawnchair/]]** by brian leroux *doesnt use html5 api*
 * **[[jStorage |http://www.jstorage.info/]]**  *doesnt use html5 api*
 * **[[realStorage |http://code.google.com/p/realstorage/]]**  *doesnt use html5 api*
+* **[[webstorage |http://github.com/TrippingTheBits/webStorage]]** by ryan westphal *doesnt use html5 api*
 
 
 ## sectioning elements
