@@ -103,7 +103,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * None yet! Though here's some **[[basic CSS fallback |http://sideshowbarker.net/2009/11/13/html5-ruby/#comment-3388]]**
 
 ## Support for `<details>` and `<summary>`
-* **[[Bulletproof HTML5 <details> fallback using jQuery|http://mathiasbynens.be/notes/html5-details-jquery]]** by Mathias Bynens
+* **[[<details> fallback via jQuery|http://mathiasbynens.be/notes/html5-details-jquery]]** by Mathias Bynens
 
 ## Support for `<output>`, `<progress>`, `<meter>`, `<menu>`, `<command>`, `<datalist>`, `<keygen>` elements..
 * none yet!
@@ -122,7 +122,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * none yet! [[w3c device spec|http://dev.w3.org/html5/html-device/]]
 
 ## Audio (data) API
-* [[dynamicaudio.js|http://github.com/bfirsh/dynamicaudio.js]]
+* [[dynamicaudio.js |http://github.com/bfirsh/dynamicaudio.js]]
   * [[incubator group proposed spec|http://chromium.googlecode.com/svn/trunk/samples/audio/specification/specification.html]], [[Mozilla Audio Data API|https://wiki.mozilla.org/Audio_Data_API]] 
 
 
@@ -144,13 +144,13 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[classList.js |http://gist.github.com/304213]]** by Eli Grey.
 
 ## Cross-Document/Domain Messaging
-* **[[easyXDM | http://easyxdm.net/]]** by [[Sean Kinsey | http://github.com/oyvindkinsey/]]
-  * Implements fast, secure and reliable XDM and RPC in most browsers since IE6, letting you easily work around the Same Origin Policy with very little code (no need to upload anything either).
-  * Ships with an endpoint for exposing ajax across the domain boundary.
+* **[[easyXDM | http://easyxdm.net/]]** by Sean Kinsey
+  * Implements XDM and RPC in most browsers since IE6. Also ships with an endpoint for exposing ajax across the domain boundary.
 
 ## Cross-Origin Resource Sharing
 * **[[pmxdr |http://github.com/eligrey/pmxdr]]** by Eli Grey.
   * Implements a cross-domain XHR. Note that sites being requested must have a pmxdr host.
+* **[[flXHR]]** by kyle simpson
 
 ## everything!
 * **[[google chrome frame |http://code.google.com/chrome/chromeframe/]]**
