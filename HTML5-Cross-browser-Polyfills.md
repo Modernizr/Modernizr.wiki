@@ -126,6 +126,19 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * [[dynamicaudio.js |http://github.com/bfirsh/dynamicaudio.js]]
   * [[incubator group proposed spec|http://chromium.googlecode.com/svn/trunk/samples/audio/specification/specification.html]], [[Mozilla Audio Data API|https://wiki.mozilla.org/Audio_Data_API]] 
 
+## classList
+* **[[classList.js |http://gist.github.com/304213]]** by Eli Grey.
+
+## Cross-Document/Domain Messaging (postMessage)
+* **[[easyXDM | http://easyxdm.net/]]** by Sean Kinsey
+  * Implements XDM and RPC in most browsers since IE6. Also ships with an endpoint for exposing ajax across the domain boundary.
+* postMessage jquery plugin by ben alman.
+
+## Cross-Origin Resource Sharing (CORS)
+* **[[pmxdr |http://github.com/eligrey/pmxdr]]** by Eli Grey.
+  * Implements a cross-domain XHR. Note that sites being requested must have a pmxdr host.
+* **[[flXHR |http://flxhr.flensed.com/]]** by kyle simpson
+
 
 ## ECMAScript 5
 * **[[es5-shim |http://github.com/kriskowal/es5-shim/]]** by kris kowal, tom robinson, community.
@@ -137,21 +150,13 @@ Looking for a way to conditionally load these scripts client-side based on featu
 ## css3 selectors
 * **[[selectivizr |http://selectivizr.com/]]**
 
+## css3 transforms
+* **[[Transformie |http://transformie.com/index.html]]** by paul bakaus
+* **[[CSS Sandpaper |http://www.useragentman.com/blog/2010/03/09/cross-browser-css-transforms-even-in-ie/]] by zoltan hawryluk
+
 ## css3 styles
 * **[[css3pie |http://css3pie.com/]]**
   * supports: border-radius, box-shadow, multiple backgrounds, basic linear gradients
-
-## classList
-* **[[classList.js |http://gist.github.com/304213]]** by Eli Grey.
-
-## Cross-Document/Domain Messaging
-* **[[easyXDM | http://easyxdm.net/]]** by Sean Kinsey
-  * Implements XDM and RPC in most browsers since IE6. Also ships with an endpoint for exposing ajax across the domain boundary.
-
-## Cross-Origin Resource Sharing
-* **[[pmxdr |http://github.com/eligrey/pmxdr]]** by Eli Grey.
-  * Implements a cross-domain XHR. Note that sites being requested must have a pmxdr host.
-* **[[flXHR |http://flxhr.flensed.com/]]** by kyle simpson
 
 ## everything!
 * **[[google chrome frame |http://code.google.com/chrome/chromeframe/]]**
