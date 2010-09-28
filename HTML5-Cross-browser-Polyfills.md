@@ -99,8 +99,10 @@ Looking for a way to conditionally load these scripts client-side based on featu
 ## Ruby
 * None yet! Though here's some **[[basic CSS fallback |http://sideshowbarker.net/2009/11/13/html5-ruby/#comment-3388]]**
 
+## Support for `<details>` and `<summary>`
+* **[[Bulletproof HTML5 <details> fallback using jQuery|http://mathiasbynens.be/notes/html5-details-jquery]]** by Mathias Bynens
 
-## Support for `<output>`, `<progress>`, `<meter>`, `<details>` and `<summary>`, `<menu>`, `<command>`, `<datalist>`, `<keygen>` elements..
+## Support for `<output>`, `<progress>`, `<meter>`, `<menu>`, `<command>`, `<datalist>`, `<keygen>` elements..
 * none yet!
 
 ## drag n drop
@@ -113,7 +115,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 ## WebGL
 * no fallback yet, obviously... [[WebGL Spec  |https://cvs.khronos.org/svn/repos/registry/trunk/public/webgl/doc/spec/WebGL-spec.html]]
 
-## device element
+## `<device>` element
 * none yet! [[w3c device spec|http://dev.w3.org/html5/html-device/]]
 
 ## Audio (data) API
