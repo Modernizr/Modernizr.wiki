@@ -66,6 +66,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
   * uses webforms2 a few other battle-tested scripts for datepicker and colorpicker.
 * **[[H5F |http://github.com/ryanseddon/H5F]]** by ryan seddon
 * **[[jquery html5 placeholder |http://github.com/miketaylr/jQuery-html5-placeholder]]** by miketaylr
+* **[Placeholder jQuery plugin](http://github.com/mathiasbynens/Placeholder-jQuery-Plugin)** by Mathias Bynens
 
 ## webworkers
 * *(personally i can't think of a good reason to use fake workers.. just sayin')*
