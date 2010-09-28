@@ -150,7 +150,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 ## Cross-Origin Resource Sharing
 * **[[pmxdr |http://github.com/eligrey/pmxdr]]** by Eli Grey.
   * Implements a cross-domain XHR. Note that sites being requested must have a pmxdr host.
-* **[[flXHR]]** by kyle simpson
+* **[[flXHR |http://flxhr.flensed.com/]]** by kyle simpson
 
 ## everything!
 * **[[google chrome frame |http://code.google.com/chrome/chromeframe/]]**
