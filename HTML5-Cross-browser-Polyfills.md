@@ -154,8 +154,8 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[selectivizr |http://selectivizr.com/]]**
 
 ## css3 transforms
-* **[[Transformie |http://transformie.com/index.html]]** by paul bakaus
-* **[[CSS Sandpaper |http://www.useragentman.com/blog/2010/03/09/cross-browser-css-transforms-even-in-ie/]] by zoltan hawryluk
+* **[[Transformie |http://transformie.com/index.html]]** by Paul Bakaus
+* **[[CSS Sandpaper |http://www.useragentman.com/blog/2010/03/09/cross-browser-css-transforms-even-in-ie/]]** by Zoltan Hawryluk
 
 ## css3 styles
 * **[[css3pie |http://css3pie.com/]]**
