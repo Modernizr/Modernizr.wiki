@@ -55,6 +55,7 @@ Modernizr - a JavaScript library allowing you to use CSS3 & HTML5 while maintain
 ### more feature tests..
 * lots of other small modernizr tests already in [[the issue tracker |http://github.com/Modernizr/Modernizr/issues]].
 * [[mark pilgrim's diveintohtml5 peeks pokes and pointers |http://diveintohtml5.org/peeks-pokes-and-pointers.html]] 
+* [[http://diveintohtml5.org/everything.html]] XHR 2.0 stuff in there now too.
 * [[http://github.com/phiggins42/has.js]]
 
 
