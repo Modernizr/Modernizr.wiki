@@ -164,7 +164,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 ## everything!
 * **[[google chrome frame |http://code.google.com/chrome/chromeframe/]]**
-  * not exactly a feature shim, but.. well.. it's good. :)
+  * not exactly a feature shim, but.. well.. it'll help. :)
 
 
 
