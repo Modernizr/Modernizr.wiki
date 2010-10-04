@@ -61,6 +61,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 ## webforms
 * **[[webforms2|http://code.google.com/p/webforms2/]]** by weston ruter
+* **[[h5Validate|http://ericleads.com/h5validate/]]** by Eric Hamilton
 * **[[html5 forms |http://dl.dropbox.com/u/598365/html5forms/html5forms.html]]** by diego perini
 * **[[html5widgets |http://www.useragentman.com/blog/2010/07/27/cross-browser-html5-forms-using-modernizr-webforms2-and-html5widgets/]]** by zoltan hawryluk
   * uses webforms2 a few other battle-tested scripts for datepicker and colorpicker.
