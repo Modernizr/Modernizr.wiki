@@ -164,6 +164,10 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[css3pie |http://css3pie.com/]]**
   * supports: border-radius, box-shadow, multiple backgrounds, basic linear gradients
 
+## css3 flexible box model (flexbox)
+* none yet!
+
+
 ## everything!
 * **[[google chrome frame |http://code.google.com/chrome/chromeframe/]]**
   * not exactly a feature shim, but.. well.. it'll help. :)
