@@ -131,7 +131,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
   * [[incubator group proposed spec|http://chromium.googlecode.com/svn/trunk/samples/audio/specification/specification.html]], [[Mozilla Audio Data API|https://wiki.mozilla.org/Audio_Data_API]] 
 
 ## classList
-* **[[classList.js |http://gist.github.com/304213]]** by Eli Grey.
+* **[[classList.js |http://purl.eligrey.com/github/classList.js]]** by Eli Grey.
 
 ## Cross-Document/Domain Messaging (postMessage)
 * **[[easyXDM | http://easyxdm.net/]]** by Sean Kinsey
@@ -139,7 +139,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * postMessage jquery plugin by ben alman.
 
 ## Cross-Origin Resource Sharing (CORS)
-* **[[pmxdr |http://github.com/eligrey/pmxdr]]** by Eli Grey.
+* **[[pmxdr |http://purl.eligrey.com/github/pmxdr]]** by Eli Grey.
   * Implements a cross-domain XHR. Note that sites being requested must have a pmxdr host.
 * **[[flXHR |http://flxhr.flensed.com/]]** by kyle simpson
 
@@ -149,7 +149,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 ## ECMAScript 5
 * **[[es5-shim |http://github.com/kriskowal/es5-shim/]]** by kris kowal, tom robinson, community.
-* **[[Xccessors |http://github.com/eligrey/Xccessors]]** by Eli Grey. 
+* **[[Xccessors |http://purl.eligrey.com/github/Xccessors]]** by Eli Grey. 
   * Implements ES5 accessors (getters and setters) for browsers supporting legacy methods and/or legacy methods for browsers supporting ES5.
 * **[[getters and setters |http://blogs.msdn.com/b/ie/archive/2010/09/07/transitioning-existing-code-to-the-es5-getter-setter-apis.aspx]]** by the IE team. 
   * pick up get/set'ers for DOM elements in IE8
