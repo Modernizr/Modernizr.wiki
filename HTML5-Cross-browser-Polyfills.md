@@ -59,6 +59,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[clientdb.js |http://bitbucket.org/malde/bespin-malde/src/16664c5e59e4/frontend/js/db/clientdb.js]]**   *requires gears. non-html5 api*
 * **[[webstorageportabilitylayer |http://code.google.com/p/webstorageportabilitylayer/]]** *requires gears. non-html5 api*
 * **[[SQLjs |http://code.google.com/p/sqljs/]]** *requires gears. non-html5 api*
+* **[[DomSQL |http://code.google.com/p/dom-storage-query-language/]]** *non-html5 api*
 
 ## webforms
 * **[[webforms2|http://code.google.com/p/webforms2/]]** by weston ruter
