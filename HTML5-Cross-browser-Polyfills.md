@@ -181,6 +181,6 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 ## Contributors
 
-Edited and maintained by [[Paul Irish |http://paulirish.com]]. Contributions from [[Jonathan Cook |http://code.google.com/p/html5-shims/wiki/LinksandResources]], [[Mark Boas |http://www.html5patch.com/]], Michael Behan, Mathias Byenens, Eli Grey, Øyvind Sean Kinsey, and others.
+Edited and maintained by [[Paul Irish |http://paulirish.com]]. Contributions from [[Jonathan Cook |http://code.google.com/p/html5-shims/wiki/LinksandResources]], [[Mark Boas |http://www.html5patch.com/]], Michael Behan, [Mathias Bynens](http://mathiasbynens.be/), Eli Grey, Øyvind Sean Kinsey, and others.
 
 
