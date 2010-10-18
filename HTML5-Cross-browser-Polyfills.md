@@ -71,7 +71,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[jquery html5 placeholder |http://github.com/miketaylr/jQuery-html5-placeholder]]** by miketaylr
 * **[Placeholder jQuery plugin](http://github.com/mathiasbynens/Placeholder-jQuery-Plugin)** by Mathias Bynens
 * **[[jQuery-Placeholder |http://github.com/danielstocks/jQuery-Placeholder]]** by Daniel Stocks
-* **[Accessible and unobtrusive slider / `<input type=range>` polyfill](http://www.frequency-decoder.com/demo/fd-slider/)** by Brian McAllister
+* **[Accessible and unobtrusive slider / `<input type=range>` polyfill](http://github.com/freqdec/fd-slider)** by Brian McAllister
 
 ## web workers
 * *(personally i can't think of a good reason to use fake workers.. just sayin')*
