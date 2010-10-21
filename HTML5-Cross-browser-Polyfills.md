@@ -56,7 +56,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[videosub |http://www.storiesinflight.com/js_videosub/]]**
 
 ### audio
-* **[[jPlayer http://github.com/happyworm/jPlayer]]** custom <audio> player with jQuery dependency, flash fallback
+* **[[jPlayer | http://github.com/happyworm/jPlayer]]** custom <audio> player with jQuery dependency, flash fallback
 
 ## web sql database
 * **[[clientdb.js |http://bitbucket.org/malde/bespin-malde/src/16664c5e59e4/frontend/js/db/clientdb.js]]**   *requires gears. non-html5 api*
