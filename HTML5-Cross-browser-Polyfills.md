@@ -171,7 +171,8 @@ Looking for a way to conditionally load these scripts client-side based on featu
   * supports: border-radius, box-shadow, multiple backgrounds, basic linear gradients
 
 ## css3 flexible box model (flexbox)
-* none yet!
+* **[[Flexie |http://github.com/doctyper/flexie]]**
+  * supports: box-orient, box-align, box-direction, box-pack, box-flex
 
 ## css3 template layout
 * **[[CSS Template Layout jQuery plug-in |http://css-template-layout.googlecode.com]]** by Alexis Deveria
