@@ -74,6 +74,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[jquery html5 placeholder |http://github.com/miketaylr/jQuery-html5-placeholder]]** by miketaylr
 * **[Placeholder jQuery plugin](http://github.com/mathiasbynens/Placeholder-jQuery-Plugin)** by Mathias Bynens
 * **[[jQuery-Placeholder |http://github.com/danielstocks/jQuery-Placeholder]]** by Daniel Stocks
+* **[placeholder.js](http://github.com/NV/placeholder.js)** by NV. Both jQuery and pure JS versions
 * **[Accessible and unobtrusive slider / `<input type=range>` polyfill](http://github.com/freqdec/fd-slider)** by Brian McAllister
 
 ## web workers
