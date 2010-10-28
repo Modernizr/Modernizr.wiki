@@ -171,6 +171,9 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[css3pie |http://css3pie.com/]]**
   * supports: border-radius, box-shadow, multiple backgrounds, basic linear gradients
 
+## css3 media queries
+* **[[css3-mediaqueries-js |http://code.google.com/p/css3-mediaqueries-js/]]**
+
 ## css3 flexible box model (flexbox)
 * **[[Flexie |http://github.com/doctyper/flexie]]**
   * supports: box-orient, box-align, box-direction, box-pack, box-flex
