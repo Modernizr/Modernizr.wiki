@@ -76,6 +76,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[jQuery-Placeholder |http://github.com/danielstocks/jQuery-Placeholder]]** by Daniel Stocks
 * **[placeholder.js](http://github.com/NV/placeholder.js)** by NV. Both jQuery and pure JS versions
 * **[Accessible and unobtrusive slider / `<input type=range>` polyfill](http://github.com/freqdec/fd-slider)** by Brian McAllister
+* **[Webshims Lib](http://afarkas.github.com/webshim/demos/)** several Polyfills including Constraint Validation and several input-widgets by Alexander Farkas
 
 ## web workers
 * *(personally i can't think of a good reason to use fake workers.. just sayin')*
@@ -181,6 +182,9 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 ## css3 template layout
 * **[[CSS Template Layout jQuery plug-in |http://css-template-layout.googlecode.com]]** by Alexis Deveria
+
+## Mixed!
+* **[Webshims Lib](http://afarkas.github.com/webshim/demos/)** several Polyfills using lightweight capability based loading concept (shiv, innershiv, canvas, forms, ES5, localStorage/sessionStorage, JSON, geolocation) by Alexander Farkas
 
 ## everything!
 * **[[google chrome frame |http://code.google.com/chrome/chromeframe/]]**
