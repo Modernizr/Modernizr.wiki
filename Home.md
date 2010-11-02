@@ -36,6 +36,7 @@ Modernizr - a JavaScript library allowing you to use CSS3 & HTML5 while maintain
 * [[iOS webapp mode|http://github.com/Modernizr/Modernizr/issues/#issue/88]]
 * [[desktop notifications|http://github.com/Modernizr/Modernizr/issues/#issue/128]]
 * [[background-size:cover|http://github.com/Modernizr/Modernizr/issues/#issue/137]]
+* [[attr modified mutation event |http://github.com/Modernizr/Modernizr/issues/#issue/45/]]
 
 #### some inline plugin tests
 
