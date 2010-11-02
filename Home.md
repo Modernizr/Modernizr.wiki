@@ -2,23 +2,19 @@ Modernizr - a JavaScript library allowing you to use CSS3 & HTML5 while maintain
 
 ## [[HTML5 Cross browser Polyfills]]
 
+^ that has a lot of super useful links. Check it for sure.
+
 ### Modernizr is used by projects like
 
-* [[http://polymaps.org/]]
-* [[http://www.useragentman.com/blog/2010/07/27/cross-browser-html5-forms-using-modernizr-webforms2-and-html5widgets/]]
+* [[Polymaps|http://polymaps.org/]]
+* [[HTML5Widgets|http://www.useragentman.com/blog/2010/07/27/cross-browser-html5-forms-using-modernizr-webforms2-and-html5widgets/]]
 * [[modernizr-server|http://github.com/jamesgpearce/modernizr-server]]
 
-#### Sites that use it:
-
-* [[http://twitter.com/]]
-* NFL, posterous, finishline, american eagle..  etc - [[http://trends.builtwith.com/javascript/Modernizr]]
-
 ### modernizr lite! 
-[[http://gist.github.com/598008]]
+[[http://gist.github.com/598008]] just the basics.
 
 
-#### good for tests outside of modernizr core:
-* [[WebGL |http://github.com/KuraFire/Modernizr-1.2-branch/commit/aba5610fff#L0L251]]
+## Additional Tests, not in Modernizr core:
 * ie8 compat mode [[http://github.com/Modernizr/Modernizr/issues#issue/46]]
 * [[font smoothing |http://www.useragentman.com/blog/2009/11/29/how-to-detect-font-smoothing-using-javascript/]]
 * mp3 play detection via data uri "http://gist.github.com/253174":http://gist.github.com/253174  
@@ -33,10 +29,13 @@ Modernizr - a JavaScript library allowing you to use CSS3 & HTML5 while maintain
 * [[data uri's|http://github.com/Modernizr/Modernizr/issues#issue/14]]
 * [[APNG|http://github.com/Modernizr/Modernizr/issues#issue/32/comment/273035]]
 * [[media queries|http://github.com/Modernizr/Modernizr/issues#issue/49]]
-* [[`<details>` element|http://github.com/Modernizr/Modernizr/issues#issue/75]]
+* [[`details` element|http://github.com/Modernizr/Modernizr/issues#issue/75]]
 * [[`pointer-events:none` |http://github.com/Modernizr/Modernizr/issues#issue/80]]
-
-
+* [[font-smoothing css prop |http://github.com/Modernizr/Modernizr/pull/114]]
+* [[text-stroke css prop|http://github.com/Modernizr/Modernizr/issues#issue/116]]
+* [[iOS webapp mode|http://github.com/Modernizr/Modernizr/issues/#issue/88]]
+* [[desktop notifications|http://github.com/Modernizr/Modernizr/issues/#issue/128]]
+* [[background-size:cover|http://github.com/Modernizr/Modernizr/issues/#issue/137]]
 
 #### some inline plugin tests
 
@@ -66,6 +65,12 @@ Modernizr - a JavaScript library allowing you to use CSS3 & HTML5 while maintain
 * [[mark pilgrim's diveintohtml5 peeks pokes and pointers |http://diveintohtml5.org/peeks-pokes-and-pointers.html]] 
 * [[http://diveintohtml5.org/everything.html]] XHR 2.0 stuff in there now too.
 * [[http://github.com/phiggins42/has.js]]
+
+
+#### Sites that use it:
+
+* [[http://twitter.com/]]
+* NFL, posterous, finishline, american eagle..  etc - [[http://trends.builtwith.com/javascript/Modernizr]]
 
 
 *(thx @songvang for the library description)*
