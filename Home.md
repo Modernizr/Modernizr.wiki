@@ -30,6 +30,13 @@ Modernizr - a JavaScript library allowing you to use CSS3 & HTML5 while maintain
 * [[position:fixed|http://gist.github.com/581815]]
 * [[background-clip: text|http://github.com/Modernizr/Modernizr/issues#issue/89/comment/289104]]
 * [[table display|http://pastebin.com/Gk9PeVaQ]]
+* [[data uri's|http://github.com/Modernizr/Modernizr/issues#issue/14]]
+* [[APNG|http://github.com/Modernizr/Modernizr/issues#issue/32/comment/273035]]
+* [[media queries|http://github.com/Modernizr/Modernizr/issues#issue/49]]
+* [[`<details>` element|http://github.com/Modernizr/Modernizr/issues#issue/75]]
+* [[`pointer-events:none` |http://github.com/Modernizr/Modernizr/issues#issue/80]]
+
+
 
 #### some inline plugin tests
 
