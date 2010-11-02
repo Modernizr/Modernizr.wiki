@@ -29,6 +29,7 @@ Modernizr - a JavaScript library allowing you to use CSS3 & HTML5 while maintain
 * [[elem.dataset test |http://pastie.org/1098083 from phiggins/dojo]]
 * [[position:fixed|http://gist.github.com/581815]]
 * [[background-clip: text|http://github.com/Modernizr/Modernizr/issues#issue/89/comment/289104]]
+* [[table display|http://pastebin.com/Gk9PeVaQ]]
 
 #### some inline plugin tests
 
