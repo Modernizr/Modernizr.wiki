@@ -60,6 +60,9 @@ Modernizr - a JavaScript library allowing you to use CSS3 & HTML5 while maintain
     // Function.caller
     supportsCaller = (function(undefined) { function test() { return test.caller !== undefined } return test() })()`
 
+    // server sent events aka eventsource
+    Modernizr.addTest('eventsource', function(){ return !!window.EventSource; });
+
 
 ### more feature tests..
 * lots of other small modernizr tests already in [[the issue tracker |http://github.com/Modernizr/Modernizr/issues]].
