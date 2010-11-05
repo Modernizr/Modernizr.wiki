@@ -30,7 +30,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[ssw |http://github.com/molily/javascript-client-side-session-storage]]**   *doesnt use html5 api*
 * **[[lawnchair |http://blog.westcoastlogic.com/lawnchair/]]** by brian leroux *doesnt use html5 api*
 * **[[jStorage |http://www.jstorage.info/]]**  *doesnt use html5 api*
-* **[[realStorage |http://code.google.com/p/realstorage/]]**  *doesnt use html5 api*
+* **[[realStorage |http://code.google.com/p/realstorage/]]** *html5 api a subset of overall api*
 * **[[webstorage |http://github.com/TrippingTheBits/webStorage]]** by ryan westphal *doesnt use html5 api*
 
 
