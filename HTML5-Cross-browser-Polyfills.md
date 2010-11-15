@@ -78,6 +78,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[placeholder.js](http://github.com/NV/placeholder.js)** by NV. Both jQuery and pure JS versions
 * **[Accessible and unobtrusive slider / `<input type=range>` polyfill](http://github.com/freqdec/fd-slider)** by Brian McAllister
 * **[Webshims Lib](http://afarkas.github.com/webshim/demos/)** several Polyfills including Constraint Validation and several input-widgets by Alexander Farkas
+* **[jquery.html5form](http://www.matiasmancini.com.ar/jquery-plugin-ajax-form-validation-html5.html)** by Matias Mancini
 
 ## web workers
 * *(personally i can't think of a good reason to use fake workers.. just sayin')*
