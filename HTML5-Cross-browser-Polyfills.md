@@ -12,6 +12,8 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[Raphaël |http://raphaeljs.com/]]** by dmitry baranovsky
   * abstracted API. adds features. fallback for IE via VML.
 * **[[Ample SDK |http://www.amplesdk.com/examples/svg/]]** by Sergey ilinsky
+* **[[canvg |http://code.google.com/p/canvg/]] by Gabe Lerner
+  * writes SVG to canvas. Good for Android.
 
 ### svg smil
 * **[[fakesmil |http://leunen.d.free.fr/fakesmile/]]**
