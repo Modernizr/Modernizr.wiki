@@ -19,11 +19,10 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[fakesmil |http://leunen.d.free.fr/fakesmile/]]**
 
 ## canvas
-* **[[excanvas |http://code.google.com/p/explorercanvas/]]** by google, erik arvidsson
 * **[[FlashCanvas |http://flashcanvas.net/]]** by Shinya Muramatsu
+* **[[excanvas |http://code.google.com/p/explorercanvas/]]** by google, erik arvidsson
 * **[[slcanvas project|http://slcanvas.codeplex.com]]**
-  * [[Original Silverlight bridge |http://blogs.msdn.com/b/delay/archive/2009/08/24/using-one-platform-to-build-another-html-5-s-canvas-tag-implemented-using-silverlight.aspx]]
-  * [[demo page|http://paulirish.com/work/canvasShims/]]
+  * [[Original Silverlight bridge |http://blogs.msdn.com/b/delay/archive/2009/08/24/using-one-platform-to-build-another-html-5-s-canvas-tag-implemented-using-silverlight.aspx]], [[demo page|http://paulirish.com/work/canvasShims/]]
 * **[[canvas-text |http://code.google.com/p/canvas-text/]]** *only necessary for canvastext in IE, really*
 
 ## web storage
@@ -119,7 +118,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[Cross-browser ruby annotations using CSS](http://www.useragentman.com/blog/2010/10/29/cross-browser-html5-ruby-annotations-using-css/)** by Zoltan Hawryluk
 * Here’s a **[[basic CSS fallback |http://sideshowbarker.net/2009/11/13/html5-ruby/#comment-3388]]**
 
-## Support for `<details>` and `<summary>`
+##  `<details>` and `<summary>`
 * **[[<details> fallback via jQuery|http://mathiasbynens.be/notes/html5-details-jquery]]** by Mathias Bynens
 
 ## Support for `<output>`, `<progress>`, `<meter>`, `<menu>`, `<command>`, `<datalist>`, `<keygen>` elements..
@@ -128,15 +127,15 @@ Looking for a way to conditionally load these scripts client-side based on featu
 ## drag n drop
 * none yet!
 
+## Device access via `<device>`
+* none yet, but this [[webcam glue code|http://www.peternitsch.net/blog/?p=741]] might be a good start. [[w3c device spec|http://dev.w3.org/html5/html-device/]]
+
 ## UndoManager
 * None yet! [[w3c Specification|http://dev.w3.org/html5/spec-author-view/dnd.html#the-undomanager-interface]]
 * Michael Behan is working on a [[proof of concept for undoManager|http://pastie.org/1165455]]
 
 ## WebGL
 * no fallback yet, obviously... [[WebGL Spec  |https://cvs.khronos.org/svn/repos/registry/trunk/public/webgl/doc/spec/WebGL-spec.html]]
-
-## `<device>` element
-* none yet! [[w3c device spec|http://dev.w3.org/html5/html-device/]]
 
 ## Audio (data) API
 * [[dynamicaudio.js |http://github.com/bfirsh/dynamicaudio.js]]
@@ -156,8 +155,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[flXHR |http://flxhr.flensed.com/]]** by kyle simpson
 
 ## `document.head`
-
-* **[How to feature detect / emulate the `document.head` DOM tree accessor](http://mathiasbynens.be/notes/document-head)**
+* **[`document.head`](http://mathiasbynens.be/notes/document-head)**
 
 ## ECMAScript 5
 * **[[es5-shim |http://github.com/kriskowal/es5-shim/]]** by kris kowal, tom robinson, community.
