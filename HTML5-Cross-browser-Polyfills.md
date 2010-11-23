@@ -42,10 +42,9 @@ Looking for a way to conditionally load these scripts client-side based on featu
   * enables elements for innerhtml use
 
 
-
 ## video
 * **[[mediaelement.js |http://mediaelementjs.com/]]** by john dyer
-  * custom swf player. consistent UI across browsers and flash
+  * swf player that mimics HTML5 media API. consistent UI across browsers and flash. `<track>` support
 * **[[html5media |http://github.com/etianen/html5media]]** 
   * *uses flowplayer swf for fallback*
 * **[[videojs |http://videojs.com/]]**
