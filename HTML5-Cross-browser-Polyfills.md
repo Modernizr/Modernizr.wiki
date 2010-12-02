@@ -55,6 +55,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 ### video timed track (subtitles)
 * **[[videosub |http://www.storiesinflight.com/js_videosub/]]**
+* **[[JSCaptions |https://bitbucket.org/tagawa/jscaptions]]** by Daniel Davis
 
 ### audio
 * **[[jPlayer | http://github.com/happyworm/jPlayer]]** custom <audio> player with jQuery dependency, flash fallback
@@ -104,7 +105,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 ## hashchange / AJAX session history
 * **[[hashchange jQuery event |http://benalman.com/projects/jquery-hashchange-plugin/]]** by ben alman
-* **[[HistiryManager Mootools Plugin |http://mootools.net/forge/p/historymanager/]]** by arieh glazer
+* **[[HistoryManager Mootools Plugin |http://mootools.net/forge/p/historymanager/]]** by arieh glazer
 
 ## history.pushState, history.replaceState, window.onpopstate
 * **[[Fortes's history.js |http://github.com/fortes/history.js/]]** *maybe?*
@@ -138,7 +139,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 ## Audio (data) API
 * [[dynamicaudio.js |http://github.com/bfirsh/dynamicaudio.js]]
-  * [[incubator group proposed spec|http://chromium.googlecode.com/svn/trunk/samples/audio/specification/specification.html]], [[Mozilla Audio Data API|https://wiki.mozilla.org/Audio_Data_API]] 
+  * specs: [[incubator group proposed spec|http://chromium.googlecode.com/svn/trunk/samples/audio/specification/specification.html]], [[Mozilla Audio Data API (temporary)|https://wiki.mozilla.org/Audio_Data_API]] 
 
 ## classList
 * **[[classList.js |http://purl.eligrey.com/github/classList.js]]** by Eli Grey.
@@ -146,7 +147,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 ## Cross-Document/Domain Messaging (postMessage)
 * **[[easyXDM | http://easyxdm.net/]]** by Sean Kinsey
   * Implements XDM and RPC in most browsers since IE6. Also ships with an endpoint for exposing ajax across the domain boundary.
-* postMessage jquery plugin by ben alman.
+* **[[postMessage jquery plugin |http://benalman.com/projects/jquery-postmessage-plugin/]]** by ben alman.
 
 ## Cross-Origin Resource Sharing (CORS)
 * **[[pmxdr |http://purl.eligrey.com/github/pmxdr]]** by Eli Grey.
