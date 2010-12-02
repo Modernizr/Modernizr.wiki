@@ -54,6 +54,12 @@ Modernizr - a JavaScript library allowing you to use CSS3 & HTML5 while maintain
         return !window.addEventListener && document.documentMode && document.documentMode == 7;
     });
 
+ 
+    Modernizr.addTest('timedtrack',function(){ // subtitle support for html5 video, thx @ourmaninjapan
+        return !!document.createElement('track').track;
+    });
+   
+
     var hasStrictMode = (function(){ "use strict"; return !this; })(); // via kangax
 
 
