@@ -138,6 +138,9 @@ Looking for a way to conditionally load these scripts client-side based on featu
 ## WebGL
 * no fallback yet, obviously... [[WebGL Spec  |https://cvs.khronos.org/svn/repos/registry/trunk/public/webgl/doc/spec/WebGL-spec.html]]
 
+## MathML
+* **[[MathJax|http://www.mathjax.org/]]**
+
 ## Audio (data) API
 * [[dynamicaudio.js |http://github.com/bfirsh/dynamicaudio.js]]
   * specs: [[incubator group proposed spec|http://chromium.googlecode.com/svn/trunk/samples/audio/specification/specification.html]], [[Mozilla Audio Data API (temporary)|https://wiki.mozilla.org/Audio_Data_API]] 
