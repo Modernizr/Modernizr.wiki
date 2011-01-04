@@ -44,6 +44,11 @@ Modernizr - a JavaScript library allowing you to use CSS3 & HTML5 while maintain
         return 'ondeviceorientation' in window;
     })
 
+    Modernizr.addTest('speechinput', function(){
+        var elem = document.createElement('input'); 
+        return 'speech' in elem || 'webkitSpeech' in elem;
+    });
+
 
     Modernizr.addTest('textshadow',function(){ 
         return document.createElement('div').style.textShadow === '';
