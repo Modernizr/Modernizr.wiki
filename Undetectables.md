@@ -33,6 +33,7 @@
 * Whether a CSS transition can use (or did use) [accelerated compositing](https://trac.webkit.org/wiki/QtWebKitGraphics#Acceleratedcompositing). This is important because if an effect isn't going to be hardware-accelerated, then an old-fashioned setTimeout animation is often more performant than a non-accelerated CSS transition. In general, there's no reliable way to measure the framerate of a CSS transition. 
 * preload attribute support (video/audio), can't be testet without bandwitdth consuming tests (Chrome has implemented the preload-IDL, but not the feature)
 * interactive form validation, (Chrome and Safari do support costraint validation, but not the interactive part (missing UI))
+* IE display transparency bug on height > 4096px
 
 #### thx!
 *Please edit this page to add more, or if you know of a way to detect, you can add that in.* :)
