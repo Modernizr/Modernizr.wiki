@@ -38,6 +38,7 @@
 * whether (and how much) a browser supports &amp;shy; or &lt;wbr> and if it correctly allows long string text to break and if it renders a - properly at the break
 * strange treatment of &lt;!-- --> comment nodes in the DOM (in IE)... like in some cases, a comment node will be moved to be a child of the previous element even though it's not a child proper. Can cause things like :empty to fail differently.
 * CSS alpha (in IE) with partial transparency overlaid on the top of certain elements, like &lt;select> and flash, will cause the item (or the part overlaid) to be hidden rather than showing through the transparency, while other things do render through, like text.
+* font rendering (like smoothing, anti-aliasing, font-weight diffs among browsers/platforms)
 
 #### thx!
 *Please edit this page to add more, or if you know of a way to detect, you can add that in.* :)
