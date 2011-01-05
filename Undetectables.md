@@ -1,3 +1,4 @@
+# The Undetectables
 # These things cannot be feature detected
 
 #### They must rely on either 
@@ -8,7 +9,7 @@
 ### The list of Undetectables:
 * `<select>` display in IE6
 * addProtocolHandler() support
-* some ie6 css bugs like http://www.positioniseverything.net/explorer/dup-characters.html
+* some ie6 css bugs like [[duplicate characters bug |http://www.positioniseverything.net/explorer/dup-characters.html]]
 * css generated content support
 * memory leaks
 * File Drag 'n Drop (webkit doesnt expose a global DataTransfer constuctor to inspect) [[issue 57|https://github.com/Modernizr/Modernizr/issues#issue/57]]
@@ -20,8 +21,8 @@
 * video readyState is inconsistent across webkit(4) and moz(3) 
 * FOUT behavior of Gecko's @font-face support
 * ClearType disabling during opacity changes
-* Browserscope Networking Results: http://www.browserscope.org/?category=network& (|| script, css, etc)
-* canPlayType() results on mobile tell lies
+* [[Browserscope Networking Results |http://www.browserscope.org/?category=network&]] (|| script, css, etc)
+* canPlayType() results on mobile are unreliable
 
 
 *Please edit this page to add more, or if you know of a way to detect, you can add that in.* :)
