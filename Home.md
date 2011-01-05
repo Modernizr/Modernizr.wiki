@@ -17,7 +17,7 @@ Modernizr - a JavaScript library allowing you to use CSS3 & HTML5 while maintain
 * :target selector support (and all other selectors) [[http://gist.github.com/441842]]
 * min-device-pixel-ratio media query [[http://pastie.org/1034786]]
 * [[file api test|http://github.com/IPGlider/Modernizr/commit/86e757bc3a42b787f79889ed4cf36f5eb4718b85]]
-* [[elem.dataset test |http://pastie.org/1098083 from phiggins/dojo]]
+* [[elem.dataset test (from phiggins/dojo)|http://pastie.org/1098083]]
 * [[position:fixed|http://gist.github.com/581815]]
 * [[background-clip: text|http://github.com/Modernizr/Modernizr/issues#issue/89/comment/289104]]
 * [[table display|http://pastebin.com/Gk9PeVaQ]]
