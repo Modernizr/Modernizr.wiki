@@ -41,6 +41,7 @@
 * font rendering (like smoothing, anti-aliasing, font-weight diffs among browsers/platforms)
 * proper/consistent rendering (both in the HTML page and in alert() and similar dialogs) of certain HTML entities
 * proper handling of CSS text-overflow:elipsis behavior on text
+* the handling of the underline rendering for a link if some of the text inside the link is made to be bigger, smaller, or in a super- or sub-position, or positioned relatively (ie: &lt;a href="something.html">some test&lt;sup>ing&lt;/sup>text&lt;/a>)
 
 #### thx!
 *Please edit this page to add more, or if you know of a way to detect, you can add that in.* :)
