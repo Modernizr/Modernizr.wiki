@@ -28,7 +28,7 @@
 * keyboard event bugs, especially related to the keydown/keypress events, and the keyCode/charCode event properties.  
   * Best documented and fixed by the [[Google Closure guys |http://code.google.com/p/closure-library/source/browse/trunk/closure/goog/events/keyhandler.js]]
 * whether a scroll wheel event is coming from a continuous device like a trackpad or the Magic Mouse or from a traditional clicking scroll wheel (in webkit).  
-  * An event like MozMousePixelScroll would be nice to have standardized, since that gives standardized numbers in both circumstances.
+  * An event like MozMousePixelScroll would be nice to have standardized, since that gives consistent numbers in both circumstances.
 
 #### thx!
 *Please edit this page to add more, or if you know of a way to detect, you can add that in.* :)
