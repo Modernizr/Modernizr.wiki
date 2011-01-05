@@ -34,9 +34,9 @@
 * preload attribute support (video/audio), can't be tested without bandwidth-consuming tests (Chrome has implemented the preload-IDL, but not the feature)
 * interactive form validation, (Chrome and Safari do support costraint validation, but not the interactive part (missing UI))
 * IE display transparency bug on height > 4096px
-* strange CSS bug (I think IE only) where certain types of positioning of an <input type=text> element can cause that element's autocomplete box to not render at the same location as the actual input box.
-* whether (and how much) a browser supports &shy; or <wbr> and if it correctly allows long string text to break and if it renders a - properly at the break
-* strange treatment of <!-- --> comment nodes in the DOM (in IE)... like in some cases, a comment node will be moved to be a child of the previous element even though it's not a child proper. Can cause things like :empty to fail differently.
+* strange CSS bug (I think IE only) where certain types of positioning of an &lt;input type=text> element can cause that element's autocomplete box to not render at the same location as the actual input box.
+* whether (and how much) a browser supports &amp;shy; or &lt;wbr> and if it correctly allows long string text to break and if it renders a - properly at the break
+* strange treatment of &lt;!-- --> comment nodes in the DOM (in IE)... like in some cases, a comment node will be moved to be a child of the previous element even though it's not a child proper. Can cause things like :empty to fail differently.
 
 #### thx!
 *Please edit this page to add more, or if you know of a way to detect, you can add that in.* :)
