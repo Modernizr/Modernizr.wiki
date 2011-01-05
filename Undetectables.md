@@ -1,0 +1,28 @@
+## These things cannot be feature detected
+
+#### They must rely on either 
+1. ua sniffing 
+1. browser inferences:
+1. providing the same (slow) fix to everyone
+
+### The list of Undetectables:
+* `<select>` display in IE6
+* addProtocolHandler() support
+* some ie6 css bugs like http://www.positioniseverything.net/explorer/dup-characters.html
+* css generated content support
+* memory leaks
+* File Drag 'n Drop (webkit doesnt expose a global DataTransfer constuctor to inspect) [[issue 57|https://github.com/Modernizr/Modernizr/issues#issue/57]]
+* script tag onload/onerror/onreadystatechange actual behaviour (atomicity, order, etc etc)
+* feature detect false positives for box-shadow, border-radius, etc (happens in Aurora/Midori/etc) [[issue 169 |https://github.com/Modernizr/Modernizr/issues#issue/169]]
+* PNG alpha transparency
+* `timeupdate` video/audio event fires inconsistently across webkit and moz
+* video readyState is inconsistent across webkit(4) and moz(3) 
+* FOUT behavior of Gecko's @font-face support
+* ClearType disabling during opacity changes
+* Browserscope Networking Results: http://www.browserscope.org/?category=network& (|| script, css, etc)
+* canPlayType() results on mobile tell lies
+
+
+*Please edit this page to add more*
+
+Contributors: paulirish, jaubourg, rwaldron, zachleat, snover
