@@ -24,6 +24,7 @@
 * [[Browserscope Networking Results |http://www.browserscope.org/?category=network&]] (|| script, css, etc)
 * canPlayType() results on mobile are unreliable
 * pointer-events false positive in Opera
+* IE display transparency bug on height > 4096px
 
 
 *Please edit this page to add more, or if you know of a way to detect, you can add that in.* :)
