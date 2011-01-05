@@ -24,6 +24,6 @@
 * canPlayType() results on mobile tell lies
 
 
-*Please edit this page to add more*
+*Please edit this page to add more, or if you know of a way to detect, you can add that in.* :)
 
 Contributors: paulirish, jaubourg, rwaldron, zachleat, snover
