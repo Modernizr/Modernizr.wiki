@@ -1,17 +1,12 @@
 Modernizr - a JavaScript library allowing you to use CSS3 & HTML5 while maintaining control over unsupported browsers 
 
-## [[HTML5 Cross browser Polyfills]]
-
+# Other pages 
+### [[HTML5 Cross browser Polyfills]]
 ^ that has a lot of super useful links. Check it for sure.
+### [[Undetectables]]
 
-### Modernizr is used by projects like
-
-* [[Polymaps|http://polymaps.org/]]
-* [[HTML5Widgets|http://www.useragentman.com/blog/2010/07/27/cross-browser-html5-forms-using-modernizr-webforms2-and-html5widgets/]]
-* [[modernizr-server|http://github.com/jamesgpearce/modernizr-server]]
-
-### modernizr lite! 
-[[http://gist.github.com/598008]] just the basics.
+## modernizr lite
+[[modernizr lite gist |http://gist.github.com/598008]] just the basics.
 
 
 ## Additional Tests, not in Modernizr core:
@@ -84,8 +79,12 @@ Modernizr - a JavaScript library allowing you to use CSS3 & HTML5 while maintain
 
 #### Sites that use it:
 
-* [[http://twitter.com/]]
-* NFL, posterous, finishline, american eagle..  etc - [[http://trends.builtwith.com/javascript/Modernizr]]
+* [[http://twitter.com/]], NFL, posterous, finishline, american eagle..  etc - [[http://trends.builtwith.com/javascript/Modernizr]]
 
 
-*(thx @songvang for the library description)*
+### Modernizr is used by projects like
+
+* [[Polymaps|http://polymaps.org/]]
+* [[HTML5Widgets|http://www.useragentman.com/blog/2010/07/27/cross-browser-html5-forms-using-modernizr-webforms2-and-html5widgets/]]
+* [[modernizr-server|http://github.com/jamesgpearce/modernizr-server]]
+
