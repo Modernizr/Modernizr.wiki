@@ -3,7 +3,7 @@
 
 #### They must rely on either 
 1. UA sniffing 
-1. Browser inferences:
+1. Browser inferences
 1. Providing the same (slow) fix to everyone
 
 ### The list of Undetectables:
