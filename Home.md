@@ -42,9 +42,10 @@ Modernizr - a JavaScript library allowing you to use CSS3 & HTML5 while maintain
 
     Modernizr.addTest('speechinput', function(){
         var elem = document.createElement('input'); 
-        return 'speech' in elem || 'webkitSpeech' in elem;   // 'webkitSpeech' in elem -> does`t work correctly in all versions
-                                                                                  //  of Chromium based  browsers: can return false even if they 
-                                                                                  //  have support for speech (http://i.imgur.com/14OrE.png)
+        return 'speech' in elem || 'webkitSpeech' in elem; 
+
+        // 'webkitSpeech' in elem -> does`t work correctly in all versions of Chromium based  
+        //  browsers: can return false even if they have support for speech (http://i.imgur.com/14OrE.png)
     });
 
 
