@@ -1,4 +1,4 @@
-## These things cannot be feature detected
+# These things cannot be feature detected
 
 #### They must rely on either 
 1. ua sniffing 
