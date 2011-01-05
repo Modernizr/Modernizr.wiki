@@ -40,6 +40,7 @@
 * CSS alpha (in IE) with partial transparency overlaid on the top of certain elements, like &lt;select> and flash, will cause the item (or the part overlaid) to be hidden rather than showing through the transparency, while other things do render through, like text.
 * font rendering (like smoothing, anti-aliasing, font-weight diffs among browsers/platforms)
 * proper/consistent rendering (both in the HTML page and in alert() and similar dialogs) of certain HTML entities
+* proper handling of CSS text-overflow:elipsis behavior on text
 
 #### thx!
 *Please edit this page to add more, or if you know of a way to detect, you can add that in.* :)
