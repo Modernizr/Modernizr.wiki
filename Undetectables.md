@@ -8,10 +8,10 @@
 
 ### The list of Undetectables:
 * `<select>` display in IE6
-* addProtocolHandler() support
+* addProtocolHandler() support (exists in webkit but doesnt do anything)
 * Some ie6 css bugs like [[duplicate characters bug |http://www.positioniseverything.net/explorer/dup-characters.html]]
 * CSS Generated Content support
-* Memory leaks
+* Memory leaks. in general
 * File Drag 'n Drop (webkit doesnt expose a global DataTransfer constuctor to inspect) [[issue 57|https://github.com/Modernizr/Modernizr/issues#issue/57]]
 * script tag onload/onerror/onreadystatechange actual behaviour (atomicity, order, etc etc)
 * link tag / stylesheet onload actual behaviour (exists in webkit / ff but never fires)
@@ -23,6 +23,7 @@
 * ClearType disabling during opacity changes
 * [[Browserscope Networking Results |http://www.browserscope.org/?category=network&]] (|| script, css, etc)
 * canPlayType() results on mobile are unreliable
+* pointer-events false positive in Opera
 
 
 *Please edit this page to add more, or if you know of a way to detect, you can add that in.* :)
