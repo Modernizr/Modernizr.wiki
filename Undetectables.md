@@ -24,9 +24,10 @@
 * [[Browserscope Networking Results |http://www.browserscope.org/?category=network&]] (|| script, css, etc)
 * canPlayType() results on mobile are unreliable
 * pointer-events false positive in Opera
-* IE display transparency bug on height > 4096px
-
+* The look of the various *-resize cursors is very different across browsers and platforms.
+* Several keyboard event bugs, especially related to the keydown/keypress events, and the keyCode/charCode event properties.  Best documented and fixed by the Google Closure guys: http://code.google.com/p/closure-library/source/browse/trunk/closure/goog/events/keyhandler.js.
+* It is impossible in WebKit to detect whether a scroll wheel event is coming from a continuous device like a trackpad or the Magic Mouse or from a traditional clicking scroll wheel.  An event like MozMousePixelScroll would be nice to have standardized, since that gives standardized numbers in both circumstances.
 
 *Please edit this page to add more, or if you know of a way to detect, you can add that in.* :)
 
-Contributors: paulirish, jaubourg, rwaldron, zachleat, snover
+Contributors: paulirish, jaubourg, rwaldron, zachleat, snover, devongovett
