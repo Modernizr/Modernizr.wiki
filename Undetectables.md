@@ -30,7 +30,7 @@
 * whether a scroll wheel event is coming from a continuous device like a trackpad or the Magic Mouse or from a traditional clicking scroll wheel (in webkit).  
   * An event like MozMousePixelScroll would be nice to have standardized, since that gives consistent numbers in both circumstances.
 * Case (in)sensitivity of `onhashchange`. IE8 (maybe 9 too?) is case insensitive, all others are case sensitive (HTML5 requires case sensitivity). Can't be detected without actually triggering a hashchange event.
-* Whether a CSS transition can use (or did use) [accelerated compositing](https://trac.webkit.org/wiki/QtWebKitGraphics#Acceleratedcompositing). This is important because if an effect isn't going to be hardware-accelerated, then an old-fashioned setTimeout is often more performant than a non-accelerated CSS transition. In general, there's no reliable way to measure the framerate of a CSS transition. 
+* Whether a CSS transition can use (or did use) [accelerated compositing](https://trac.webkit.org/wiki/QtWebKitGraphics#Acceleratedcompositing). This is important because if an effect isn't going to be hardware-accelerated, then an old-fashioned setTimeout animation is often more performant than a non-accelerated CSS transition. In general, there's no reliable way to measure the framerate of a CSS transition. 
 
 #### thx!
 *Please edit this page to add more, or if you know of a way to detect, you can add that in.* :)
