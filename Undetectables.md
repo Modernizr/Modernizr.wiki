@@ -2,23 +2,23 @@
 # These things cannot be feature detected
 
 #### They must rely on either 
-1. ua sniffing 
-1. browser inferences:
-1. providing the same (slow) fix to everyone
+1. UA sniffing 
+1. Browser inferences:
+1. Providing the same (slow) fix to everyone
 
 ### The list of Undetectables:
 * `<select>` display in IE6
 * addProtocolHandler() support
-* some ie6 css bugs like [[duplicate characters bug |http://www.positioniseverything.net/explorer/dup-characters.html]]
-* css generated content support
-* memory leaks
+* Some ie6 css bugs like [[duplicate characters bug |http://www.positioniseverything.net/explorer/dup-characters.html]]
+* CSS Generated Content support
+* Memory leaks
 * File Drag 'n Drop (webkit doesnt expose a global DataTransfer constuctor to inspect) [[issue 57|https://github.com/Modernizr/Modernizr/issues#issue/57]]
 * script tag onload/onerror/onreadystatechange actual behaviour (atomicity, order, etc etc)
 * link tag / stylesheet onload actual behaviour (exists in webkit / ff but never fires)
-* feature detect false positives for box-shadow, border-radius, etc (happens in Aurora/Midori/etc) [[issue 169 |https://github.com/Modernizr/Modernizr/issues#issue/169]]
+* Feature detect false positives for box-shadow, border-radius, etc (happens in Aurora/Midori/etc) [[issue 169 |https://github.com/Modernizr/Modernizr/issues#issue/169]]
 * PNG alpha transparency
 * `timeupdate` video/audio event fires inconsistently across webkit and moz
-* video readyState is inconsistent across webkit(4) and moz(3) 
+* HTML5 video readyState is inconsistent across webkit(4) and moz(3) 
 * FOUT behavior of Gecko's @font-face support
 * ClearType disabling during opacity changes
 * [[Browserscope Networking Results |http://www.browserscope.org/?category=network&]] (|| script, css, etc)
