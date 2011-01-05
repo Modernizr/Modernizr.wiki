@@ -13,6 +13,7 @@
 * memory leaks
 * File Drag 'n Drop (webkit doesnt expose a global DataTransfer constuctor to inspect) [[issue 57|https://github.com/Modernizr/Modernizr/issues#issue/57]]
 * script tag onload/onerror/onreadystatechange actual behaviour (atomicity, order, etc etc)
+* link tag / stylesheet onload actual behaviour (exists in webkit / ff but never fires)
 * feature detect false positives for box-shadow, border-radius, etc (happens in Aurora/Midori/etc) [[issue 169 |https://github.com/Modernizr/Modernizr/issues#issue/169]]
 * PNG alpha transparency
 * `timeupdate` video/audio event fires inconsistently across webkit and moz
