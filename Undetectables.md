@@ -43,6 +43,7 @@
 * proper/consistent rendering (both in the HTML page and in alert() and similar dialogs) of certain HTML entities
 * proper handling of CSS text-overflow:elipsis behavior on text
 * the handling of the underline rendering for a link if some of the text inside the link is made to be bigger, smaller, or in a super- or sub-position, or positioned relatively (ie: &lt;a href="something.html">some test&lt;sup>ing&lt;/sup>text&lt;/a>)
+* position:fixed – whether handled as fixed or in the same way as position absolute (unable to detect on iOS and Android)
 
 #### thx!
 *Please edit this page to add more, or if you know of a way to detect, you can add that in.* :)
