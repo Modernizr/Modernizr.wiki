@@ -44,8 +44,9 @@
 * proper handling of CSS text-overflow:elipsis behavior on text
 * the handling of the underline rendering for a link if some of the text inside the link is made to be bigger, smaller, or in a super- or sub-position, or positioned relatively (ie: &lt;a href="something.html">some test&lt;sup>ing&lt;/sup>text&lt;/a>)
 * position:fixed – whether handled as fixed or in the same way as position absolute (unable to detect on iOS and Android)
+* generally, the speed of certain native operations (like for instance: [[innerHTML vs. DOM manipulation|http://blog.stevenlevithan.com/archives/faster-than-innerhtml]]). there are many, MANY such things were people do browser forking to accomplish the same goal in all browsers, but with different techniques that are faster in one and slower in the other.
 
 #### thx!
 *Please edit this page to add more, or if you know of a way to detect, you can add that in.* :)
 
-Contributors: paulirish, jaubourg, rwaldron, zachleat, snover, devongovett, rgrove, savetheclocktower, getify
+Contributors: paulirish, jaubourg, rwaldron, zachleat, snov[[Page Name]]er, devongovett, rgrove, savetheclocktower, getify
