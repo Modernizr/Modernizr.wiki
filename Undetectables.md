@@ -11,6 +11,7 @@
 * addProtocolHandler() support (exists in webkit but doesnt do anything)
 * Some ie6 css bugs like [[duplicate characters bug |http://www.positioniseverything.net/explorer/dup-characters.html]]
 * CSS Generated Content support
+  * Could be detected by using generated content to alter the width or height of an element ([[Dirty example |http://jsfiddle.net/z7fTg/2/]])
 * Memory leaks. in general
 * File Drag 'n Drop (webkit doesnt expose a global DataTransfer constuctor to inspect) [[issue 57|https://github.com/Modernizr/Modernizr/issues#issue/57]]
 * script tag onload/onerror/onreadystatechange actual behaviour (atomicity, order, etc etc)
