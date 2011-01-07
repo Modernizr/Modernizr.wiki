@@ -79,4 +79,4 @@
 #### thx!
 *Please edit this page to add more, or if you know of a way to detect, you can add that in.* :)
 
-Contributors: paulirish, jaubourg, rwaldron, zachleat, snover, devongovett, rgrove, savetheclocktower, getify, garann
+Contributors: paulirish, jaubourg, rwaldron, zachleat, snover, devongovett, rgrove, savetheclocktower, getify, garann, jdalton
