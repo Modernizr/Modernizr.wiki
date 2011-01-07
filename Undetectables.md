@@ -58,7 +58,7 @@
 * ie6 css bugs like [[duplicate characters bug |http://www.positioniseverything.net/explorer/dup-characters.html]]
 * IE display transparency bug on height > 4096px
 * CSS Generated Content support
-  * Solution: using generated content to alter the width or height of an element ([[Dirty example |http://jsfiddle.net/z7fTg/2/]])
+  * (Updated: include checking level of support, e.g., Firefox 3.5 partial support) Solution: using generated content to alter the width or height of an element ([[Dirty example (updated) |http://jsfiddle.net/z7fTg/6/]])
 * False positives for box-shadow, border-radius, etc (happens in Aurora/Midori/etc) [[issue 169 |https://github.com/Modernizr/Modernizr/issues#issue/169]]
 * `pointer-events` false positive in Opera
 * `position:fixed` support in iOS and Android
