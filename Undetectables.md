@@ -13,6 +13,7 @@
 * File Drag 'n Drop (webkit doesnt expose a global DataTransfer constuctor to inspect) [[issue 57|https://github.com/Modernizr/Modernizr/issues#issue/57]]
 * webforms UI: datepicker, colorpicker UIs cannot be detected, only the associated constraint validation
 * inability to edit things in contenteditable/designMode in mobile Webkit browsers.
+* <datalist> support (Safari 5.0.X pretends it has support)
 
 
 ### Audio/Video
