@@ -20,6 +20,7 @@
 * HTML5 video `readyState` is inconsistent across webkit(4) and moz(3) 
 * `canPlayType()` results on mobile are unreliable
 * `preload` attribute support, can't be tested without bandwidth-consuming tests (Chrome has implemented the preload-IDL, but not the feature)
+* `loop` attribute support, can't be tested without bandwidth-consuming tests (support for this attribute is practically non-existent)
 
 ### Networking
 * script tag onload/onerror/onreadystatechange actual behaviour (atomicity, order, etc etc)
