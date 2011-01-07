@@ -41,8 +41,6 @@
 ### Events
 * keyboard event bugs, especially related to the `keydown/keypress` events, and the `keyCode/charCode` event properties.  
   * Best documented and fixed by the [[Google Closure guys |http://code.google.com/p/closure-library/source/browse/trunk/closure/goog/events/keyhandler.js]]
-* the order (and reliability) of mousedown, click, and mouseup events (especially if a mousedblclick is happening)
-   * especially when fired on a form element like a checkbox, reliability of state update of the element compared to when the events fire
 * whether a scroll wheel event is coming from a continuous device like a trackpad or the Magic Mouse or from a traditional clicking scroll wheel (in webkit).  
   * An event like `MozMousePixelScroll` would be nice to have standardized, since that gives consistent numbers in both circumstances.
 * `onhashchange` is case insensitive in IE8 (maybe 9 too?), all others are case sensitive (HTML5 requires case sensitivity). Can't be detected without actually triggering a hashchange event.
@@ -58,7 +56,7 @@
   * Solution: using generated content to alter the width or height of an element ([[Dirty example |http://jsfiddle.net/z7fTg/2/]])
 * False positives for box-shadow, border-radius, etc (happens in Aurora/Midori/etc) [[issue 169 |https://github.com/Modernizr/Modernizr/issues#issue/169]]
 * `pointer-events` false positive in Opera
-* `position:fixed`` support in iOS and Android
+* `position:fixed` support in iOS and Android
 
 
 ### Edge cases
