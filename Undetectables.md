@@ -46,7 +46,8 @@
 * whether a scroll wheel event is coming from a continuous device like a trackpad or the Magic Mouse or from a traditional clicking scroll wheel (in webkit).  
   * An event like `MozMousePixelScroll` would be nice to have standardized, since that gives consistent numbers in both circumstances.
 * `onhashchange` is case insensitive in IE8 (maybe 9 too?), all others are case sensitive (HTML5 requires case sensitivity). Can't be detected without actually triggering a hashchange event.
-* if a browser supports the DOMContentLoaded event itself cannot be detected or not. you can add an event listerner and hope it fires, and fall back to other things like `document.readyState` or `window.onload` (or in IE, the `doScroll` hack). but you're basically doing implicit inferencing/forking with these fallbacks. there should be a feature-detect for DOMContentLoaded like `(DOMContentLoaded in window)` or something.
+* support for `DOMContentLoaded`. 
+  * You can add an event listerner and hope,  fall back to `document.readyState` or `window.onload` or in IE, the `doScroll` hack. 
 
 
 ### CSS
@@ -65,7 +66,7 @@
 ### Edge cases
 * IE CSS bug where certain types of positioning of an &lt;input type=text> element can cause that element's autocomplete box to not render at the same location as the actual input box.
 * strange treatment of &lt;!-- --> comment nodes in the DOM (in IE)... like in some cases, a comment node will be moved to be a child of the previous element even though it's not a child proper. Can cause things like :empty to fail differently.
-* if events and timers fire during the time when the browser is being resized (or scrolled), some browsers "queue" these events/repaints, others continuously fire them. if they aren't continuoulsy fired, you can't for instance keep an element's position smoothly updated in response to resize/scroll, it will "jump" after a brief delay after the active resizing/scrolling pauses.
+* resize event firing rate. e.g. you can't keep an element's position smoothly updated in response to resize or scroll.
 
 
 ### General undetectables
