@@ -46,6 +46,7 @@
 * whether a scroll wheel event is coming from a continuous device like a trackpad or the Magic Mouse or from a traditional clicking scroll wheel (in webkit).  
   * An event like `MozMousePixelScroll` would be nice to have standardized, since that gives consistent numbers in both circumstances.
 * `onhashchange` is case insensitive in IE8 (maybe 9 too?), all others are case sensitive (HTML5 requires case sensitivity). Can't be detected without actually triggering a hashchange event.
+* if a browser supports the DOMContentLoaded event itself cannot be detected or not. you can add an event listerner and hope it fires, and fall back to other things like `document.readyState` or `window.onload` (or in IE, the `doScroll` hack). but you're basically doing implicit inferencing/forking with these fallbacks. there should be a feature-detect for DOMContentLoaded like `(DOMContentLoaded in window)` or something.
 
 
 ### CSS
