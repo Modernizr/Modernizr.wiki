@@ -9,7 +9,7 @@
 ## The list of Undetectables:
 
 ### HTML5
-* registerProtocolHandler() support (exists in webkit but doesnt do anything)
+* `registerProtocolHandler()` support (exists in webkit but doesnt do anything)
 * File Drag 'n Drop (webkit doesnt expose a global DataTransfer constuctor to inspect) [[issue 57|https://github.com/Modernizr/Modernizr/issues#issue/57]]
 * webforms UI: datepicker, colorpicker UIs cannot be detected, only the associated constraint validation
 * inability to edit things in contenteditable/designMode in mobile Webkit browsers.
@@ -17,14 +17,14 @@
 
 ### Audio/Video
 * `timeupdate` video/audio event fires inconsistently across webkit and moz
-* HTML5 video readyState is inconsistent across webkit(4) and moz(3) 
-* canPlayType() results on mobile are unreliable
-* preload attribute support (video/audio), can't be tested without bandwidth-consuming tests (Chrome has implemented the preload-IDL, but not the feature)
+* HTML5 video `readyState` is inconsistent across webkit(4) and moz(3) 
+* `canPlayType()` results on mobile are unreliable
+* `preload` attribute support, can't be tested without bandwidth-consuming tests (Chrome has implemented the preload-IDL, but not the feature)
 
 ### Networking
 * script tag onload/onerror/onreadystatechange actual behaviour (atomicity, order, etc etc)
 * link tag / stylesheet onload actual behaviour (exists in webkit / ff but never fires)
-* [[Browserscope Networking Results |http://www.browserscope.org/?category=network&]] (|| script, css, etc)
+* Network related metrics, a la the [[Browserscope Networking Results |http://www.browserscope.org/?category=network&]] (|| script, css, etc)
 
 
 
@@ -39,10 +39,10 @@
 
 
 ### Events
-* keyboard event bugs, especially related to the keydown/keypress events, and the keyCode/charCode event properties.  
+* keyboard event bugs, especially related to the `keydown/keypress` events, and the `keyCode/charCode` event properties.  
   * Best documented and fixed by the [[Google Closure guys |http://code.google.com/p/closure-library/source/browse/trunk/closure/goog/events/keyhandler.js]]
 * whether a scroll wheel event is coming from a continuous device like a trackpad or the Magic Mouse or from a traditional clicking scroll wheel (in webkit).  
-  * An event like MozMousePixelScroll would be nice to have standardized, since that gives consistent numbers in both circumstances.
+  * An event like `MozMousePixelScroll` would be nice to have standardized, since that gives consistent numbers in both circumstances.
 * `onhashchange` is case insensitive in IE8 (maybe 9 too?), all others are case sensitive (HTML5 requires case sensitivity). Can't be detected without actually triggering a hashchange event.
 
 
@@ -55,12 +55,12 @@
 * CSS Generated Content support
   * Solution: using generated content to alter the width or height of an element ([[Dirty example |http://jsfiddle.net/z7fTg/2/]])
 * False positives for box-shadow, border-radius, etc (happens in Aurora/Midori/etc) [[issue 169 |https://github.com/Modernizr/Modernizr/issues#issue/169]]
-* pointer-events false positive in Opera
-* position:fixed support in iOS and Android
+* `pointer-events` false positive in Opera
+* `position:fixed`` support in iOS and Android
 
 
 ### Edge cases
-* strange CSS bug (I think IE only) where certain types of positioning of an &lt;input type=text> element can cause that element's autocomplete box to not render at the same location as the actual input box.
+* IE CSS bug where certain types of positioning of an &lt;input type=text> element can cause that element's autocomplete box to not render at the same location as the actual input box.
 * strange treatment of &lt;!-- --> comment nodes in the DOM (in IE)... like in some cases, a comment node will be moved to be a child of the previous element even though it's not a child proper. Can cause things like :empty to fail differently.
 
 
