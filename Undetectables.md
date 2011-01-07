@@ -64,6 +64,7 @@
 ### Edge cases
 * IE CSS bug where certain types of positioning of an &lt;input type=text> element can cause that element's autocomplete box to not render at the same location as the actual input box.
 * strange treatment of &lt;!-- --> comment nodes in the DOM (in IE)... like in some cases, a comment node will be moved to be a child of the previous element even though it's not a child proper. Can cause things like :empty to fail differently.
+* if events and timers fire during the time when the browser is being resized (or scrolled), some browsers "queue" these events/repaints, others continuously fire them. if they aren't continuoulsy fired, you can't for instance keep an element's position smoothly updated in response to resize/scroll, it will "jump" after a brief delay after the active resizing/scrolling pauses.
 
 
 ### General undetectables
