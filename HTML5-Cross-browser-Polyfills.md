@@ -83,6 +83,9 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[jquery.html5form](http://www.matiasmancini.com.ar/jquery-plugin-ajax-form-validation-html5.html)** by Matias Mancini
 * **[jquery.HTML5Support](https://github.com/amiel/html5support)** (supports placeholder and autofocus) by Amiel Martin
 
+## accessibility/ARIA
+* **[accessifyhtml5.js](https://github.com/yatil/accessifyhtml5.js)**
+
 ## web workers
 * *(personally i can't think of a good reason to use fake workers.. just sayin')*
 * **[[fakeworker |http://code.google.com/p/fakeworker-js/]]**
