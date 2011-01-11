@@ -9,7 +9,7 @@
 ## The list of Undetectables:
 
 ### HTML5
-* `registerProtocolHandler()` support (exists in webkit but doesnt do anything)
+* `registerProtocolHandler()` support (exist[[ed|http://code.google.com/p/chromium/issues/detail?id=44984]] in webkit but doesnt do anything, still live in iOS/Android likely.)
 * File Drag 'n Drop (webkit doesnt expose a global DataTransfer constuctor to inspect) [[issue 57|https://github.com/Modernizr/Modernizr/issues#issue/57]]
 * webforms UI: datepicker, colorpicker UIs cannot be detected, only the associated constraint validation
 * inability to edit things in contenteditable/designMode in mobile Webkit browsers.
