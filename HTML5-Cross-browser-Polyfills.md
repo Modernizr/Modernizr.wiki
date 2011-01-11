@@ -127,8 +127,12 @@ Looking for a way to conditionally load these scripts client-side based on featu
 ##  `<details>` and `<summary>`
 * **[[<details> fallback via jQuery|http://mathiasbynens.be/notes/html5-details-jquery]]** by Mathias Bynens
 
-## Support for `<output>`, `<progress>`, `<meter>`, `<menu>`, `<command>`, `<datalist>`, `<keygen>` elements..
+## Support for `<output>`, `<progress>`, `<meter>`, `<menu>`, `<command>`,  `<keygen>` elements..
 * none yet!
+
+## `<datalist>`
+* **[[datalist fallback|http://adactio.com/journal/4272/]]** by adactio. Not a polyfill, but it's done with PE. 
+* real polyfill wanted!
 
 ## drag n drop
 * none yet!
