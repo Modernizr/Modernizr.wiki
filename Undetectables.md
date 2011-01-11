@@ -23,8 +23,8 @@
 * `loop` attribute support, can't be tested without bandwidth-consuming tests (support for this attribute is practically non-existent)
 
 ### Networking
-* script tag onload/onerror/onreadystatechange actual behaviour (atomicity, order, etc etc)
-* link tag / stylesheet onload actual behaviour (exists in webkit / ff but never fires)
+* `script` tag onload/onerror/onreadystatechange actual behaviour (atomicity, order, etc etc)
+* `link` tag / stylesheet onload actual behaviour (exists in webkit / ff but never fires)
 * Network related metrics, a la the [[Browserscope Networking Results |http://www.browserscope.org/?category=network&]] (|| script, css, etc)
 
 
@@ -35,7 +35,7 @@
 * FOUT behavior of Gecko's @font-face support
 * font rendering (like smoothing, anti-aliasing, font-weight diffs among browsers/platforms)
 * consistent rendering ( in the page and alert() dialogs) of HTML entities
-* proper handling of CSS text-overflow:elipsis behavior on text
+* proper handling of CSS `text-overflow:elipsis` behavior on text
 
 
 
@@ -60,14 +60,14 @@
 * IE display transparency bug on height > 4096px
 * CSS Generated Content support
   * (Updated) Solution: using generated content to alter the width or height of an element ([[Dirty example (updated) |http://jsfiddle.net/z7fTg/7/]]) [example now checks for partial CSS2 support, .e.g, Firefox < 3.5, and CSS3 support]
-* False positives for box-shadow, border-radius, etc (happens in Aurora/Midori/etc) [[issue 169 |https://github.com/Modernizr/Modernizr/issues#issue/169]]
+* False positives for `box-shadow`, `border-radius`, etc (happens in Aurora/Midori/etc) [[issue 169 |https://github.com/Modernizr/Modernizr/issues#issue/169]]
 * `pointer-events` false positive in Opera
 * `position:fixed` support in iOS and Android
 
 
 ### Edge cases
-* IE CSS bug where certain types of positioning of an &lt;input type=text> element can cause that element's autocomplete box to not render at the same location as the actual input box.
-* strange treatment of &lt;!-- --> comment nodes in the DOM (in IE)... like in some cases, a comment node will be moved to be a child of the previous element even though it's not a child proper. Can cause things like :empty to fail differently.
+* IE CSS bug where certain types of positioning of an `<input type=text>` element can cause that element's autocomplete box to not render at the same location as the actual input box.
+* strange treatment of `<!-- -->` comment nodes in the DOM (in IE)... like in some cases, a comment node will be moved to be a child of the previous element even though it's not a child proper. Can cause things like `:empty` to fail differently.
 * resize event firing rate. e.g. you can't keep an element's position smoothly updated in response to resize or scroll.
 
 
@@ -82,4 +82,4 @@
 #### thx!
 *Please edit this page to add more, or if you know of a way to detect, you can add that in.* :)
 
-Contributors: paulirish, jaubourg, rwaldron, zachleat, snover, devongovett, rgrove, savetheclocktower, getify, garann, jdalton, michaelbrundage
+Contributors: paulirish, jaubourg, rwaldron, zachleat, snover, devongovett, rgrove, savetheclocktower, getify, garann, jdalton, michaelbrundage, necolas
