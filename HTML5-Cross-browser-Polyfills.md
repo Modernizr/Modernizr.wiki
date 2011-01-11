@@ -60,6 +60,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 ### audio
 * **[[jPlayer | http://github.com/happyworm/jPlayer]]** custom <audio> player with jQuery dependency, flash fallback
+* **[[audio.js | http://kolber.github.com/audiojs]]** custom <audio> player, flash fallback by ab+c
 
 ## web sql database
 * **[[clientdb.js |http://bitbucket.org/malde/bespin-malde/src/16664c5e59e4/frontend/js/db/clientdb.js]]**   *requires gears. non-html5 api*
