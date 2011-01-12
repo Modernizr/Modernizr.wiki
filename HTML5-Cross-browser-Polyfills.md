@@ -176,6 +176,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
   * Implements ES5 accessors (getters and setters) for browsers supporting legacy methods and/or legacy methods for browsers supporting ES5.
 * **[[getters and setters |http://blogs.msdn.com/b/ie/archive/2010/09/07/transitioning-existing-code-to-the-es5-getter-setter-apis.aspx]]** by the IE team. 
   * pick up get/set'ers for DOM elements in IE8
+* **[[json2.js |https://github.com/douglascrockford/JSON-js/blob/master/json2.js]]** by doug crockford
 
 ## css3 selectors
 * **[[selectivizr |http://selectivizr.com/]]**
