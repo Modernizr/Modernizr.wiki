@@ -132,7 +132,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 ## `<datalist>`
 * **[[datalist fallback|http://adactio.com/journal/4272/]]** by adactio. Not a polyfill, but it's done with PE. 
-* **[Webshims Lib](http://afarkas.github.com/webshim/demos/)** has support for datalist-element (includes input[list], input[selectedOption], datlist[options]) by Alexander Farkas
+* **[Webshims Lib](http://afarkas.github.com/webshim/demos/)** has support for datalist-element (includes input[list], input[selectedOption], datalist[options]) by Alexander Farkas
 
 ## drag n drop
 * none yet!
