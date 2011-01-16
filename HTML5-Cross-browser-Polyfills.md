@@ -80,7 +80,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[jQuery-Placeholder |http://github.com/danielstocks/jQuery-Placeholder]]** by Daniel Stocks
 * **[placeholder.js](http://github.com/NV/placeholder.js)** by NV. Both jQuery and pure JS versions
 * **[Accessible and unobtrusive slider / `<input type=range>` polyfill](http://github.com/freqdec/fd-slider)** by Brian McAllister
-* **[`<input type=range` shim for Firefox 4](https://github.com/fryn/html5slider)** by Frank Yan
+* **[`<input type=range>` shim for Firefox 4](https://github.com/fryn/html5slider)** by Frank Yan
 * **[Webshims Lib](http://afarkas.github.com/webshim/demos/)** several Polyfills including Constraint Validation and several input-widgets by Alexander Farkas
 * **[jquery.html5form](http://www.matiasmancini.com.ar/jquery-plugin-ajax-form-validation-html5.html)** by Matias Mancini
 * **[jquery.HTML5Support](https://github.com/amiel/html5support)** (supports placeholder and autofocus) by Amiel Martin
