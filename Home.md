@@ -64,6 +64,8 @@ Modernizr - a JavaScript library allowing you to use CSS3 & HTML5 while maintain
         return !!document.createElement('track').track;
     });
    
+    // media queries test must be added into the source... (for now)
+    tests['mediaqueries'] = function(){ return testMediaQuery('only all'); }
 
     var hasStrictMode = (function(){ "use strict"; return !this; })(); // via kangax
 
