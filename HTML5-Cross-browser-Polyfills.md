@@ -195,7 +195,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 ## css3 media queries
 * **[[css3-mediaqueries-js |http://code.google.com/p/css3-mediaqueries-js/]]**
-* **[[matchMedia |https://gist.github.com/710855]]** by Scott Jehl, Paul Irish
+* **[[matchMedia |https://gist.github.com/786768/]]** by Scott Jehl, Paul Irish
   * A standardized way to check media query matching in script.
 
 ## Mixed!
