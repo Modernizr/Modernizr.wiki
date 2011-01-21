@@ -4,9 +4,18 @@ Modernizr - a JavaScript library allowing you to use CSS3 & HTML5 while maintain
 ### [[HTML5 Cross browser Polyfills]]
 ^ that has a lot of super useful links. Check it for sure.
 ### [[Undetectables]]
+^ things that maybe cannot be feature detected.
 
 ## modernizr lite
 [[modernizr lite gist |http://gist.github.com/598008]] just the basics.
+
+
+## Server-side implementations
+* [[modernizr-server|http://github.com/jamesgpearce/modernizr-server]] (php)
+* [[gwtmodernizr|http://code.google.com/p/gwtmodernizr/]]
+* [[rack modernizr|https://github.com/marshally/rack-modernizr]] (ruby)
+* [[django modernizr|https://github.com/dgouldin/django-modernizr]]
+
 
 
 ## Additional Tests, not in Modernizr core:
@@ -93,5 +102,3 @@ Modernizr - a JavaScript library allowing you to use CSS3 & HTML5 while maintain
 
 * [[Polymaps|http://polymaps.org/]]
 * [[HTML5Widgets|http://www.useragentman.com/blog/2010/07/27/cross-browser-html5-forms-using-modernizr-webforms2-and-html5widgets/]]
-* [[modernizr-server|http://github.com/jamesgpearce/modernizr-server]]
-
