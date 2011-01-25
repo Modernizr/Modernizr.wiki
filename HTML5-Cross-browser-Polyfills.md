@@ -97,6 +97,8 @@ Looking for a way to conditionally load these scripts client-side based on featu
 ## websockets
 * **[[socket.io | http://socket.io/]]** by guillermo rauch
   * abstracts API and adds features
+* **[[kaazing websocket gateway |http://kaazing.com/products/kaazing-websocket-gateway.html]]** 
+  * commercial product. pure polyfill.
 * **[[web-socket-js |http://github.com/gimite/web-socket-js/]]**
   * supports CORS fallback
 * **[[atmosphere jquery plugin |http://jfarcand.wordpress.com/2010/06/15/using-atmospheres-jquery-plug-in-to-build-applicationsupporting-both-websocket-and-comet/]]**
