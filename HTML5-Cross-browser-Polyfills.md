@@ -135,7 +135,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 ## `dataset` property (for use with custom `data-*` attributes)
 
-* **[`dataset` fallback](http://eligrey.com/blog/post/html-5-dataset-support) by Eli Grey
+* **[`dataset` fallback](http://eligrey.com/blog/post/html-5-dataset-support)** by Eli Grey
 
 ## `<datalist>`
 * **[[datalist fallback|http://adactio.com/journal/4272/]]** by adactio. Not a polyfill, but it's done with PE. 
