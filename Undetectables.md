@@ -35,7 +35,7 @@
 * FOUT behavior of Gecko's @font-face support
 * font rendering (like smoothing, anti-aliasing, font-weight diffs among browsers/platforms)
 * consistent rendering ( in the page and alert() dialogs) of HTML entities
-* proper handling of CSS `text-overflow:elipsis` behavior on text
+* proper handling of CSS `text-overflow:ellipsis` behavior on text
 
 
 
