@@ -198,6 +198,8 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[Flexie |http://github.com/doctyper/flexie]]** by doctyper
   * Flexible box model. (flexbox) Supports: box-orient, box-align, box-direction, box-pack, box-flex, box-ordinal-group
 * **[[CSS Template Layout jQuery plug-in |http://css-template-layout.googlecode.com]]** by Alexis Deveria
+* **[[Scoped Styles |http://github.com/thingsinjars/jQuery-Scoped-CSS-plugin]]** by Simon Madine
+  *  jQuery Plugin to enable the scoped attribute on style blocks so they only affect their parent element's children.
 
 ## css3 media queries
 * **[[css3-mediaqueries-js |http://code.google.com/p/css3-mediaqueries-js/]]**
