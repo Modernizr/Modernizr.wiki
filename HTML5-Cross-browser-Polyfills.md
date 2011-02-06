@@ -173,6 +173,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[pmxdr |http://purl.eligrey.com/github/pmxdr]]** by Eli Grey.
   * Implements a cross-domain XHR. Note that sites being requested must have a pmxdr host.
 * **[[flXHR |http://flxhr.flensed.com/]]** by kyle simpson
+  * Provides XHR API using Flash transport mechanism. Target server must have a crossdomain.xml policy file.
 
 ## `document.head`
 * **[`document.head`](http://mathiasbynens.be/notes/document-head)**
