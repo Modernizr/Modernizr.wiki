@@ -212,6 +212,9 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[jQuery Media Helpers | https://github.com/scottjehl/jQuery-Media-Helpers]]** by Scott Jehl
   * Some media query and cross-browser responsive design helpers, abstracted from jQuery Mobile
 
+## Microdata API
+* **[[microdatajs | http://gitorious.org/microdatajs]]** by Philip Jägenstedt
+
 ## Mixed!
 * **[Webshims Lib](http://afarkas.github.com/webshim/demos/)** several Polyfills using lightweight capability based loading concept (shiv, innershiv, canvas, forms, ES5, localStorage/sessionStorage, JSON, geolocation) by Alexander Farkas
 
