@@ -25,6 +25,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[excanvas |http://code.google.com/p/explorercanvas/]]** by google, erik arvidsson
 * **[[slcanvas project|http://slcanvas.codeplex.com]]** ([[Original Silverlight bridge |http://blogs.msdn.com/b/delay/archive/2009/08/24/using-one-platform-to-build-another-html-5-s-canvas-tag-implemented-using-silverlight.aspx]], [[demo page|http://paulirish.com/work/canvasShims/]])
 * **[[canvas-text |http://code.google.com/p/canvas-text/]]** *only necessary for canvastext in IE, really*
+* **[[fxCanvas|http://burzak.com/proj/fxcanvas/]]**
 
 ## web storage
 * **[[storage polyfill |http://gist.github.com/350433]]** by remy sharp
