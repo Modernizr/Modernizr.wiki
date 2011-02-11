@@ -143,7 +143,8 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[Webshims Lib](http://afarkas.github.com/webshim/demos/)** has support for datalist-element (includes input[list], input[selectedOption], datalist[options]) by Alexander Farkas
 
 ## drag n drop
-* none yet!
+* **[[dropfile.js|http://sandbox.knarly.com/js/dropfiles/]]** by Andrew Dodson
+  * Creates the FileReader part of the [FileAPI](http://www.w3.org/TR/FileAPI/)
 
 ## Device access via `<device>`
 * none yet, but this [[webcam glue code|http://www.peternitsch.net/blog/?p=741]] might be a good start. [[w3c device spec|http://dev.w3.org/html5/html-device/]]
