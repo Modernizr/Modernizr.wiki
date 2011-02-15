@@ -49,7 +49,8 @@ Looking for a way to conditionally load these scripts client-side based on featu
   * swf player that mimics HTML5 media API. consistent UI across browsers and flash. `<track>` support
 * **[[html5media |http://github.com/etianen/html5media]]** 
   * *uses flowplayer swf for fallback*
-* **[[videojs |http://videojs.com/]]**
+* **[[video.js |http://videojs.com/]]** by Zencoder
+  * Device fixes. `<track>` support
 * **[[playr |http://www.delphiki.com/html5/playr/]]** 
   * includes `<track>` support
 * **[[video for everybody| http://camendesign.com/code/video_for_everybody]]** by kroc camen
