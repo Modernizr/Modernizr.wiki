@@ -186,7 +186,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[`document.head`](http://mathiasbynens.be/notes/document-head)**
 
 ## DOM Level 3
-* **[Flow](http://flowjs.com)
+* **[Flow](http://flowjs.com)**
 
 ## ECMAScript 5
 * **[[es5-shim |http://github.com/kriskowal/es5-shim/]]** by kris kowal, tom robinson, community.
