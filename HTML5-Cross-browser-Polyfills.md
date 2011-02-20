@@ -152,7 +152,8 @@ Looking for a way to conditionally load these scripts client-side based on featu
   * Creates the FileReader part of the [FileAPI](http://www.w3.org/TR/FileAPI/)
 
 ## Device access via `<device>`
-* none yet, but this [[webcam glue code|http://www.peternitsch.net/blog/?p=741]] might be a good start. [[w3c device spec|http://dev.w3.org/html5/html-device/]]
+* [[jQuery webcam plugin| http://www.xarg.org/project/jquery-webcam-plugin/]] is not quite a polyfill but useful!
+* also this [[webcam glue code|http://www.peternitsch.net/blog/?p=741]] might be a good start. [[w3c device spec|http://dev.w3.org/html5/html-device/]]
 
 ## UndoManager
 * None yet! [[w3c Specification|http://dev.w3.org/html5/spec-author-view/dnd.html#the-undomanager-interface]]
