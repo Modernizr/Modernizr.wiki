@@ -205,6 +205,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[CSS Sandpaper |http://www.useragentman.com/blog/2010/03/09/cross-browser-css-transforms-even-in-ie/]]** by Zoltan Hawryluk
 
 ## css3 styles
+* **[[jQuery Css3 Finalize |https://github.com/codler/jQuery-Css3-Finalize]]** by Han Lin Yap
 * **[[css3pie |http://css3pie.com/]]**
   * supports: border-radius, box-shadow, multiple backgrounds, basic linear gradients
 * **[[Flexie |http://github.com/doctyper/flexie]]** by doctyper
