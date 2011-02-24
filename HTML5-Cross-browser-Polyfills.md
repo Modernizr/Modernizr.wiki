@@ -61,6 +61,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 ### video timed track (subtitles)
 * **[[videosub |http://www.storiesinflight.com/js_videosub/]]**
 * **[[JSCaptions |https://bitbucket.org/tagawa/jscaptions]]** by Daniel Davis
+* **[[Captionator |https://github.com/cgiffard/Captionator]]** by Christopher Giffard (aims to support complete spec)
 
 ### audio
 * **[[jPlayer | http://github.com/happyworm/jPlayer]]** custom <audio> player with jQuery dependency, flash fallback
