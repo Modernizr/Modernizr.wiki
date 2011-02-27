@@ -1,18 +1,18 @@
 # The Undetectables
-# These things cannot be feature detected
 
-#### They must rely on either 
+These things cannot be feature detected. They must rely on either:
+
 1. UA sniffing 
-1. Browser inferences
-1. Providing the same (slow) fix to everyone
+2. Browser inferences
+3. Providing the same (slow) fix to everyone
 
-## The list of Undetectables:
+## Categories of Undetectables:
 
 ### HTML5
 * `registerProtocolHandler()` support (exist[[ed|http://code.google.com/p/chromium/issues/detail?id=44984]] in webkit but doesnt do anything, still live in iOS/Android likely.)
 * File Drag 'n Drop (webkit doesnt expose a global DataTransfer constuctor to inspect) [[issue 57|https://github.com/Modernizr/Modernizr/issues#issue/57]]
 * webforms UI: datepicker, colorpicker UIs cannot be detected, only the associated constraint validation
-* inability to edit things in contenteditable/designMode in mobile Webkit browsers.
+* inability to edit things in contenteditable/designMode in mobile Webkit browsers
 
 
 ### Audio/Video
@@ -50,6 +50,8 @@
 * IE8 in compatibility view mode has `onhashchange`, but doesn't support it.  Workaround is to test for `document.documentMode && document.documentMode >= 9`.
 * support for `DOMContentLoaded`. 
   * You can add an event listerner and hope,  fall back to `document.readyState` or `window.onload` or in IE, the `doScroll` hack. 
+* `submit` + [`required` attribute](http://www.w3.org/TR/html5/common-input-element-attributes.html#attr-input-required) for form inputs: browsers that support this HTML5 attribute can **cancel** the form submit if required values are missing, but the "submit" **event still bubbles up** (Opera, Firefox 4) and it can't be detected that `preventDefault()` is called on it
+* `focusin` & `focusout`: it looks like it can't be detected if these events bubble up; their implementation (as well as that of `focus` and `blur`, which shouldn't bubble) is inconsistent—for instance, `focusin/out` doesn't bubble in Mobile Safari
 
 
 ### CSS
@@ -80,7 +82,8 @@
   * Whether a CSS transition can use (or did use) [accelerated compositing](https://trac.webkit.org/wiki/QtWebKitGraphics#Acceleratedcompositing). If an effect isn't going to be hardware-accelerated, then a setTimeout animation is often more performant than a non-accelerated CSS transition. No reliable way to measure the framerate of a CSS transition. 
 
 
-#### thx!
-*Please edit this page to add more, or if you know of a way to detect, you can add that in.* :)
+## This might not be a complete list
 
-Contributors: paulirish, jaubourg, rwaldron, zachleat, snover, devongovett, rgrove, savetheclocktower, getify, garann, jdalton, michaelbrundage, necolas
+Add to the list if you know more Undetectables. Likewise, link to possible solutions if you think an item listed here can be feature-detected.
+
+Contributors: paulirish, jaubourg, rwaldron, zachleat, snover, devongovett, rgrove, savetheclocktower, getify, garann, jdalton, michaelbrundage, necolas, mislav
