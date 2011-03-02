@@ -127,6 +127,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[Benjamin Lupton's History.js |https://github.com/balupton/History.js]]** *maybe?*
 
 ## EventSource
+* **[[EventSource |https://github.com/remy/polyfills/blob/master/EventSource.js]]** by Remy Sharp
 * **[[jQuery.EventSource |http://github.com/rwldrn/jquery.eventsource]]** by rick waldron
 
 
