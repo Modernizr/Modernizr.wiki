@@ -136,12 +136,12 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * Here’s a **[[basic CSS fallback |http://sideshowbarker.net/2009/11/13/html5-ruby/#comment-3388]]**
 
 ##  `<details>` and `<summary>`
-* **[[<details> fallback via jQuery|http://mathiasbynens.be/notes/html5-details-jquery]]** by Mathias Bynens
+* **[[`<details>` fallback via jQuery|http://mathiasbynens.be/notes/html5-details-jquery]]** by Mathias Bynens
 
 ## `<meter>`
-* **[[<meter> fallback|https://gist.github.com/667320]] by strings28
+* **[[`<meter>` fallback|https://gist.github.com/667320]]** by strings28
 
-## Support for `<output>`, `<progress>`, `<meter>`, `<menu>`, `<command>`,  `<keygen>` elements..
+## Support for `<output>`, `<progress>`, `<menu>`, `<command>`,  `<keygen>` elements..
 * none yet!
 
 ## `dataset` property (for use with custom `data-*` attributes)
