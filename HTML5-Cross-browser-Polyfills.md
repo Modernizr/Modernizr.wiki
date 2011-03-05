@@ -138,6 +138,9 @@ Looking for a way to conditionally load these scripts client-side based on featu
 ##  `<details>` and `<summary>`
 * **[[<details> fallback via jQuery|http://mathiasbynens.be/notes/html5-details-jquery]]** by Mathias Bynens
 
+## `<meter>`
+* **[[<meter> fallback|https://gist.github.com/667320]] by strings28
+
 ## Support for `<output>`, `<progress>`, `<meter>`, `<menu>`, `<command>`,  `<keygen>` elements..
 * none yet!
 
