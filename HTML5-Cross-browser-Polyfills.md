@@ -159,6 +159,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 ## Device access via `<device>`
 * [[jQuery webcam plugin| http://www.xarg.org/project/jquery-webcam-plugin/]] is not quite a polyfill but useful!
 * also this [[webcam glue code|http://www.peternitsch.net/blog/?p=741]] might be a good start. [[w3c device spec|http://dev.w3.org/html5/html-device/]]
+* No polyfills available yet for [[`ConnectionPeer`|http://www.whatwg.org/specs/web-apps/current-work/multipage/commands.html#peer-to-peer-connections]]
 
 ## UndoManager
 * None yet! [[w3c Specification|http://dev.w3.org/html5/spec-author-view/dnd.html#the-undomanager-interface]]
