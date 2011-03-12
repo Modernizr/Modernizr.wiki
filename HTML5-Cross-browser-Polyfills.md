@@ -221,6 +221,8 @@ Looking for a way to conditionally load these scripts client-side based on featu
   * jQuery Plugin to enable the scoped attribute on style blocks so they only affect their parent element's children.
 * **[[CSS3 - Multi Column |http://www.csscripting.com/css-multi-column/]]** by Cdric Savarese
   * supports: column-count, column-width, column-gap, column-rule
+* **[[jQuery Text Shadow|https://github.com/heygrady/textshadow]]** by heygrady
+  * text-shadow action via jQuery plugin API
 
 ## css3 media queries
 * **[[css3-mediaqueries-js |http://code.google.com/p/css3-mediaqueries-js/]]**
