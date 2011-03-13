@@ -129,7 +129,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 ## EventSource
 * **[[EventSource |https://github.com/remy/polyfills/blob/master/EventSource.js]]** by Remy Sharp
 * **[[jQuery.EventSource |http://github.com/rwldrn/jquery.eventsource]]** by rick waldron
-
+* **[[EventSource https://github.com/Yaffle/polyfills/blob/master/eventsource.js]]** by Yaffle
 
 ## Ruby
 * **[Cross-browser ruby annotations using CSS](http://www.useragentman.com/blog/2010/10/29/cross-browser-html5-ruby-annotations-using-css/)** by Zoltan Hawryluk
