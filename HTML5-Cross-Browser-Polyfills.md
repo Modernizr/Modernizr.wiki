@@ -123,15 +123,15 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 ## Browser State Management
 
+### HTML5 History API (pushState, replaceState, popState)
+* **[[History.js|https://github.com/balupton/history.js]]** (cross-compatibility between HTML5 browser implementations and optional hashchange fallback for HTML4 browsers) by Benjamin Lupton
+
 ### HTML4 Hashchange Event
 * **[[hashchange jQuery event |http://benalman.com/projects/jquery-hashchange-plugin/]]** by ben alman
 * **[[HistoryManager Mootools Plugin |http://mootools.net/forge/p/historymanager/]]** by arieh glazer
 * **[[SWFAddress |http://www.asual.com/swfaddress/]]** (popular among Flash developers) & **[[jQuery Address |http://www.asual.com/jquery/address/]]** by Asual DZZD
 * **[[jQuery History Plugin|https://balupton.com/projects/jquery-history]]** by Benjamin Lupton
 * **[[jQuery Ajaxy|http://balupton.com/projects/jquery-ajaxy]]** by Benjamin Lupton
-
-### HTML5 History API (pushState, replaceState, popState)
-* **[[History.js|https://github.com/balupton/history.js]]** (cross-compatibility between HTML5 browser implementations and optional hashchange fallback for HTML4 browsers) by Benjamin Lupton
 
 ## EventSource
 * **[[EventSource |https://github.com/remy/polyfills/blob/master/EventSource.js]]** by Remy Sharp
