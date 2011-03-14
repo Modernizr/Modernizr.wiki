@@ -29,14 +29,17 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[canvas-text |http://code.google.com/p/canvas-text/]]** *only necessary for canvastext in IE, really*
 * **[[fxCanvas|http://burzak.com/proj/fxcanvas/]]**
 
-## Web Storage
+## Web Storage (LocalStorage and SessionStorage)
 * **[[storage polyfill |http://gist.github.com/350433]]** by remy sharp
 * **[[sessionstorage |http://code.google.com/p/sessionstorage/]]** by andrea giammarchi 
-* **[[ssw |http://github.com/molily/javascript-client-side-session-storage]]**   *doesnt use html5 api*
-* **[[lawnchair |http://blog.westcoastlogic.com/lawnchair/]]** by brian leroux *doesnt use html5 api*
-* **[[jStorage |http://www.jstorage.info/]]**  *doesnt use html5 api*
-* **[[realStorage |http://code.google.com/p/realstorage/]]** *html5 api a subset of overall api*
-* **[[webstorage |http://github.com/TrippingTheBits/webStorage]]** by ryan westphal *doesnt use html5 api*
+* **[[Amplify.js |http://amplifyjs.com/]]** by appendTo *HTML5 API with fallbacks for HTML4 browsers (including IE6)*
+* **[[realStorage |http://code.google.com/p/realstorage/]]** *HTML5 API is a subset of overall API*
+
+### Non HTML5 API Solutions
+* **[[ssw |http://github.com/molily/javascript-client-side-session-storage]]**
+* **[[lawnchair |http://blog.westcoastlogic.com/lawnchair/]]** by brian leroux
+* **[[jStorage |http://www.jstorage.info/]]**
+* **[[webstorage |http://github.com/TrippingTheBits/webStorage]]** by ryan westphal
 
 
 ## Sectioning Elements
@@ -156,16 +159,16 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[datalist fallback|http://adactio.com/journal/4272/]]** by adactio. Not a polyfill, but it's done with PE. 
 * **[Webshims Lib](http://afarkas.github.com/webshim/demos/)** has support for datalist-element (includes input[list], input[selectedOption], datalist[options]) by Alexander Farkas
 
-## drag n drop
+## Drag and Drop
 * **[[dropfile.js|http://sandbox.knarly.com/js/dropfiles/]]** by Andrew Dodson
   * Creates the FileReader part of the [FileAPI](http://www.w3.org/TR/FileAPI/)
 
-## Device access via `<device>`
+## Device Access via `<device>`
 * [[jQuery webcam plugin| http://www.xarg.org/project/jquery-webcam-plugin/]] is not quite a polyfill but useful!
 * also this [[webcam glue code|http://www.peternitsch.net/blog/?p=741]] might be a good start. [[w3c device spec|http://dev.w3.org/html5/html-device/]]
 * No polyfills available yet for [[`ConnectionPeer`|http://www.whatwg.org/specs/web-apps/current-work/multipage/commands.html#peer-to-peer-connections]]
 
-## UndoManager
+## Undo Manager
 * None yet! [[w3c Specification|http://dev.w3.org/html5/spec-author-view/dnd.html#the-undomanager-interface]]
 * Michael Behan is working on a [[proof of concept for undoManager|http://pastie.org/1165455]]
 
@@ -179,7 +182,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * [[dynamicaudio.js |http://github.com/bfirsh/dynamicaudio.js]]
   * specs: [[incubator group proposed spec|http://chromium.googlecode.com/svn/trunk/samples/audio/specification/specification.html]], [[Mozilla Audio Data API (temporary)|https://wiki.mozilla.org/Audio_Data_API]] 
 
-## classList
+## ClassList
 * **[[classList.js |http://purl.eligrey.com/github/classList.js]]** by Eli Grey.
 
 ## Cross-Document/Domain Messaging (postMessage)
@@ -207,14 +210,14 @@ Looking for a way to conditionally load these scripts client-side based on featu
   * pick up get/set'ers for DOM elements in IE8
 * **[[json2.js |https://github.com/douglascrockford/JSON-js/blob/master/json2.js]]** by doug crockford
 
-## css3 selectors
+## CSS3 Selectors
 * **[[selectivizr |http://selectivizr.com/]]**
 
-## css3 transforms
+## CSS3 Transforms
 * **[[Transformie |http://transformie.com/index.html]]** by Paul Bakaus
 * **[[CSS Sandpaper |http://www.useragentman.com/blog/2010/03/09/cross-browser-css-transforms-even-in-ie/]]** by Zoltan Hawryluk
 
-## css3 styles
+## CSS3 Styles
 * **[[jQuery Css3 Finalize |https://github.com/codler/jQuery-Css3-Finalize]]** by Han Lin Yap
 * **[[css3pie |http://css3pie.com/]]**
   * supports: border-radius, box-shadow, multiple backgrounds, basic linear gradients
@@ -228,7 +231,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[jQuery Text Shadow|https://github.com/heygrady/textshadow]]** by heygrady
   * text-shadow action via jQuery plugin API
 
-## css3 media queries
+## CSS3 Media Queries
 * **[[css3-mediaqueries-js |http://code.google.com/p/css3-mediaqueries-js/]]**
 * **[[Respond |https://github.com/scottjehl/Respond]]** by Scott Jehl
   * A fast & lightweight polyfill for min/max-width CSS3 Media Queries (for IE 6-8, and more)
@@ -243,7 +246,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 ## Mixed!
 * **[Webshims Lib](http://afarkas.github.com/webshim/demos/)** several Polyfills using lightweight capability based loading concept (shiv, innershiv, canvas, forms, ES5, localStorage/sessionStorage, JSON, geolocation) by Alexander Farkas
 
-## everything!
+## Wverything!
 * **[[google chrome frame |http://code.google.com/chrome/chromeframe/]]**
   * not exactly a feature shim, but.. well.. it'll help. :)
 
