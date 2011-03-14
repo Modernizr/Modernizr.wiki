@@ -6,7 +6,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 # The All-In-One Entirely-Not-Alphabetical No-Bullshit Guide to HTML5 Fallbacks
 
-## svg 
+## SVG
 * **[[svgweb |http://code.google.com/p/svgweb/]]** by brad neuberg & others
   * fallback via Flash
 * **[[Raphaël |http://raphaeljs.com/]]** by dmitry baranovsky
@@ -18,10 +18,10 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[SIE SVG library|http://sie.sourceforge.jp/]]** by dhrname
   * fallback to VML for oldIE
 
-### svg smil
+### SVG smil
 * **[[fakesmil |http://leunen.d.free.fr/fakesmile/]]**
 
-## canvas
+## Canvas
 * **[[FlashCanvas |http://flashcanvas.net/]]** by Shinya Muramatsu
   * reported to have [[33x better performance|https://github.com/paulirish/lazyweb-requests/issues#issue/21]] than excanvas.
 * **[[excanvas |http://code.google.com/p/explorercanvas/]]** by google, erik arvidsson
@@ -29,7 +29,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[canvas-text |http://code.google.com/p/canvas-text/]]** *only necessary for canvastext in IE, really*
 * **[[fxCanvas|http://burzak.com/proj/fxcanvas/]]**
 
-## web storage
+## Web Storage
 * **[[storage polyfill |http://gist.github.com/350433]]** by remy sharp
 * **[[sessionstorage |http://code.google.com/p/sessionstorage/]]** by andrea giammarchi 
 * **[[ssw |http://github.com/molily/javascript-client-side-session-storage]]**   *doesnt use html5 api*
@@ -39,14 +39,14 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[webstorage |http://github.com/TrippingTheBits/webStorage]]** by ryan westphal *doesnt use html5 api*
 
 
-## sectioning elements
+## Sectioning Elements
 * **[[html5shim |http://code.google.com/p/html5shim]]** by remy sharp, jon neal & community
   * enables for print use, as well.
 * **[[innerShiv |http://jdbartlett.github.com/innershiv/]]** by joe bartlett
   * enables elements for innerhtml use
 
 
-## video
+## Video
 * **[[mediaelement.js |http://mediaelementjs.com/]]** by john dyer
   * swf player that mimics HTML5 media API. consistent UI across browsers and flash. `<track>` support
 * **[[html5media |http://github.com/etianen/html5media]]** 
@@ -58,22 +58,22 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[video for everybody| http://camendesign.com/code/video_for_everybody]]** by kroc camen
   * the granddaddy of `<video>` fallbacks. markup-based solution, works without javascript. a must read.
 
-### video timed track (subtitles)
+### Video Timed Track (subtitles)
 * **[[videosub |http://www.storiesinflight.com/js_videosub/]]**
 * **[[JSCaptions |https://bitbucket.org/tagawa/jscaptions]]** by Daniel Davis
 * **[[Captionator |https://github.com/cgiffard/Captionator]]** by Christopher Giffard (aims to support complete spec)
 
-### audio
+### Audio
 * **[[jPlayer | http://github.com/happyworm/jPlayer]]** custom <audio> player with jQuery dependency, flash fallback
 * **[[audio.js | http://kolber.github.com/audiojs]]** custom <audio> player, flash fallback by ab+c
 
-## web sql database
+## Web SQL Database
 * **[[clientdb.js |http://bitbucket.org/malde/bespin-malde/src/16664c5e59e4/frontend/js/db/clientdb.js]]**   *requires gears. non-html5 api*
 * **[[webstorageportabilitylayer |http://code.google.com/p/webstorageportabilitylayer/]]** *requires gears. non-html5 api*
 * **[[SQLjs |http://code.google.com/p/sqljs/]]** *requires gears. non-html5 api*
 * **[[DomSQL |http://code.google.com/p/dom-storage-query-language/]]** *non-html5 api*
 
-## webforms
+## Web Forms
 * **[[webforms2|http://code.google.com/p/webforms2/]]** by weston ruter
 * **[[h5Validate|http://ericleads.com/h5validate/]]** by Eric Hamilton
 * **[[html5 forms |http://dl.dropbox.com/u/598365/html5forms/html5forms.html]]** by diego perini
@@ -90,16 +90,17 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[jquery.html5form](http://www.matiasmancini.com.ar/jquery-plugin-ajax-form-validation-html5.html)** by Matias Mancini
 * **[jquery.HTML5Support](https://github.com/amiel/html5support)** (supports placeholder and autofocus) by Amiel Martin
 * **[gallery-html5-forms YUI3 gallery module](http://yuilibrary.com/gallery/show/html5-forms)** (HTML5-enable forms for legacy browsers; requires YUI3) by Matt Snider
-## accessibility/ARIA
+
+## Accessibility / ARIA
 * **[accessifyhtml5.js](https://github.com/yatil/accessifyhtml5.js)**
 
-## web workers
+## Web Workers
 * *(personally i can't think of a good reason to use fake workers.. just sayin')*
 * **[[fakeworker |http://code.google.com/p/fakeworker-js/]]**
 * **[[web worker api shim |http://html5-shims.googlecode.com/svn/trunk/demo/workers.html]]**
 
 
-## websockets
+## Web Sockets
 * **[[socket.io | http://socket.io/]]** by guillermo rauch
   * abstracts API and adds features
 * **[[kaazing websocket gateway |http://kaazing.com/products/kaazing-websocket-gateway.html]]** 
@@ -109,22 +110,25 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[atmosphere jquery plugin |http://jfarcand.wordpress.com/2010/06/15/using-atmospheres-jquery-plug-in-to-build-applicationsupporting-both-websocket-and-comet/]]**
   * fallback to comet long-polling
 
-## geolocation
+## Geo-Location
 * **[[geolocation shim |http://gist.github.com/366184]]** by paul irish
 * **[[geo-location-javascript |http://code.google.com/p/geo-location-javascript/]]**
   * mobile-centric: non-standard blackberry and webos tricks
 
-## application cache
+## Application Cache
 * **[[html5-gears |http://code.google.com/p/html5-gears/]]** by brad neuberg
 
-## hashchange / AJAX session history
+## Browser State Management
+
+### HTML4 Hashchange Event
 * **[[hashchange jQuery event |http://benalman.com/projects/jquery-hashchange-plugin/]]** by ben alman
 * **[[HistoryManager Mootools Plugin |http://mootools.net/forge/p/historymanager/]]** by arieh glazer
 * **[[SWFAddress |http://www.asual.com/swfaddress/]]** (popular among Flash developers) & **[[jQuery Address |http://www.asual.com/jquery/address/]]** by Asual DZZD
+* **[[jQuery History Plugin|https://balupton.com/projects/jquery-history]]** by Benjamin Lupton
+* **[[jQuery Ajaxy|http://balupton.com/projects/jquery-ajaxy]]** by Benjamin Lupton
 
-## history.pushState, history.replaceState, window.onpopstate
-* **[[Fortes's history.js |http://github.com/fortes/history.js/]]** *maybe?*
-* **[[Benjamin Lupton's History.js |https://github.com/balupton/History.js]]** *maybe?*
+### HTML5 History API (pushState, replaceState, popState)
+* **[[History.js|https://github.com/balupton/history.js]]** (cross-compatibility between HTML5 browser implementations and optional hashchange fallback for HTML4 browsers) by Benjamin Lupton
 
 ## EventSource
 * **[[EventSource |https://github.com/remy/polyfills/blob/master/EventSource.js]]** by Remy Sharp
