@@ -246,7 +246,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 ## Mixed!
 * **[Webshims Lib](http://afarkas.github.com/webshim/demos/)** several Polyfills using lightweight capability based loading concept (shiv, innershiv, canvas, forms, ES5, localStorage/sessionStorage, JSON, geolocation) by Alexander Farkas
 
-## Wverything!
+## Everything!
 * **[[google chrome frame |http://code.google.com/chrome/chromeframe/]]**
   * not exactly a feature shim, but.. well.. it'll help. :)
 
