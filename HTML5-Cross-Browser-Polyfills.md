@@ -36,7 +36,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[sessionstorage |http://code.google.com/p/sessionstorage/]]** by andrea giammarchi 
 * **[[Amplify.js |http://amplifyjs.com/]]** by appendTo *HTML5 API with fallbacks for HTML4 browsers (including IE6)*
 * **[[realStorage |http://code.google.com/p/realstorage/]]** *HTML5 API is a subset of overall API*
-
+* **[[YUI3 CacheOffline |http://developer.yahoo.com/yui/3/cache/#offline]]** by YUI team
 ### Non HTML5 API Solutions
 * **[[ssw |http://github.com/molily/javascript-client-side-session-storage]]**
 * **[[lawnchair |http://blog.westcoastlogic.com/lawnchair/]]** by brian leroux
