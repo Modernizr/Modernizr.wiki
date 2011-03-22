@@ -1,0 +1,262 @@
+So here we're collecting all the shims, fallbacks, and polyfills in order to implant html5 functionality in browsers that don't natively support them.
+
+The general idea is that: we, as developers, should be able to develop with the HTML5 apis, and scripts can create the methods and objects that should exist. Developing in this future-proof way means as users upgrade, your code doesn't have to change but users will move to the better, native experience cleanly.
+
+Looking for a way to conditionally load these scripts client-side based on feature detects? See [[yepnope.js |http://github.com/SlexAxton/yepnope.js]] 
+
+# The All-In-One Entirely-Not-Alphabetical No-Bullshit Guide to HTML5 Fallbacks
+
+## SVG
+* **[[svgweb |http://code.google.com/p/svgweb/]]** by brad neuberg & others
+  * fallback via Flash
+* **[[Raphaël |http://raphaeljs.com/]]** by dmitry baranovsky
+  * abstracted API. adds features. fallback for IE via VML.
+* **[[Ample SDK |http://www.amplesdk.com/examples/svg/]]** by Sergey ilinsky
+* **[[canvg |http://code.google.com/p/canvg/]]** by Gabe Lerner
+  * writes SVG to canvas. Good for Android.
+* **[[SVG Boilerplate|http://svgboilerplate.com/]]** alpha and still buggy, but handle multiple concurrent SVG shims together
+* **[[SIE SVG library|http://sie.sourceforge.jp/]]** by dhrname
+  * fallback to VML for oldIE
+* **[[dojo gfx |http://docs.dojocampus.org/dojox/gfx/]]** by Eugene Lazutkin, Kun Xi, Chris Mitchell
+  * fallback via VML, Canvas, Silverlight and Flash
+
+### SVG smil
+* **[[fakesmil |http://leunen.d.free.fr/fakesmile/]]**
+
+## Canvas
+* **[[FlashCanvas |http://flashcanvas.net/]]** by Shinya Muramatsu
+  * reported to have [[33x better performance|https://github.com/paulirish/lazyweb-requests/issues#issue/21]] than excanvas.
+* **[[excanvas |http://code.google.com/p/explorercanvas/]]** by google, erik arvidsson
+* **[[slcanvas project|http://slcanvas.codeplex.com]]** ([[Original Silverlight bridge |http://blogs.msdn.com/b/delay/archive/2009/08/24/using-one-platform-to-build-another-html-5-s-canvas-tag-implemented-using-silverlight.aspx]], [[demo page|http://paulirish.com/work/canvasShims/]])
+* **[[canvas-text |http://code.google.com/p/canvas-text/]]** *only necessary for canvastext in IE, really*
+* **[[fxCanvas|http://burzak.com/proj/fxcanvas/]]**
+
+## Web Storage (LocalStorage and SessionStorage)
+* **[[storage polyfill |http://gist.github.com/350433]]** by remy sharp
+* **[[sessionstorage |http://code.google.com/p/sessionstorage/]]** by andrea giammarchi 
+* **[[Amplify.js |http://amplifyjs.com/]]** by appendTo *HTML5 API with fallbacks for HTML4 browsers (including IE6)*
+* **[[realStorage |http://code.google.com/p/realstorage/]]** *HTML5 API is a subset of overall API*
+* **[[YUI3 CacheOffline |http://developer.yahoo.com/yui/3/cache/#offline]]** by YUI team
+### Non HTML5 API Solutions
+* **[[ssw |http://github.com/molily/javascript-client-side-session-storage]]**
+* **[[lawnchair |http://blog.westcoastlogic.com/lawnchair/]]** by brian leroux
+* **[[jStorage |http://www.jstorage.info/]]**
+* **[[webstorage |http://github.com/TrippingTheBits/webStorage]]** by ryan westphal
+
+
+## Sectioning Elements
+* **[[html5shim |http://code.google.com/p/html5shim]]** by remy sharp, jon neal & community
+  * enables for print use, as well.
+* **[[innerShiv |http://jdbartlett.github.com/innershiv/]]** by joe bartlett
+  * enables elements for innerhtml use
+
+
+## Video
+* **[[mediaelement.js |http://mediaelementjs.com/]]** by john dyer
+  * swf player that mimics HTML5 media API. consistent UI across browsers and flash. `<track>` support
+* **[[html5media |http://github.com/etianen/html5media]]** 
+  * *uses flowplayer swf for fallback*
+* **[[video.js |http://videojs.com/]]** by Zencoder
+  * Device fixes. `<track>` support
+* **[[playr |http://www.delphiki.com/html5/playr/]]** 
+  * includes `<track>` support
+* **[[video for everybody| http://camendesign.com/code/video_for_everybody]]** by kroc camen
+  * the granddaddy of `<video>` fallbacks. markup-based solution, works without javascript. a must read.
+
+### Video Timed Track (subtitles)
+* **[[videosub |http://www.storiesinflight.com/js_videosub/]]**
+* **[[JSCaptions |https://bitbucket.org/tagawa/jscaptions]]** by Daniel Davis
+* **[[Captionator |https://github.com/cgiffard/Captionator]]** by Christopher Giffard (aims to support complete spec)
+
+### Audio
+* **[[jPlayer | http://github.com/happyworm/jPlayer]]** custom <audio> player with jQuery dependency, flash fallback
+* **[[audio.js | http://kolber.github.com/audiojs]]** custom <audio> player, flash fallback by ab+c
+
+## Web SQL Database
+* **[[clientdb.js |http://bitbucket.org/malde/bespin-malde/src/16664c5e59e4/frontend/js/db/clientdb.js]]**   *requires gears. non-html5 api*
+* **[[webstorageportabilitylayer |http://code.google.com/p/webstorageportabilitylayer/]]** *requires gears. non-html5 api*
+* **[[SQLjs |http://code.google.com/p/sqljs/]]** *requires gears. non-html5 api*
+* **[[DomSQL |http://code.google.com/p/dom-storage-query-language/]]** *non-html5 api*
+
+## Web Forms
+* **[[webforms2|http://code.google.com/p/webforms2/]]** by weston ruter
+* **[[h5Validate|http://ericleads.com/h5validate/]]** by Eric Hamilton
+* **[[html5 forms |http://dl.dropbox.com/u/598365/html5forms/html5forms.html]]** by diego perini
+* **[[html5widgets |http://www.useragentman.com/blog/2010/07/27/cross-browser-html5-forms-using-modernizr-webforms2-and-html5widgets/]]** by Zoltan Hawryluk
+  * uses webforms2 a few other battle-tested scripts for datepicker and colorpicker.
+* **[[H5F |http://github.com/ryanseddon/H5F]]** by ryan seddon
+* **[[jquery html5 placeholder |http://github.com/miketaylr/jQuery-html5-placeholder]]** by miketaylr
+* **[Placeholder jQuery plugin](http://github.com/mathiasbynens/Placeholder-jQuery-Plugin)** by Mathias Bynens
+* **[[jQuery-Placeholder |http://github.com/danielstocks/jQuery-Placeholder]]** by Daniel Stocks
+* **[placeholder.js](http://github.com/NV/placeholder.js)** by NV. Both jQuery and pure JS versions
+* **[Accessible and unobtrusive slider / `<input type=range>` polyfill](http://github.com/freqdec/fd-slider)** by Brian McAllister
+* **[`<input type=range>` shim for Firefox 4](https://github.com/fryn/html5slider)** by Frank Yan
+* **[Webshims Lib](http://afarkas.github.com/webshim/demos/)** several Polyfills including Constraint Validation and several input-widgets by Alexander Farkas
+* **[jquery.html5form](http://www.matiasmancini.com.ar/jquery-plugin-ajax-form-validation-html5.html)** by Matias Mancini
+* **[jquery.HTML5Support](https://github.com/amiel/html5support)** (supports placeholder and autofocus) by Amiel Martin
+* **[gallery-html5-forms YUI3 gallery module](http://yuilibrary.com/gallery/show/html5-forms)** (HTML5-enable forms for legacy browsers; requires YUI3) by Matt Snider
+
+## Accessibility / ARIA
+* **[accessifyhtml5.js](https://github.com/yatil/accessifyhtml5.js)**
+
+## Web Workers
+* *(personally i can't think of a good reason to use fake workers.. just sayin')*
+* **[[fakeworker |http://code.google.com/p/fakeworker-js/]]**
+* **[[web worker api shim |http://html5-shims.googlecode.com/svn/trunk/demo/workers.html]]**
+
+
+## Web Sockets
+* **[[socket.io | http://socket.io/]]** by guillermo rauch
+  * abstracts API and adds features
+* **[[kaazing websocket gateway |http://kaazing.com/products/kaazing-websocket-gateway.html]]** 
+  * commercial product. pure polyfill.
+* **[[web-socket-js |http://github.com/gimite/web-socket-js/]]**
+  * supports CORS fallback
+* **[[atmosphere jquery plugin |http://jfarcand.wordpress.com/2010/06/15/using-atmospheres-jquery-plug-in-to-build-applicationsupporting-both-websocket-and-comet/]]**
+  * fallback to comet long-polling
+
+## Geo-Location
+* **[[geolocation shim |http://gist.github.com/366184]]** by paul irish
+* **[[geo-location-javascript |http://code.google.com/p/geo-location-javascript/]]**
+  * mobile-centric: non-standard blackberry and webos tricks
+
+## Application Cache
+* **[[html5-gears |http://code.google.com/p/html5-gears/]]** by brad neuberg
+
+## Browser State Management
+
+### HTML5 History API (pushState, replaceState, popState)
+* **[[History.js|https://github.com/balupton/history.js]]** (cross-compatibility between HTML5 browser implementations and optional hashchange fallback for HTML4 browsers) by Benjamin Lupton
+
+### HTML4 Hashchange Event
+* **[[hashchange jQuery event |http://benalman.com/projects/jquery-hashchange-plugin/]]** by ben alman
+* **[[HistoryManager Mootools Plugin |http://mootools.net/forge/p/historymanager/]]** by arieh glazer
+* **[[SWFAddress |http://www.asual.com/swfaddress/]]** (popular among Flash developers) & **[[jQuery Address |http://www.asual.com/jquery/address/]]** by Asual DZZD
+* **[[jQuery History Plugin|https://balupton.com/projects/jquery-history]]** by Benjamin Lupton
+* **[[jQuery Ajaxy|http://balupton.com/projects/jquery-ajaxy]]** by Benjamin Lupton
+
+## EventSource
+* **[[EventSource |https://github.com/remy/polyfills/blob/master/EventSource.js]]** by Remy Sharp
+* **[[jQuery.EventSource |http://github.com/rwldrn/jquery.eventsource]]** by rick waldron
+* **[[EventSource |https://github.com/Yaffle/polyfills/blob/master/eventsource.js]]** by Yaffle
+
+## Ruby
+* **[Cross-browser ruby annotations using CSS](http://www.useragentman.com/blog/2010/10/29/cross-browser-html5-ruby-annotations-using-css/)** by Zoltan Hawryluk
+* Here’s a **[[basic CSS fallback |http://sideshowbarker.net/2009/11/13/html5-ruby/#comment-3388]]**
+
+##  `<details>` and `<summary>`
+* **[[`<details>` fallback via jQuery|http://mathiasbynens.be/notes/html5-details-jquery]]** by Mathias Bynens
+
+## `<meter>`
+* **[[`<meter>` fallback|https://gist.github.com/667320]]** by strings28
+
+## Support for `<output>`, `<progress>`, `<menu>`, `<command>`,  `<keygen>` elements..
+* none yet!
+
+## `dataset` property (for use with custom `data-*` attributes)
+
+* **[`dataset` fallback](http://eligrey.com/blog/post/html-5-dataset-support)** by Eli Grey
+
+## `<datalist>`
+* **[[datalist fallback|http://adactio.com/journal/4272/]]** by adactio. Not a polyfill, but it's done with PE. 
+* **[Webshims Lib](http://afarkas.github.com/webshim/demos/)** has support for datalist-element (includes input[list], input[selectedOption], datalist[options]) by Alexander Farkas
+
+## Drag and Drop
+* **[[dropfile.js|http://sandbox.knarly.com/js/dropfiles/]]** by Andrew Dodson
+  * Creates the FileReader part of the [FileAPI](http://www.w3.org/TR/FileAPI/)
+
+## Device Access via `<device>`
+* [[jQuery webcam plugin| http://www.xarg.org/project/jquery-webcam-plugin/]] is not quite a polyfill but useful!
+* also this [[webcam glue code|http://www.peternitsch.net/blog/?p=741]] might be a good start. [[w3c device spec|http://dev.w3.org/html5/html-device/]]
+* No polyfills available yet for [[`ConnectionPeer`|http://www.whatwg.org/specs/web-apps/current-work/multipage/commands.html#peer-to-peer-connections]]
+
+## Undo Manager
+* None yet! [[w3c Specification|http://dev.w3.org/html5/spec-author-view/dnd.html#the-undomanager-interface]]
+* Michael Behan is working on a [[proof of concept for undoManager|http://pastie.org/1165455]]
+
+## WebGL
+* no fallback yet, obviously... [[WebGL Spec  |https://cvs.khronos.org/svn/repos/registry/trunk/public/webgl/doc/spec/WebGL-spec.html]]
+
+## MathML
+* **[[MathJax|http://www.mathjax.org/]]**
+
+## Audio (data) API
+* [[dynamicaudio.js |http://github.com/bfirsh/dynamicaudio.js]]
+  * specs: [[incubator group proposed spec|http://chromium.googlecode.com/svn/trunk/samples/audio/specification/specification.html]], [[Mozilla Audio Data API (temporary)|https://wiki.mozilla.org/Audio_Data_API]] 
+
+## ClassList
+* **[[classList.js |http://purl.eligrey.com/github/classList.js]]** by Eli Grey.
+
+## Cross-Document/Domain Messaging (postMessage)
+* **[[easyXDM | http://easyxdm.net/]]** by Sean Kinsey
+  * Implements XDM and RPC in most browsers since IE6. Also ships with an endpoint for exposing ajax across the domain boundary.
+* **[[postMessage jquery plugin |http://benalman.com/projects/jquery-postmessage-plugin/]]** by ben alman.
+
+## Cross-Origin Resource Sharing (CORS)
+* **[[pmxdr |http://purl.eligrey.com/github/pmxdr]]** by Eli Grey.
+  * Implements a cross-domain XHR. Note that sites being requested must have a pmxdr host.
+* **[[flXHR |http://flxhr.flensed.com/]]** by kyle simpson
+  * Provides XHR API using Flash transport mechanism. Target server must have a crossdomain.xml policy file.
+
+## `document.head`
+* **[`document.head`](http://mathiasbynens.be/notes/document-head)**
+
+## DOM Level 3
+* **[Flow](http://flowjs.com)**
+
+## ECMAScript 5
+* **[[es5-shim |http://github.com/kriskowal/es5-shim/]]** by kris kowal, tom robinson, community.
+* **[[Xccessors |http://purl.eligrey.com/github/Xccessors]]** by Eli Grey. 
+  * Implements ES5 accessors (getters and setters) for browsers supporting legacy methods and/or legacy methods for browsers supporting ES5.
+* **[[getters and setters |http://blogs.msdn.com/b/ie/archive/2010/09/07/transitioning-existing-code-to-the-es5-getter-setter-apis.aspx]]** by the IE team. 
+  * pick up get/set'ers for DOM elements in IE8
+* **[[json2.js |https://github.com/douglascrockford/JSON-js/blob/master/json2.js]]** by doug crockford
+
+## CSS3 Selectors
+* **[[selectivizr |http://selectivizr.com/]]**
+
+## CSS3 Transforms
+* **[[Transformie |http://transformie.com/index.html]]** by Paul Bakaus
+* **[[CSS Sandpaper |http://www.useragentman.com/blog/2010/03/09/cross-browser-css-transforms-even-in-ie/]]** by Zoltan Hawryluk
+
+## CSS3 Styles
+* **[[jQuery Css3 Finalize |https://github.com/codler/jQuery-Css3-Finalize]]** by Han Lin Yap
+* **[[css3pie |http://css3pie.com/]]**
+  * supports: border-radius, box-shadow, multiple backgrounds, basic linear gradients
+* **[[Flexie |http://github.com/doctyper/flexie]]** by doctyper
+  * Flexible box model. (flexbox) Supports: box-orient, box-align, box-direction, box-pack, box-flex, box-ordinal-group
+* **[[CSS Template Layout jQuery plug-in |http://css-template-layout.googlecode.com]]** by Alexis Deveria
+* **[[Scoped Styles |http://github.com/thingsinjars/jQuery-Scoped-CSS-plugin]]** by Simon Madine
+  * jQuery Plugin to enable the scoped attribute on style blocks so they only affect their parent element's children.
+* **[[CSS3 - Multi Column |http://www.csscripting.com/css-multi-column/]]** by Cdric Savarese
+  * supports: column-count, column-width, column-gap, column-rule
+* **[[jQuery Text Shadow|https://github.com/heygrady/textshadow]]** by heygrady
+  * text-shadow action via jQuery plugin API
+
+## CSS3 Media Queries
+* **[[css3-mediaqueries-js |http://code.google.com/p/css3-mediaqueries-js/]]**
+* **[[Respond |https://github.com/scottjehl/Respond]]** by Scott Jehl
+  * A fast & lightweight polyfill for min/max-width CSS3 Media Queries (for IE 6-8, and more)
+* **[[matchMedia |https://gist.github.com/786768/]]** by Scott Jehl, Paul Irish
+  * A standardized way to check media query matching in script.
+* **[[jQuery Media Helpers | https://github.com/scottjehl/jQuery-Media-Helpers]]** by Scott Jehl
+  * Some media query and cross-browser responsive design helpers, abstracted from jQuery Mobile
+
+## Microdata API
+* **[[microdatajs | http://gitorious.org/microdatajs]]** by Philip Jägenstedt
+
+## Mixed!
+* **[Webshims Lib](http://afarkas.github.com/webshim/demos/)** several Polyfills using lightweight capability based loading concept (shiv, innershiv, canvas, forms, ES5, localStorage/sessionStorage, JSON, geolocation) by Alexander Farkas
+
+## Everything!
+* **[[google chrome frame |http://code.google.com/chrome/chromeframe/]]**
+  * not exactly a feature shim, but.. well.. it'll help. :)
+* **[[ie7.js, ie8.js, ie9.js |http://code.google.com/p/ie7-js/]]** by Dean Edwards
+  * A JavaScript library to make MSIE behave like a standards-compliant browser.  Many fixes including PNG transparency, CSS styles/selectors, rendering bug fixes, etc.
+
+
+## Contributors
+
+Edited and maintained by [[Paul Irish |http://paulirish.com]]. Contributions from [[Jonathan Cook |http://code.google.com/p/html5-shims/wiki/LinksandResources]], [[Mark Boas |http://www.html5patch.com/]], Michael Behan, [Mathias Bynens](http://mathiasbynens.be/), Eli Grey, Øyvind Sean Kinsey, and others.
+
+
