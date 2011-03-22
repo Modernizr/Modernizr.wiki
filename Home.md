@@ -33,6 +33,7 @@ Modernizr - a JavaScript library allowing you to use CSS3 & HTML5 while maintain
 * [[data uri's|http://github.com/Modernizr/Modernizr/issues#issue/14]]
 * [[APNG|http://github.com/Modernizr/Modernizr/issues#issue/32/comment/273035]]
 * [[media queries|http://github.com/Modernizr/Modernizr/issues#issue/49]]
+* [[web audio api & audio data api|https://gist.github.com/877904]]
 * [[`details` element|http://github.com/Modernizr/Modernizr/issues#issue/75]]
 * [[`pointer-events:none` |http://github.com/Modernizr/Modernizr/issues#issue/80]]
 * [[font-smoothing css prop |http://github.com/Modernizr/Modernizr/pull/114]]
