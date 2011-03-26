@@ -66,7 +66,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 ### Video Timed Track (subtitles)
 * **[[videosub |http://www.storiesinflight.com/js_videosub/]]**
 * **[[JSCaptions |https://bitbucket.org/tagawa/jscaptions]]** by Daniel Davis
-* **[[Captionator |https://github.com/cgiffard/Captionator]]** by Christopher Giffard (aims to support complete spec)
+* **[[Captionator |https://github.com/cgiffard/Captionator]]** by Christopher Giffard (Supports WHATWG TextTrack spec & has experimental support for MediaTracks/synchronised media elements)
 
 ### Audio
 * **[[jPlayer | http://github.com/happyworm/jPlayer]]** custom <audio> player with jQuery dependency, flash fallback
