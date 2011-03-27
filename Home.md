@@ -21,7 +21,7 @@ Modernizr - a JavaScript library allowing you to use CSS3 & HTML5 while maintain
 ## Additional Tests, not in Modernizr core:
 * ie8 compat mode [[http://github.com/Modernizr/Modernizr/issues#issue/46]]
 * [[font smoothing |http://www.useragentman.com/blog/2009/11/29/how-to-detect-font-smoothing-using-javascript/]]
-* mp3 play detection via data uri "http://gist.github.com/253174":http://gist.github.com/253174  
+* mp3 play detection via data uri [[http://gist.github.com/253174]]
 * boxshadow inset and spread: [[http://pastie.org/967149]]
 * :target selector support (and all other selectors) [[http://gist.github.com/441842]]
 * min-device-pixel-ratio media query [[http://pastie.org/1034786]]
@@ -42,6 +42,7 @@ Modernizr - a JavaScript library allowing you to use CSS3 & HTML5 while maintain
 * [[desktop notifications|http://github.com/Modernizr/Modernizr/issues/#issue/128]]
 * [[background-size:cover|http://github.com/Modernizr/Modernizr/issues/#issue/137]]
 * [[attr modified mutation event |http://github.com/Modernizr/Modernizr/issues/#issue/45/]]
+* Browser support test for the HTML5 [[&lt;ruby&gt;, &lt;rt&gt; and  &lt;rp&gt; elements |https://gist.github.com/878438]]
 
 #### some inline plugin tests
 
