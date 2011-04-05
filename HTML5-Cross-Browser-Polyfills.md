@@ -181,8 +181,9 @@ Looking for a way to conditionally load these scripts client-side based on featu
 ## MathML
 * **[[MathJax|http://www.mathjax.org/]]**
 
-## Audio (data) API
-* [[dynamicaudio.js |http://github.com/bfirsh/dynamicaudio.js]]
+## (Web) Audio (Data) API
+* [[dynamicaudio.js |http://github.com/bfirsh/dynamicaudio.js]] by Ben Firshman
+* [[audiolib.js |https://github.com/jussi-kalliokoski/audiolib.js]] by jussi kalliokoski 
   * specs: [[incubator group proposed spec|http://chromium.googlecode.com/svn/trunk/samples/audio/specification/specification.html]], [[Mozilla Audio Data API (temporary)|https://wiki.mozilla.org/Audio_Data_API]] 
 
 ## ClassList
