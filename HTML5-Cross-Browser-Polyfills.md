@@ -241,7 +241,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[css3-mediaqueries-js |http://code.google.com/p/css3-mediaqueries-js/]]**
 * **[[Respond |https://github.com/scottjehl/Respond]]** by Scott Jehl
   * A fast & lightweight polyfill for min/max-width CSS3 Media Queries (for IE 6-8, and more)
-* **[[matchMedia |https://gist.github.com/710855]]** by Scott Jehl, Paul Irish, Nicholas Zakas
+* **[[matchMedia |https://github.com/paulirish/matchMedia.js/]]** by Scott Jehl, Paul Irish, Nicholas Zakas
   * A standardized way to check media query matching in script.
 * **[[jQuery Media Helpers | https://github.com/scottjehl/jQuery-Media-Helpers]]** by Scott Jehl
   * Some media query and cross-browser responsive design helpers, abstracted from jQuery Mobile
