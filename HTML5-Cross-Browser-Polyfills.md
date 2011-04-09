@@ -249,6 +249,9 @@ Looking for a way to conditionally load these scripts client-side based on featu
 ## Microdata API
 * **[[microdatajs | http://gitorious.org/microdatajs]]** by Philip Jägenstedt
 
+## XBL
+* **[[xbl.js|http://code.google.com/p/xbl/]]** by sergey ilinsky
+
 ## Mixed!
 * **[Webshims Lib](http://afarkas.github.com/webshim/demos/)** several Polyfills using lightweight capability based loading concept (shiv, innershiv, canvas, forms, ES5, localStorage/sessionStorage, JSON, geolocation) by Alexander Farkas
 
