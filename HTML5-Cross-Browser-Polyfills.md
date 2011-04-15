@@ -127,6 +127,9 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 ## Browser State Management
 
+### Offline & Online Events
+* **[[offline-event.js |https://github.com/remy/polyfills/blob/master/offline-events.js]]** by Remy Sharp (Opera not supported, and Safari doesn't update navigator.onLine property)
+
 ### HTML5 History API (pushState, replaceState, popState)
 * **[[History.js|https://github.com/balupton/history.js]]** (cross-compatibility between HTML5 browser implementations and optional hashchange fallback for HTML4 browsers) by Benjamin Lupton
 
