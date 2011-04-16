@@ -250,6 +250,8 @@ Looking for a way to conditionally load these scripts client-side based on featu
   * A standardized way to check media query matching in script.
 * **[[jQuery Media Helpers | https://github.com/scottjehl/jQuery-Media-Helpers]]** by Scott Jehl
   * Some media query and cross-browser responsive design helpers, abstracted from jQuery Mobile
+* **[[Adapt.js|http://adapt.960.gs/]]**
+  * Selectively loads CSS files based on browser window size.
 
 ## Microdata API
 * **[[microdatajs | http://gitorious.org/microdatajs]]** by Philip Jägenstedt
