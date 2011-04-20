@@ -166,9 +166,11 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[datalist fallback|http://adactio.com/journal/4272/]]** by adactio. Not a polyfill, but it's done with PE. 
 * **[Webshims Lib](http://afarkas.github.com/webshim/demos/)** has support for datalist-element (includes input[list], input[selectedOption], datalist[options]) by Alexander Farkas
 
-## Drag and Drop
+## File API / Drag and Drop
 * **[[dropfile.js|http://sandbox.knarly.com/js/dropfiles/]]** by Andrew Dodson
-  * Creates the FileReader part of the [FileAPI](http://www.w3.org/TR/FileAPI/)
+  * Creates the FileReader part of the [FileAPI](http://www.w3.org/TR/FileAPI/) via silverlight
+* **[[jsDataView|https://github.com/vjeux/jsDataView/]]** by vjeux
+  * DataView polyfill for structured data
 
 ## Device Access via `<device>`
 * [[jQuery webcam plugin| http://www.xarg.org/project/jquery-webcam-plugin/]] is not quite a polyfill but useful!
