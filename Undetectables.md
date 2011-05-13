@@ -47,7 +47,7 @@ These things cannot be feature detected. They must rely on either:
 * whether a scroll wheel event is coming from a continuous device like a trackpad or the Magic Mouse or from a traditional clicking scroll wheel (in webkit).  
   * [`MozMousePixelScroll`](https://developer.mozilla.org/en/Gecko-Specific_DOM_Events#MozMousePixelScroll)
 * `onhashchange` is case insensitive in IE8 (maybe 9 too?), all others are case sensitive (HTML5 requires case sensitivity). Can't be detected without actually triggering a hashchange event.
-* IE8 in compatibility view mode has `onhashchange`, but doesn't support it.  Workaround is to test for `document.documentMode && document.documentMode >= 9`.
+* IE8 in compatibility view mode has `onhashchange`, but doesn't support it.  Workaround is to test for `document.documentMode > 8`.
 * support for `DOMContentLoaded`. 
   * You can add an event listerner and hope,  fall back to `document.readyState` or `window.onload` or in IE, the `doScroll` hack. 
 
