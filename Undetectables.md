@@ -50,7 +50,6 @@ These things cannot be feature detected. They must rely on either:
 * IE8 in compatibility view mode has `onhashchange`, but doesn't support it.  Workaround is to test for `document.documentMode && document.documentMode >= 9`.
 * support for `DOMContentLoaded`. 
   * You can add an event listerner and hope,  fall back to `document.readyState` or `window.onload` or in IE, the `doScroll` hack. 
-* `submit` + [`required` attribute](http://www.w3.org/TR/html5/common-input-element-attributes.html#attr-input-required) for form inputs: browsers that support this HTML5 attribute can **cancel** the form submit if required values are missing, but the "submit" **event still bubbles up** (Opera, Firefox 4) and it can't be detected that `preventDefault()` is called on it
 
 ### CSS
 * `<select>` display in IE6
