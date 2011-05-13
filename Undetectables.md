@@ -30,7 +30,6 @@ These things cannot be feature detected. They must rely on either:
 
 
 ### Typography / Text
-* Support for &amp;shy; or &lt;wbr>
 * ClearType disabling during opacity changes
 * FOUT behavior of Gecko's @font-face support
 * font rendering (like smoothing, anti-aliasing, font-weight diffs among browsers/platforms)
