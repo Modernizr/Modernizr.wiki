@@ -55,7 +55,7 @@ These things cannot be feature detected. They must rely on either:
 * `<select>` display in IE6
 * PNG alpha transparency
 * The look of the various *-resize cursors is very different across browsers and platforms.
-* ie6 css bugs like [[duplicate characters bug |http://www.positioniseverything.net/explorer/dup-characters.html]]
+* IE6 css bugs like [[duplicate characters bug |http://www.positioniseverything.net/explorer/dup-characters.html]]
 * IE display transparency bug on height > 4096px
 * CSS Generated Content support
   * (Updated) Solution: using generated content to alter the width or height of an element ([[Dirty example (updated) |http://jsfiddle.net/z7fTg/7/]]) [example now checks for partial CSS2 support, .e.g, Firefox < 3.5, and CSS3 support]
