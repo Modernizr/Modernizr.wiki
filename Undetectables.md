@@ -49,7 +49,7 @@ These things cannot be feature detected. They must rely on either:
 * `onhashchange` is case insensitive in IE8 (maybe 9 too?), all others are case sensitive (HTML5 requires case sensitivity). Can't be detected without actually triggering a hashchange event.
 * IE8 in compatibility view mode has `onhashchange`, but doesn't support it.  Workaround is to test for `document.documentMode > 8`.
 * support for `DOMContentLoaded`. 
-  * You can add an event listerner and hope,  fall back to `document.readyState` or `window.onload` or in IE, the `doScroll` technique. 
+  * You can add an event listener and hope, fall back to `document.readyState` or `window.onload` or in IE, the `doScroll` technique. 
 
 ### CSS
 * `<select>` display in IE6
