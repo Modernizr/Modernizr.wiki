@@ -51,8 +51,6 @@ These things cannot be feature detected. They must rely on either:
 * support for `DOMContentLoaded`. 
   * You can add an event listerner and hope,  fall back to `document.readyState` or `window.onload` or in IE, the `doScroll` hack. 
 * `submit` + [`required` attribute](http://www.w3.org/TR/html5/common-input-element-attributes.html#attr-input-required) for form inputs: browsers that support this HTML5 attribute can **cancel** the form submit if required values are missing, but the "submit" **event still bubbles up** (Opera, Firefox 4) and it can't be detected that `preventDefault()` is called on it
-* `focusin` & `focusout`: it looks like it can't be detected if these events bubble up; their implementation (as well as that of `focus` and `blur`, which shouldn't bubble) is inconsistent—for instance, `focusin/out` doesn't bubble in Mobile Safari
-
 
 ### CSS
 * `<select>` display in IE6
