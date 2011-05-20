@@ -56,9 +56,9 @@ These things cannot be feature detected. They must rely on either:
 * The look of the various *-resize cursors is very different across browsers and platforms.
 * IE6 css bugs like [[duplicate characters bug |http://www.positioniseverything.net/explorer/dup-characters.html]]
 * IE display transparency bug on height > 4096px
-* CSS Generated Content support
-  * (Updated) Solution: using generated content to alter the width or height of an element ([[Dirty example (updated) |http://jsfiddle.net/z7fTg/7/]]) [example now checks for partial CSS2 support, .e.g, Firefox < 3.5, and CSS3 support]
-  * [[modernizr test for gencontent |https://github.com/KrofDrakula/Modernizr/commit/cdb322bdbdc]]
+* Generated content detection is now part of Modernizr core tests see [[L640|https://github.com/Modernizr/Modernizr/blob/master/modernizr.js#L640]]<br /><del>CSS Generated Content support</del>
+  * <del>(Updated) Solution: using generated content to alter the width or height of an element ([[Dirty example (updated) |http://jsfiddle.net/z7fTg/7/]]) [example now checks for partial CSS2 support, .e.g, Firefox < 3.5, and CSS3 support]</del>
+  * <del>[[modernizr test for gencontent |https://github.com/KrofDrakula/Modernizr/commit/cdb322bdbdc]]</del>
 * False positives for `box-shadow`, `border-radius`, etc (happens in Aurora/Midori/etc) [[issue 169 |https://github.com/Modernizr/Modernizr/issues#issue/169]]
 * `pointer-events` false positive in Opera
 * `position:fixed` support in iOS and Android
