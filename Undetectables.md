@@ -49,6 +49,7 @@ These things cannot be feature detected. They must rely on either:
 * IE8 in compatibility view mode has `onhashchange`, but doesn't support it.  Workaround is to test for `document.documentMode > 8`.
 * support for `DOMContentLoaded`. 
   * You can add an event listener and hope, fall back to `document.readyState` or `window.onload` or in IE, the `doScroll` technique. 
+* [the `oninput` event](https://github.com/Modernizr/Modernizr/issues/210).
 
 ### CSS
 * `<select>` display in IE6
