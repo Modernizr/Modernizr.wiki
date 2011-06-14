@@ -182,7 +182,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * Michael Behan is working on a [[proof of concept for undoManager|http://pastie.org/1165455]]
 
 ## WebGL
-* no fallback yet, obviously... [[WebGL Spec  |https://cvs.khronos.org/svn/repos/registry/trunk/public/webgl/doc/spec/WebGL-spec.html]]
+* [[jebgl|http://code.google.com/p/jebgl/]] uses a java applet to emulate.
 
 ## MathML
 * **[[MathJax|http://www.mathjax.org/]]**
