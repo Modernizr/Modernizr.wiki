@@ -243,6 +243,8 @@ Looking for a way to conditionally load these scripts client-side based on featu
   * text-shadow action via jQuery plugin API
 * **[[jQuery Text Overflow plugin|http://www.bramstein.com/projects/text-overflow/]]** by Devon Govett, Andrew A. Kononykhin, Micky Hulse
   * text-overflow via jQuery plugin API (for [[developing standard|http://dev.w3.org/csswg/css3-ui/#text-overflow]])
+* **[[Regions.js|http://ricardrobin.github.com/Regions.js/]]** by Robin Ricard
+  * css3-regions via jQuery plugin API (for [[developing standard|http://dev.w3.org/csswg/css3-regions/]])
 
 ## CSS3 Media Queries
 * **[[css3-mediaqueries-js |http://code.google.com/p/css3-mediaqueries-js/]]**
