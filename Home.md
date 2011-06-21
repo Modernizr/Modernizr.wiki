@@ -15,7 +15,7 @@ Modernizr - a JavaScript library allowing you to use CSS3 & HTML5 while maintain
 * [[gwtmodernizr|http://code.google.com/p/gwtmodernizr/]]
 * [[rack modernizr|https://github.com/marshally/rack-modernizr]] (ruby)
 * [[django modernizr|https://github.com/dgouldin/django-modernizr]]
-
+* [[modernizr-rails|https://github.com/russfrisch/modernizr-rails]] (rails 3.1+)
 
 
 ## Additional Tests, not in Modernizr core:
