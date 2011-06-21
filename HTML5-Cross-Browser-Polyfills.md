@@ -270,7 +270,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[google chrome frame |http://code.google.com/chrome/chromeframe/]]**
   * not exactly a feature shim, but.. well.. it'll help. :)
 * **[[ie7.js, ie8.js, ie9.js |http://code.google.com/p/ie7-js/]]** by Dean Edwards
-  * A JavaScript library to make MSIE behave like a standards-compliant browser.  Many fixes including PNG transparency, CSS styles/selectors, rendering bug fixes, etc.
+  * A JavaScript library to make MSIE behave like a modern browser.  Many fixes including PNG transparency, CSS styles/selectors, rendering bug fixes, etc.
 
 
 ## Contributors
