@@ -246,7 +246,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[Regions.js|http://ricardrobin.github.com/Regions.js/]]** by Robin Ricard
   * css3-regions via jQuery plugin API (for [[developing standard|http://dev.w3.org/csswg/css3-regions/]])
 * **[[RGBa & HSLa CSS Generator for Internet Explorer|http://kimili.com/journal/rgba-hsla-css-generator-for-internet-explorer]]** by Michael Bester
-  * RGBa & HSLa CSS Generator for Internet Explorer
+  * A Code Generator that produces IE-only filters for HSLa and RGBa backgrounds in Internet Explorer
 
 ## CSS3 Media Queries
 * **[[css3-mediaqueries-js |http://code.google.com/p/css3-mediaqueries-js/]]**
