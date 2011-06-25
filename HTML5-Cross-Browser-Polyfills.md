@@ -79,27 +79,24 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[DomSQL |http://code.google.com/p/dom-storage-query-language/]]** *non-html5 api*
 
 ## Web Forms
-* **[Webshims Lib](http://afarkas.github.com/webshim/demos/)** several Polyfills including Constraint Validation and several input-widgets by Alexander Farkas
-* **[[H5F |http://github.com/ryanseddon/H5F]]** by ryan seddon
 * **[[webforms2|http://code.google.com/p/webforms2/]]** by weston ruter
 * **[[h5Validate|http://ericleads.com/h5validate/]]** by Eric Hamilton
 * **[[html5 forms |http://dl.dropbox.com/u/598365/html5forms/html5forms.html]]** by diego perini
 * **[[html5widgets |http://www.useragentman.com/blog/2010/07/27/cross-browser-html5-forms-using-modernizr-webforms2-and-html5widgets/]]** by Zoltan Hawryluk
   * uses webforms2 a few other battle-tested scripts for datepicker and colorpicker.
+* **[[H5F |http://github.com/ryanseddon/H5F]]** by ryan seddon
+* **[[jquery html5 placeholder |http://github.com/miketaylr/jQuery-html5-placeholder]]** by miketaylr
+* **[Placeholder jQuery plugin](http://github.com/mathiasbynens/Placeholder-jQuery-Plugin)** by Mathias Bynens
+* **[[jQuery-Placeholder |http://github.com/danielstocks/jQuery-Placeholder]]** by Daniel Stocks
+* **[jquery-placeholder](https://github.com/wailqill/jquery-placeholder)** by Glenn Nilsson
+* **[placeholder.js](http://github.com/NV/placeholder.js)** by NV. Both jQuery and pure JS versions
 * **[Accessible and unobtrusive slider / `<input type=range>` polyfill](http://github.com/freqdec/fd-slider)** by Brian McAllister
 * **[`<input type=range>` shim for Firefox 4](https://github.com/fryn/html5slider)** by Frank Yan
+* **[Webshims Lib](http://afarkas.github.com/webshim/demos/)** several Polyfills including Constraint Validation and several input-widgets by Alexander Farkas
 * **[jquery.html5form](http://www.matiasmancini.com.ar/jquery-plugin-ajax-form-validation-html5.html)** by Matias Mancini
+* **[jquery.HTML5Support](https://github.com/amiel/html5support)** (supports placeholder and autofocus) by Amiel Martin
 * **[gallery-html5-forms YUI3 gallery module](http://yuilibrary.com/gallery/show/html5-forms)** (HTML5-enable forms for legacy browsers; requires YUI3) by Matt Snider
 * **[jquery.f5](http://github.com/akaspin/jquery.f5)** Another bicycle for HTML5 forms. Implements most low-level features. by Alexander Dorofeev
-
-### Web Forms : input placeholder
-
-* **[Placeholder jQuery plugin](http://github.com/mathiasbynens/Placeholder-jQuery-Plugin)** by Mathias Bynens
-* **[placeholder.js](http://github.com/NV/placeholder.js)** by NV. Both jQuery and pure JS versions
-* **[[jQuery-Placeholder |http://github.com/danielstocks/jQuery-Placeholder]]** by Daniel Stocks
-* **[[jquery html5 placeholder |http://github.com/miketaylr/jQuery-html5-placeholder]]** by miketaylr
-* **[jquery-placeholder](https://github.com/wailqill/jquery-placeholder)** by Glenn Nilsson
-* **[jquery.HTML5Support](https://github.com/amiel/html5support)** (supports placeholder and autofocus) by Amiel Martin
 
 ## Accessibility / ARIA
 * **[accessifyhtml5.js](https://github.com/yatil/accessifyhtml5.js)**
@@ -245,6 +242,8 @@ Looking for a way to conditionally load these scripts client-side based on featu
   * text-overflow via jQuery plugin API (for [[developing standard|http://dev.w3.org/csswg/css3-ui/#text-overflow]])
 * **[[Regions.js|http://ricardrobin.github.com/Regions.js/]]** by Robin Ricard
   * css3-regions via jQuery plugin API (for [[developing standard|http://dev.w3.org/csswg/css3-regions/]])
+* **[[RGBa & HSLa CSS Generator for Internet Explorer|http://kimili.com/journal/rgba-hsla-css-generator-for-internet-explorer]]** by Michael Bester
+  * A Code Generator that produces IE-only filters for HSLa and RGBa backgrounds in Internet Explorer
 
 ## CSS3 Media Queries
 * **[[css3-mediaqueries-js |http://code.google.com/p/css3-mediaqueries-js/]]**
