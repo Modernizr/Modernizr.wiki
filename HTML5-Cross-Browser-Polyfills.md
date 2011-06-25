@@ -178,6 +178,10 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * also this [[webcam glue code|http://www.peternitsch.net/blog/?p=741]] might be a [good start](https://github.com/pnitsch/WebGL-Webcam). [[w3c device spec|http://dev.w3.org/html5/html-device/]]
 * No polyfills available yet for [[`ConnectionPeer`|http://www.whatwg.org/specs/web-apps/current-work/multipage/commands.html#peer-to-peer-connections]]
 
+## Undo Manager
+* None yet! [[w3c Specification|http://dev.w3.org/html5/spec-author-view/dnd.html#the-undomanager-interface]]
+* Michael Behan is working on a [[proof of concept for undoManager|http://pastie.org/1165455]]
+
 ## WebGL
 * [[jebgl|http://code.google.com/p/jebgl/]] uses a java applet to emulate.
 
