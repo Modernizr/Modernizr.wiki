@@ -210,6 +210,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[Flow](http://flowjs.com)**
 
 ## ECMAScript 5
+* **[[augment.js |http://augmentjs.com]]** by Oliver Nightingale
 * **[[es5-shim |http://github.com/kriskowal/es5-shim/]]** by kris kowal, tom robinson, community.
 * **[[Xccessors |http://purl.eligrey.com/github/Xccessors]]** by Eli Grey. 
   * Implements ES5 accessors (getters and setters) for browsers supporting legacy methods and/or legacy methods for browsers supporting ES5.
