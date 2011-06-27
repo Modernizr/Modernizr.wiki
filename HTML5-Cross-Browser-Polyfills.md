@@ -265,7 +265,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 ## XBL
 * **[[xbl.js|http://code.google.com/p/xbl/]]** by sergey ilinsky
 
-## link rel="prefetch|prerender"
+## `<link rel="prefetch|prerender" ...`
 * **[[jiagra|https://github.com/samyk/jiagra]]** by samy kamkar
   ** a psuedo-polyfill for preloading pages to browser cache
 
