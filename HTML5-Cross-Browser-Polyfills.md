@@ -267,7 +267,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 ## `<link rel="prefetch|prerender" ...`
 * **[[jiagra|https://github.com/samyk/jiagra]]** by samy kamkar
-  ** a psuedo-polyfill for preloading pages to browser cache
+  * a psuedo-polyfill for preloading pages to browser cache
 
 ## Mixed!
 * **[Webshims Lib](http://afarkas.github.com/webshim/demos/)** several Polyfills using lightweight capability based loading concept (shiv, innershiv, canvas, forms, ES5, localStorage/sessionStorage, JSON, geolocation) by Alexander Farkas
