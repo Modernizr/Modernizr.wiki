@@ -183,6 +183,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 ## WebGL
 * [[jebgl|http://code.google.com/p/jebgl/]] uses a java applet to emulate.
+* [[webgl-compat|https://github.com/sinisterchipmunk/webgl-compat]] maps the API to 2D canvas
 
 ## MathML
 * **[[MathJax|http://www.mathjax.org/]]**
