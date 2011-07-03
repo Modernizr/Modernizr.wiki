@@ -193,8 +193,12 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * [[audiolib.js |https://github.com/jussi-kalliokoski/audiolib.js]] by jussi kalliokoski 
   * specs: [[incubator group proposed spec|http://chromium.googlecode.com/svn/trunk/samples/audio/specification/specification.html]], [[Mozilla Audio Data API (temporary)|https://wiki.mozilla.org/Audio_Data_API]] 
 
-## ClassList
+## classList
 * **[[classList.js |http://purl.eligrey.com/github/classList.js]]** by Eli Grey.
+
+## outerHTML
+
+* **[[outerHTML.js |https://gist.github.com/1044128|]]** by Eli Grey
 
 ## Cross-Document/Domain Messaging (postMessage)
 * **[[easyXDM | http://easyxdm.net/]]** by Sean Kinsey
