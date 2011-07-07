@@ -19,6 +19,8 @@ Looking for a way to conditionally load these scripts client-side based on featu
   * fallback to VML for oldIE
 * **[[dojo gfx |http://docs.dojocampus.org/dojox/gfx/]]** by Eugene Lazutkin, Kun Xi, Chris Mitchell
   * fallback via VML, Canvas, Silverlight and Flash
+* **[[fabric.js |http://github.com/kangax/fabric.js]]** by kangax
+  * can render SVG via canvas.
 
 ### SVG smil
 * **[[fakesmil |http://leunen.d.free.fr/fakesmile/]]**
