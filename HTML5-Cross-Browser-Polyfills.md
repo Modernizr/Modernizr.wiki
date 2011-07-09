@@ -44,6 +44,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[lawnchair |https://github.com/brianleroux/lawnchair]]** by brian leroux
 * **[[jStorage |http://www.jstorage.info/]]**
 * **[[webstorage |http://github.com/TrippingTheBits/webStorage]]** by ryan westphal
+* **[[store.js |https://github.com/marcuswestin/store.js]]** by marcus westin
 
 
 ## Sectioning Elements
