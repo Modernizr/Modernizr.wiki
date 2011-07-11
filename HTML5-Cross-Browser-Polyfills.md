@@ -180,6 +180,8 @@ Looking for a way to conditionally load these scripts client-side based on featu
   * Creates the FileReader part of the [FileAPI](http://www.w3.org/TR/FileAPI/) via silverlight
 * **[[jsDataView|https://github.com/vjeux/jsDataView/]]** by vjeux
   * DataView polyfill for structured data
+* **[[operaDragAndDrop.js|https://github.com/Yaffle/polyfills/tree/master/dragAndDrop]] Basic support for HTML5 Drag and Drop for Opera
+
 
 ## Device Access via `<device>`
 * [[jQuery webcam plugin| http://www.xarg.org/project/jquery-webcam-plugin/]] is not quite a polyfill but useful!
