@@ -311,7 +311,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 ## Visibility
 
 * **[[visibility.js|https://github.com/evilmartians/visibility.js]]** by Evil Martians 
-  * The [[HTML5 Page Visibility API|http://www.w3.org/TR/2011/WD-page-visibility-20110602/]] allow you to determine whether your web page is visible to the user, is hidden in background tab or is prerendering. visibility.js deals with vendor-prefixes and provides a fallback for browsers without this API.
+  * The [[HTML5 Page Visibility API|http://www.w3.org/TR/2011/WD-page-visibility-20110602/]] allows you to determine whether your web page is visible to the user, is hidden in background tab or is prerendering. visibility.js deals with vendor-prefixes and provides a fallback for browsers without this API.
 
 ## Contributors
 
