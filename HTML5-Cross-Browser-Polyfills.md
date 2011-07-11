@@ -308,6 +308,11 @@ Looking for a way to conditionally load these scripts client-side based on featu
   * Interprets binary Flash files (`SWF`). Supports a sizable subset of Flash 8 animation capabilities, streaming sound, sound effects, some input, and basic ActionScript.
   * Not yet released. Development seems to have stalled, on 1st May 2010 they announced: »A beta version will be released soon.«
 
+## Visibility
+
+* **[[visibility.js|https://github.com/evilmartians/visibility.js]]** by Evil Martians 
+  * The [[HTML5 Page Visibility API|http://www.w3.org/TR/2011/WD-page-visibility-20110602/]] allow you to determine whether your web page is visible to the user, is hidden in background tab or is prerendering. visibility.js deals with vendor-prefixes and provides a fallback for browsers without this API.
+
 ## Contributors
 
 Edited and maintained by [[Paul Irish |http://paulirish.com]]. Contributions from [[Jonathan Cook |http://code.google.com/p/html5-shims/wiki/LinksandResources]], [[Mark Boas |http://www.html5patch.com/]], [[Michael Behan |http://twitter.com/#!/irishbehan]], [Mathias Bynens](http://mathiasbynens.be/), Eli Grey, Øyvind Sean Kinsey, and others.
