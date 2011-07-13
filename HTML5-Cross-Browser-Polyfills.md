@@ -301,6 +301,9 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[Adobe Wallaby|http://labs.adobe.com/technologies/wallaby/]]**
   * Converts source Flash files (`FLA`) to HTML+JS.
   * Free application for Mac OS and Windows
+* **[[Microsoft Ai to Canvas Plug-in|http://visitmix.com/work/ai2canvas/]]**
+  * Converts source Illustrator files (`ai`) to HTML5 canvas and JS.
+  * Free plug-in for Mac OS and Windows.
   
 ### Interpreter (Flash runtime written in JavaScript)
 
