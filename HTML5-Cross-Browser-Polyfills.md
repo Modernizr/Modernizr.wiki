@@ -197,6 +197,8 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[MathJax|http://www.mathjax.org/]]**
 
 ## (Web) Audio (Data) API
+* [[XAudioJS |https://github.com/grantgalitz/XAudioJS]] by Grant Galitz
+  * Supports the Mozilla Audio Data API, Web Audio API, Adobe Flash 10, real-time WAV PCM Data URI generation
 * [[dynamicaudio.js |http://github.com/bfirsh/dynamicaudio.js]] by Ben Firshman
 * [[audiolib.js |https://github.com/jussi-kalliokoski/audiolib.js]] by jussi kalliokoski 
   * specs: [[incubator group proposed spec|http://chromium.googlecode.com/svn/trunk/samples/audio/specification/specification.html]], [[Mozilla Audio Data API (temporary)|https://wiki.mozilla.org/Audio_Data_API]] 
