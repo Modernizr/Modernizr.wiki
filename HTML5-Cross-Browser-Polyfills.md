@@ -165,7 +165,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[`<meter>` fallback|https://gist.github.com/667320]]** by strings28
 
 ## Support for `<output>`, `<progress>`, `<menu>`, `<command>`,  `<keygen>` elements..
-* none yet!
+* **[`<progress>` polyfill](https://github.com/LeaVerou/HTML5-Progress-polyfill)** by Lea Verou
 
 ## `dataset` property (for use with custom `data-*` attributes)
 
