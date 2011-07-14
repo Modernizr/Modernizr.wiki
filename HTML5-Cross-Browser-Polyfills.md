@@ -198,6 +198,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 ## (Web) Audio (Data) API
 * [[XAudioJS |https://github.com/grantgalitz/XAudioJS]] by Grant Galitz
+  * Audio sample stream output thin-abstraction library that supports mono and stereo audio, as well as resampling the audio stream.
   * Supports the Mozilla Audio Data API, Web Audio API, Adobe Flash 10, real-time WAV PCM Data URI generation
 * [[dynamicaudio.js |http://github.com/bfirsh/dynamicaudio.js]] by Ben Firshman
 * [[audiolib.js |https://github.com/jussi-kalliokoski/audiolib.js]] by jussi kalliokoski 
