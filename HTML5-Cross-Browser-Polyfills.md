@@ -183,7 +183,8 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[jsDataView|https://github.com/vjeux/jsDataView/]]** by vjeux
   * DataView polyfill for structured data
 * **[[operaDragAndDrop.js|https://github.com/Yaffle/polyfills/tree/master/dragAndDrop]]** Basic support for HTML5 Drag and Drop for Opera
-* **[[BlobBuilder shim|https://gist.github.com/1079572]]** by eli grey
+* **[[FileSaver.js|https://github.com/eligrey/FileSaver.js]]** by eli grey
+  * incl BlobBuilder shim
 
 
 ## Device Access via `<device>`
