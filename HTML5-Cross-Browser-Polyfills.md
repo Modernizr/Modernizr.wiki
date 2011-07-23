@@ -298,9 +298,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[ie7.js, ie8.js, ie9.js |http://code.google.com/p/ie7-js/]]** by Dean Edwards
   * A JavaScript library to make MSIE behave like a modern browser.  Many fixes including PNG transparency, CSS styles/selectors, rendering bug fixes, etc.
 
-## Flash without the plug-in…
-
-### Converter to HTML+JS
+## Flash without the plug-in… – Flash runtime written in JavaScript
 
 * **[[Google Swiffy|http://swiffy.googlelabs.com/]]**
   * Converts binary Flash files (`SWF`) to HTML+JS. It supports only a subset of SWF 8 and ActionScript 2.0, and the output renders only in Webkit-Browsers (Safari, Chrome).
@@ -308,18 +306,19 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[Adobe Wallaby|http://labs.adobe.com/technologies/wallaby/]]**
   * Converts source Flash files (`FLA`) to HTML+JS.
   * Free application for Mac OS and Windows
-* **[[Microsoft Ai to Canvas Plug-in|http://visitmix.com/work/ai2canvas/]]**
-  * Converts source Illustrator files (`ai`) to HTML5 canvas and JS.
-  * Free plug-in for Mac OS and Windows.
-  
-### Interpreter (Flash runtime written in JavaScript)
-
 * **[[Gordon|https://github.com/tobeytailor/gordon/wiki/]]**
   * Interprets binary Flash files (`SWF`). Plays only SWF1 files completely, as well as most of the SWF2 features.
   * An open source Flash runtime written in JavaScript.
 * **[[Smokescreen|http://smokescreen.us/]]**
   * Interprets binary Flash files (`SWF`). Supports a sizable subset of Flash 8 animation capabilities, streaming sound, sound effects, some input, and basic ActionScript.
   * Not yet released. Development seems to have stalled, on 1st May 2010 they announced: »A beta version will be released soon.«
+
+## Illustrator export to Canvas
+
+* **[[Microsoft Ai to Canvas Plug-in|http://visitmix.com/work/ai2canvas/]]**
+  * Converts source Illustrator files (`ai`) to HTML5 canvas and JS.
+  * Free plug-in for Adobe Illustrator (Mac OS X and Windows).
+  * [BTW: you may also use the SVG export, natively supported by Illustrator]
 
 ## Visibility
 
