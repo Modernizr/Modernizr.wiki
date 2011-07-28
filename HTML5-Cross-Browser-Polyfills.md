@@ -258,6 +258,8 @@ Please also note that strings out of the ASCII range need an [additional layer o
 * **[[CSS Sandpaper |http://www.useragentman.com/blog/2010/03/09/cross-browser-css-transforms-even-in-ie/]]** by Zoltan Hawryluk
 
 ## CSS3 Styles
+* **[[CSS Crush|http://the-echoplex.net/csscrush/]]**
+  * A PHP based CSS pre-processor for handling vendor prefixes, CSS variables, data-uris and minification
 * **[[jQuery Css3 Finalize |https://github.com/codler/jQuery-Css3-Finalize]]** by Han Lin Yap
 * **[[css3pie |http://css3pie.com/]]**
   * supports: border-radius, box-shadow, multiple backgrounds, basic linear gradients
