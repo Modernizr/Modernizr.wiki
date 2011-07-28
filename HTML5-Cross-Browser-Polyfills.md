@@ -187,6 +187,13 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[FileSaver.js|https://github.com/eligrey/FileSaver.js]]** by eli grey
   * incl BlobBuilder shim
 
+## Base64 (`window.atob` and `window.btoa`)
+
+* [David Chambers' `window.btoa` and `window.atob` polyfill](https://bitbucket.org/davidchambers/base64.js)
+
+Please also note that strings out of the ASCII range need an [additional layer of encoding][mdn-atob-u] in JavaScript.
+
+[mdn-atob-u]: https://developer.mozilla.org/en/DOM/window.btoa#Unicode_Strings
 
 ## Device Access via `<device>`
 * [[jQuery webcam plugin| http://www.xarg.org/project/jquery-webcam-plugin/]] is not quite a polyfill but useful!
