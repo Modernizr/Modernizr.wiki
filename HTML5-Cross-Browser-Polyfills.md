@@ -334,6 +334,13 @@ Please also note that strings out of the ASCII range need an [additional layer o
 * **[[visibility.js|https://github.com/evilmartians/visibility.js]]** by Evil Martians 
   * The [[HTML5 Page Visibility API|http://www.w3.org/TR/2011/WD-page-visibility-20110602/]] allows you to determine whether your web page is visible to the user, is hidden in background tab or is prerendering. visibility.js deals with vendor-prefixes and provides a fallback for browsers without this API.
 
+## Hyphenation
+
+* **[[hyphenator|http://code.google.com/p/hyphenator/]]** by Mathias Nater 
+  * [[CSS3|http://www.w3.org/TR/css3-text/#hyphenation]] defines six properties and an at-rule that influence hyphenation. [[Safari seems to support it since v5.1.|http://developer.apple.com/technologies/safari/whats-new.html]]
+  * `hyphenator` is a JavaScript implementation with pattern files for many languages.
+  * A Modernizr test for yepnope inclusion of hyphenator seems to be missing.
+
 ## Contributors
 
 Edited and maintained by [[Paul Irish |http://paulirish.com]]. Contributions from [[Jonathan Cook |http://code.google.com/p/html5-shims/wiki/LinksandResources]], [[Mark Boas |http://www.html5patch.com/]], [[Michael Behan |http://twitter.com/#!/irishbehan]], [Mathias Bynens](http://mathiasbynens.be/), Eli Grey, Øyvind Sean Kinsey, and others.
