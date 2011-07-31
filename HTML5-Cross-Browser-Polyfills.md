@@ -179,7 +179,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[Webshims Lib](http://afarkas.github.com/webshim/demos/)** has support for datalist-element (includes input[list], input[selectedOption], datalist[options]) by Alexander Farkas
 
 ## File API / Drag and Drop
-* **[[dropfile.js|http://sandbox.knarly.com/js/dropfiles/]]** by Andrew Dodson
+* **[[dropfile.js|https://github.com/MrSwitch/dropfile]]** by Andrew Dodson
   * Creates the FileReader part of the [FileAPI](http://www.w3.org/TR/FileAPI/) via silverlight
 * **[[jsDataView|https://github.com/vjeux/jsDataView/]]** by vjeux
   * DataView polyfill for structured data
