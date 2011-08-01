@@ -337,9 +337,9 @@ Please also note that strings out of the ASCII range need an [additional layer o
 ## Hyphenation
 
 * **[[hyphenator|http://code.google.com/p/hyphenator/]]** by Mathias Nater 
-  * [[CSS3|http://www.w3.org/TR/css3-text/#hyphenation]] defines six properties and an at-rule that influence hyphenation. [[Safari seems to support it since v5.1.|http://developer.apple.com/technologies/safari/whats-new.html]]
+  * [[CSS3|http://www.w3.org/TR/css3-text/#hyphenation]] defines six properties and an at-rule that influence hyphenation. Native support (with prefixes): [[Safari 5.1|http://developer.apple.com/technologies/safari/whats-new.html]], [[FF 6|https://bugzilla.mozilla.org/show_bug.cgi?id=253317]]
   * `hyphenator` is a JavaScript implementation with pattern files for many languages.
-  * A Modernizr test for yepnope inclusion of hyphenator seems to be missing.
+  * [[Modernizr test needed|https://github.com/Modernizr/Modernizr/issues/312]]
 
 ## Contributors
 
