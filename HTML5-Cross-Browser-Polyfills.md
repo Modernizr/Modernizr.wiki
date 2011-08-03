@@ -162,10 +162,11 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * Here’s a **[[basic CSS fallback |http://sideshowbarker.net/2009/11/13/html5-ruby/#comment-3388]]**
 
 ##  `<details>` and `<summary>`
-* **[[`<details>` fallback via jQuery|http://mathiasbynens.be/notes/html5-details-jquery]]** by Mathias Bynens
+* **[`<details>` fallback via jQuery](http://mathiasbynens.be/notes/html5-details-jquery)** by Mathias Bynens
+* **[Another `<details>` alternative, also based on jQuery](https://github.com/manuelbieh/Details-Polyfill)** by Manuel Bieh
 
 ## `<meter>`
-* **[[`<meter>` fallback|https://gist.github.com/667320]]** by strings28
+* **[`<meter>` fallback](https://gist.github.com/667320)** by strings28
 
 ## Support for `<output>`, `<progress>`, `<menu>`, `<command>`,  `<keygen>` elements..
 * **[`<progress>` polyfill](https://github.com/LeaVerou/HTML5-Progress-polyfill)** by Lea Verou
