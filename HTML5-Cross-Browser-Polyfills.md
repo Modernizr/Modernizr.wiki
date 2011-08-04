@@ -65,7 +65,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
   * Device fixes. `<track>` support
 * **[[playr |http://www.delphiki.com/html5/playr/]]** 
   * includes `<track>` support
-* **[[video for everybody| http://camendesign.com/code/video_for_everybody]]** by kroc camen
+* **[[video for everybody| http://web.archive.org/web/20101205155004/http://camendesign.com/code/video_for_everybody]]** by kroc camen ([[orig.| http://camendesign.com/code/video_for_everybody]])
   * the granddaddy of `<video>` fallbacks. markup-based solution, works without javascript. a must read.
 
 ### Video Timed Track (subtitles)
