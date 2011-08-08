@@ -157,6 +157,9 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[jQuery.EventSource |http://github.com/rwldrn/jquery.eventsource]]** by rick waldron
 * **[[EventSource |https://github.com/Yaffle/polyfills/blob/master/eventsource.js]]** by Yaffle
 
+## Animated PNG (APNG)
+* **[APNG-Canvas](https://github.com/davidmz/apng-canvas) by Давид Мзареулян
+
 ## Ruby
 * **[Cross-browser ruby annotations using CSS](http://www.useragentman.com/blog/2010/10/29/cross-browser-html5-ruby-annotations-using-css/)** by Zoltan Hawryluk
 * Here’s a **[[basic CSS fallback |http://sideshowbarker.net/2009/11/13/html5-ruby/#comment-3388]]**
