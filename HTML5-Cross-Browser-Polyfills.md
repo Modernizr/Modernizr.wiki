@@ -299,15 +299,6 @@ Please also note that strings out of the ASCII range need an [additional layer o
 * **[[jiagra|https://github.com/samyk/jiagra]]** by samy kamkar
   * a psuedo-polyfill for preloading pages to browser cache
 
-## Mixed!
-* **[Webshims Lib](http://afarkas.github.com/webshim/demos/)** several Polyfills using lightweight capability based loading concept (shiv, innershiv, canvas, forms, ES5, localStorage/sessionStorage, JSON, geolocation) by Alexander Farkas
-
-## Everything!
-* **[[google chrome frame |http://code.google.com/chrome/chromeframe/]]**
-  * not exactly a feature shim, but.. well.. it'll help. :)
-* **[[ie7.js, ie8.js, ie9.js |http://code.google.com/p/ie7-js/]]** by Dean Edwards
-  * A JavaScript library to make MSIE behave like a modern browser.  Many fixes including PNG transparency, CSS styles/selectors, rendering bug fixes, etc.
-
 ## Flash without the plug-in… – Flash runtime written in JavaScript
 
 * **[[Google Swiffy|http://swiffy.googlelabs.com/]]**
@@ -342,6 +333,18 @@ Please also note that strings out of the ASCII range need an [additional layer o
   * [[CSS3|http://www.w3.org/TR/css3-text/#hyphenation]] defines six properties and an at-rule that influence hyphenation. Native support (with prefixes): [[Safari 5.1|http://developer.apple.com/technologies/safari/whats-new.html]], [[FF 6|https://bugzilla.mozilla.org/show_bug.cgi?id=253317]]
   * `hyphenator` is a JavaScript implementation with pattern files for many languages.
   * [[Modernizr test needed|https://github.com/Modernizr/Modernizr/issues/312]]
+
+
+## Mixed!
+* **[Webshims Lib](http://afarkas.github.com/webshim/demos/)** several Polyfills using lightweight capability based loading concept (shiv, innershiv, canvas, forms, ES5, localStorage/sessionStorage, JSON, geolocation) by Alexander Farkas
+* **[Assorted file formats](https://github.com/bebraw/jswiki/wiki/File-Formats)** decoding of several file formats done in javascript, documented on the excellent [jswiki](https://github.com/bebraw/jswiki/wiki)
+
+## Everything!
+* **[[google chrome frame |http://code.google.com/chrome/chromeframe/]]**
+  * not exactly a feature shim, but.. well.. it'll help. :)
+* **[[ie7.js, ie8.js, ie9.js |http://code.google.com/p/ie7-js/]]** by Dean Edwards
+  * A JavaScript library to make MSIE behave like a modern browser.  Many fixes including PNG transparency, CSS styles/selectors, rendering bug fixes, etc.
+
 
 ## Contributors
 
