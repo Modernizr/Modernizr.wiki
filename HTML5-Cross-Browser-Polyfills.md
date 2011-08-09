@@ -159,6 +159,8 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 ## Animated PNG (APNG)
 * **[APNG-Canvas](https://github.com/davidmz/apng-canvas)** by Давид Мзареулян
+* **[png.js](https://github.com/devongovett/png.js)** by Devon Govett
+  * Parses and renders PNGs both animated and static to a canvas element with putImageData
 
 ## Ruby
 * **[Cross-browser ruby annotations using CSS](http://www.useragentman.com/blog/2010/10/29/cross-browser-html5-ruby-annotations-using-css/)** by Zoltan Hawryluk
