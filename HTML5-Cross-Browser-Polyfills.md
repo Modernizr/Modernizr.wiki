@@ -175,6 +175,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 ## Support for `<output>`, `<progress>`, `<menu>`, `<command>`,  `<keygen>` elements..
 * **[`<progress>` polyfill](https://github.com/LeaVerou/HTML5-Progress-polyfill)** by Lea Verou
+* **[`<menu type="context">` polyfill](https://github.com/medialize/jQuery-contextMenu)** by Rodney Rehm
 
 ## `dataset` property (for use with custom `data-*` attributes)
 
