@@ -246,7 +246,7 @@ Please also note that strings out of the ASCII range need an [additional layer o
 
 ## DOM Range and Selection
 * **[Rangy](http://code.google.com/p/rangy)** by Tim Down.
-  * Implements [DOM Range and HTML5 Selection](http://html5.org/specs/dom-range.html) APIs in IE < 9.
+  * Implements [DOM Range and Selection](http://html5.org/specs/dom-range.html) APIs in IE < 9.
 
 ## DOM Level 3
 * **[Flow](http://flowjs.com)**
