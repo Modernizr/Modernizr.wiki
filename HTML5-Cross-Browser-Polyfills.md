@@ -132,7 +132,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[geolocation shim |http://gist.github.com/366184]]** by paul irish
 * **[[geo-location-javascript |http://code.google.com/p/geo-location-javascript/]]**
   * mobile-centric: non-standard blackberry and webos tricks
-* **[[better-geolocation-api |http://code.google.com/p/better-geolocation-api/]]** by Manuel Bieh
+* **[[Geolocation-API-Polyfill |https://github.com/manuelbieh/Geolocation-API-Polyfill]]** by Manuel Bieh
 
 ## Application Cache
 * **[[html5-gears |http://code.google.com/p/html5-gears/]]** by brad neuberg
