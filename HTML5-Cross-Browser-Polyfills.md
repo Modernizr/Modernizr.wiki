@@ -152,6 +152,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[SWFAddress |http://www.asual.com/swfaddress/]]** (popular among Flash developers) & **[[jQuery Address |http://www.asual.com/jquery/address/]]** by Asual DZZD
 * **[[jQuery History Plugin|https://balupton.com/projects/jquery-history]]** by Benjamin Lupton
 * **[[jQuery Ajaxy|http://balupton.com/projects/jquery-ajaxy]]** by Benjamin Lupton
+* **[[Hasher|https://github.com/millermedeiros/hasher/]]** by Miller Medeiros
 
 ## EventSource
 * **[[EventSource |https://github.com/remy/polyfills/blob/master/EventSource.js]]** by Remy Sharp
