@@ -1,5 +1,8 @@
 Modernizr - a JavaScript library allowing you to use CSS3 & HTML5 while maintaining control over unsupported browsers 
 
+# Filing a bug?
+[Please read this page](https://github.com/Modernizr/Modernizr/wiki/Filing-a-bug) before filing an issue!
+
 # Other pages 
 ### [[HTML5 Cross browser Polyfills]]
 ^ that has a lot of super useful links. Check it for sure.
