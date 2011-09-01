@@ -7,5 +7,3 @@ In order for the team to better fix issues we request that you include the follo
 We can never have too much detail, so include as much info as you can.
 
 Thanks!
-
-— Team Modernizr 
