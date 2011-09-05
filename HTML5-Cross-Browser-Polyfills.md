@@ -157,7 +157,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 ## EventSource
 * **[[EventSource |https://github.com/remy/polyfills/blob/master/EventSource.js]]** by Remy Sharp
 * **[[jQuery.EventSource |http://github.com/rwldrn/jquery.eventsource]]** by rick waldron
-* **[[EventSource |https://github.com/Yaffle/polyfills/blob/master/eventsource.js]]** by Yaffle
+* **[[EventSource |https://github.com/Yaffle/EventSource/blob/master/eventsource.js]]** by Yaffle
 
 ## Animated PNG (APNG)
 * **[APNG-Canvas](https://github.com/davidmz/apng-canvas)** by Давид Мзареулян
