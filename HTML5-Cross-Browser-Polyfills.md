@@ -276,8 +276,8 @@ Please also note that strings out of the ASCII range need an [additional layer o
 * **[[CSS Agent|http://www.keithclark.co.uk/labs/cssagent/]]** by Keith Clark
   * A ASP.Net based CSS pre-processor for handling vendor prefixes, CSS variables and minification
 * **[[jQuery Css3 Finalize |https://github.com/codler/jQuery-Css3-Finalize]]** by Han Lin Yap
-* **[[css3pie |http://css3pie.com/]]**
-  * supports: border-radius, box-shadow, multiple backgrounds, basic linear gradients
+* **[[CSS3 PIE |http://css3pie.com/]]** by Jason Johnston
+  * CSS3 decoration rendering for IE 6-9. Supports: border-radius, box-shadow, multiple backgrounds, linear gradients, border-image
 * **[[Flexie |http://github.com/doctyper/flexie]]** by doctyper
   * Flexible box model. (flexbox) Supports: box-orient, box-align, box-direction, box-pack, box-flex, box-ordinal-group
 * **[[CSS Template Layout jQuery plug-in |http://css-template-layout.googlecode.com]]** by Alexis Deveria
