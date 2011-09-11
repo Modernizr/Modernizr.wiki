@@ -339,7 +339,7 @@ Please also note that strings out of the ASCII range need an [additional layer o
 
 * **[[visibility.js|https://github.com/evilmartians/visibility.js]]** by Evil Martians 
 * **[[visibly.js|https://github.com/addyosmani/visibly.js]]** by Addy Osmani
-  * The [[HTML5 Page Visibility API|http://www.w3.org/TR/2011/WD-page-visibility-20110602/]] allows you to determine whether your web page is visible to the user, is hidden in background tab or is prerendering. visibility.js deals with vendor-prefixes and provides a fallback for browsers without this API by assuming the page is always visible. However, this is a wrapper more than a polyfill, and visibility.js does not, for example, try to guess if the page is visible by watching for interaction like keyboard, mouse, or scroll events.
+  * The [[HTML5 Page Visibility API|http://www.w3.org/TR/2011/WD-page-visibility-20110602/]] allows you to determine whether your web page is visible to the user, is hidden in background tab or is prerendering. visibility.js deals with vendor-prefixes and provides a fallback for browsers without this API by assuming the page is always visible. However, this is a wrapper more than a polyfill.
 
 ## Hyphenation
 
