@@ -35,6 +35,7 @@ These things cannot be feature detected. They must rely on either:
 * font rendering (like smoothing, anti-aliasing, font-weight diffs among browsers/platforms)
 * consistent rendering ( in the page and alert() dialogs) of HTML entities
 * proper handling of CSS `text-overflow:ellipsis` behavior on text
+* native spellchecking (added in ie10pp3)
 
 
 
