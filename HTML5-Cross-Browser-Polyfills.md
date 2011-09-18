@@ -306,6 +306,7 @@ Please also note that strings out of the ASCII range need an [additional layer o
 
 ## Microdata API
 * **[[microdatajs | http://gitorious.org/microdatajs]]** by Philip Jägenstedt
+* **[[Microdata-JS | https://github.com/termi1uc1/Microdata-JS]]** by Egor Nikolaev
 
 ## XBL
 * **[[xbl.js|http://code.google.com/p/xbl/]]** by sergey ilinsky
