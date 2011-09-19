@@ -129,6 +129,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
   * fallback to comet long-polling
 
 ## Geo-Location
+* **[Webshims Lib](https://github.com/aFarkas/webshim/blob/master/demos/demos/geolocation.html)** has support for Geo location(among others) by Alexander Farkas
 * **[[geolocation shim |http://gist.github.com/366184]]** by paul irish
 * **[[geo-location-javascript |http://code.google.com/p/geo-location-javascript/]]**
   * mobile-centric: non-standard blackberry and webos tricks
