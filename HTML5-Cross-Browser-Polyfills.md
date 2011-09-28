@@ -119,9 +119,10 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 
 ## Web Sockets
+* **[[SockJS | https://github.com/sockjs/sockjs-client]]** by Marek Majkowski
 * **[[socket.io | http://socket.io/]]** by guillermo rauch
   * abstracts API and adds features
-* **[[kaazing websocket gateway |http://kaazing.com/products/kaazing-websocket-gateway.html]]** 
+* **[[kaazing websocket gateway | http://kaazing.com/products/kaazing-websocket-gateway.html]]** 
   * commercial product. pure polyfill.
 * **[[web-socket-js |http://github.com/gimite/web-socket-js/]]**
   * supports CORS fallback
