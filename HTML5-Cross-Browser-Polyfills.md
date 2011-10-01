@@ -352,6 +352,9 @@ Please also note that strings out of the ASCII range need an [additional layer o
   * `hyphenator` is a JavaScript implementation with pattern files for many languages.
   * [[Modernizr test needed|https://github.com/Modernizr/Modernizr/issues/312]]
 
+## Other
+
+* **[`requestAnimationFrame`](https://gist.github.com/1256023)** – normalizes the `requestAnimationFrame` method across browsers and implements a JS fallback for browsers that don't
 
 ## Mixed!
 * **[Webshims Lib](http://afarkas.github.com/webshim/demos/)** several Polyfills using lightweight capability based loading concept (shiv, innershiv, canvas, forms, ES5, localStorage/sessionStorage, JSON, geolocation) by Alexander Farkas
