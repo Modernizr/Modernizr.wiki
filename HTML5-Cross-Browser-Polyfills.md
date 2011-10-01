@@ -274,6 +274,8 @@ Please also note that strings out of the ASCII range need an [additional layer o
 * **[[CSS Sandpaper |http://www.useragentman.com/blog/2010/03/09/cross-browser-css-transforms-even-in-ie/]]** by Zoltan Hawryluk
 
 ## CSS3 Styles
+* **[[cssFx|http://imsky.github.com/cssFx/]]** - by Ivan Malopinsky
+  * Standalone, lightweight, client-side JS; supports almost all CSS3 properties
 * **[[CSS Crush|http://the-echoplex.net/csscrush/]]**
   * A PHP based CSS pre-processor for handling vendor prefixes, CSS variables, data-uris and minification
 * **[[CSS Agent|http://www.keithclark.co.uk/labs/cssagent/]]** by Keith Clark
