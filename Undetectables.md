@@ -62,7 +62,8 @@ These things cannot be feature detected. They must rely on either:
   * <del>(Updated) Solution: using generated content to alter the width or height of an element ([[Dirty example (updated) |http://jsfiddle.net/z7fTg/7/]]) [example now checks for partial CSS2 support, .e.g, Firefox < 3.5, and CSS3 support]</del>
   * <del>[[modernizr test for gencontent |https://github.com/KrofDrakula/Modernizr/commit/cdb322bdbdc]]</del>
 * False positives for `box-shadow`, `border-radius`, etc (happens in Aurora/Midori/etc) [[issue 169 |https://github.com/Modernizr/Modernizr/issues#issue/169]]
-* `pointer-events` false positive in Opera
+* <del>`pointer-events` false positive in Opera</del>
+  * [fixed in pull request #386](https://github.com/Modernizr/Modernizr/pull/386)
 * `position:fixed` support in iOS and Android
 
 
