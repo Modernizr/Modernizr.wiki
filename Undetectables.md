@@ -51,7 +51,7 @@ These things cannot be feature detected. They must rely on either:
 * support for `DOMContentLoaded`. 
   * You can add an event listener and hope, fall back to `document.readyState` or `window.onload` or in IE, the `doScroll` technique. 
 * [the `oninput` event](https://github.com/Modernizr/Modernizr/issues/210).
-* WebKit popstate (history API) out-of-synch issues (http://www.bcherry.net/playground/pushstate/)
+* WebKit popstate (history API) out-of-synch issues (http://www.bcherry.net/playground/pushstate)
 
 ### CSS
 * `<select>` display in IE6
