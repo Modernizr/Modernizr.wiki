@@ -288,7 +288,7 @@ Please also note that strings out of the ASCII range need an [additional layer o
 * **[[CSS Template Layout jQuery plug-in |http://css-template-layout.googlecode.com]]** by Alexis Deveria
 * **[[Scoped Styles |http://github.com/thingsinjars/jQuery-Scoped-CSS-plugin]]** by Simon Madine
   * jQuery Plugin to enable the scoped attribute on style blocks so they only affect their parent element's children.
-* **[[CSS3 - Multi Column |http://www.csscripting.com/css-multi-column/]]** by Cdric Savarese
+* **[[CSS3 - Multi Column |http://www.csscripting.com/css-multi-column/]]** by Cédric Savarese
   * supports: column-count, column-width, column-gap, column-rule
 * **[[jQuery Text Shadow|https://github.com/heygrady/textshadow]]** by heygrady
   * text-shadow action via jQuery plugin API
