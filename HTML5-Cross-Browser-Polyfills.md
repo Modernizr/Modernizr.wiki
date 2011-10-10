@@ -230,10 +230,6 @@ Please also note that strings out of the ASCII range need an [additional layer o
 ## classList
 * **[[classList.js |http://purl.eligrey.com/github/classList.js]]** by Eli Grey.
 
-## outerHTML
-
-* **[[outerHTML.js |https://gist.github.com/1044128|]]** by Eli Grey
-
 ## Cross-Document/Domain Messaging (postMessage)
 * **[[easyXDM | http://easyxdm.net/]]** by Sean Kinsey
   * Implements XDM and RPC in most browsers since IE6. Also ships with an endpoint for exposing ajax across the domain boundary.
@@ -256,8 +252,10 @@ Please also note that strings out of the ASCII range need an [additional layer o
 * **[Flow](http://flowjs.com)**
 
 ## DOM Parsing and Serialization
-* **[insertAdjacentHTML](https://github.com/ernestd/insertAdjacentHTML-polyfill/blob/master/insertAdjacentHTML.js)** by Ernest Delgado
-  * Implements HTML5 Element interface extension **[insertAdjacentHTML](http://html5.org/specs/dom-parsing.html#insertadjacenthtml(\))**
+* **[insertAdjacentHTML.js](https://gist.github.com/1276030)** by Eli Grey
+  * Implements **[insertAdjacentHTML](http://html5.org/specs/dom-parsing.html#insertadjacenthtml(\))**
+* **[outerHTML.js](https://gist.github.com/1044128)** by Eli Grey
+  * Implements **[outerHTML](http://html5.org/specs/dom-parsing.html#dom-element-outerhtml)**
 
 ## ECMAScript 5
 * **[[es5-shim |http://github.com/kriskowal/es5-shim/]]** by kris kowal, tom robinson, community.
