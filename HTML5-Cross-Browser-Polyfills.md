@@ -257,7 +257,7 @@ Please also note that strings out of the ASCII range need an [additional layer o
 
 ## DOM Parsing and Serialization
 * **[insertAdjacentHTML](https://github.com/ernestd/insertAdjacentHTML-polyfill/blob/master/insertAdjacentHTML.js)** by Ernest Delgado
-  * Implements Element interface extension **[insertAdjacentHTML](http://html5.org/specs/dom-parsing.html#insertadjacenthtml())**
+  * Implements Element interface extension **[insertAdjacentHTML](http://html5.org/specs/dom-parsing.html#insertadjacenthtml(\))**
 
 ## ECMAScript 5
 * **[[es5-shim |http://github.com/kriskowal/es5-shim/]]** by kris kowal, tom robinson, community.
