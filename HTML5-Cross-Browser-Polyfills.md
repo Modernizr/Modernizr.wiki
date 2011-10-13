@@ -68,7 +68,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[video for everybody| http://web.archive.org/web/20101205155004/http://camendesign.com/code/video_for_everybody]]** by kroc camen ([[orig.| http://camendesign.com/code/video_for_everybody]])
   * the granddaddy of `<video>` fallbacks. markup-based solution, works without javascript. a must read.
 
-### Video Timed Track (subtitles)
+### VTT: Video Timed Track (subtitles)
 * **[[videosub |http://www.storiesinflight.com/js_videosub/]]**
 * **[[JSCaptions |https://bitbucket.org/tagawa/jscaptions]]** by Daniel Davis
 * **[[Captionator |https://github.com/cgiffard/Captionator]]** by Christopher Giffard (Supports WHATWG TextTrack spec & has experimental support for MediaTracks/synchronised media elements)
