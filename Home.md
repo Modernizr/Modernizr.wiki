@@ -38,6 +38,7 @@ Modernizr - a JavaScript library allowing you to use CSS3 & HTML5 while maintain
 * [[media queries|http://github.com/Modernizr/Modernizr/issues#issue/49]]
 * [[MediaQueryListener|https://gist.github.com/1192960]]
 * [[matchmedia|https://gist.github.com/1192923]]
+* [[iOS5 scrolling|https://gist.github.com/1292309]] Indirect test for one-finger scrolling on iOS 5
 * [[web audio api & audio data api|https://gist.github.com/877904]]
 * [[`details` element|http://github.com/Modernizr/Modernizr/issues#issue/75]]
 * [[`pointer-events:none` |http://github.com/Modernizr/Modernizr/issues#issue/80]]
