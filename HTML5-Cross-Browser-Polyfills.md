@@ -242,15 +242,14 @@ Please also note that strings out of the ASCII range need an [additional layer o
 * **[[flXHR |http://flxhr.flensed.com/]]** by kyle simpson
   * Provides XHR API using Flash transport mechanism. Target server must have a crossdomain.xml policy file.
 
-## `document.head`
+## DOM
+* **[Flow](http://flowjs.com)** implements DOM3 in IE6+
+* **[DOM-shim](https://github.com/Raynos/DOM-shim)** implements DOM4 in IE8+
 * **[`document.head`](http://mathiasbynens.be/notes/document-head)**
 
 ## DOM Range and Selection
 * **[Rangy](http://code.google.com/p/rangy)** by Tim Down.
   * Implements [DOM Range and Selection](http://html5.org/specs/dom-range.html) APIs in IE < 9.
-
-## DOM Level 3
-* **[Flow](http://flowjs.com)**
 
 ## DOM Parsing and Serialization
 * **[insertAdjacentHTML.js](https://gist.github.com/1276030)** by Eli Grey
