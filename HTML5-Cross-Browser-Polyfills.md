@@ -361,11 +361,13 @@ Please also note that strings out of the ASCII range need an [additional layer o
 * **[`requestAnimationFrame`](https://gist.github.com/1256023)** – normalizes the `requestAnimationFrame` method across browsers and implements a JS fallback for browsers that don't
 
 ## Mixed!
+
 * **[Webshims Lib](http://afarkas.github.com/webshim/demos/)** several Polyfills using lightweight capability based loading concept (shiv, innershiv, canvas, forms, ES5, localStorage/sessionStorage, JSON, geolocation) by Alexander Farkas
 * **[Assorted file formats](https://github.com/bebraw/jswiki/wiki/File-Formats)** decoding of several file formats done in javascript, documented on the excellent [jswiki](https://github.com/bebraw/jswiki/wiki)
 * **[Polyfill.js](https://github.com/kbjr/polyfill.js)** Polyfills loaded dynamically based on need (list of available polyfills on the linked page) by James Brumond
 
 ## Everything!
+
 * **[[google chrome frame |http://code.google.com/chrome/chromeframe/]]**
   * not exactly a feature shim, but.. well.. it'll help. :)
 * **[[ie7.js, ie8.js, ie9.js |http://code.google.com/p/ie7-js/]]** by Dean Edwards
