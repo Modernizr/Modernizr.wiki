@@ -88,7 +88,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 ## Web Forms
 * **[Webshims Lib](http://afarkas.github.com/webshim/demos/)** several Polyfills including Constraint Validation and several input-widgets by Alexander Farkas
 * **[[H5F |http://github.com/ryanseddon/H5F]]** by ryan seddon
-* **[[webforms2|http://code.google.com/p/webforms2/]]** by weston ruter
+* **[[webforms2|https://github.com/westonruter/webforms2]]** by weston ruter
 * **[[h5Validate|http://ericleads.com/h5validate/]]** by Eric Hamilton
 * **[[nwx forms|https://github.com/dperini/nwxforms]]** ([[demo|http://dl.dropbox.com/u/598365/html5forms/html5forms.html]]) by Diego Perini
 * **[[html5widgets |http://www.useragentman.com/blog/2010/07/27/cross-browser-html5-forms-using-modernizr-webforms2-and-html5widgets/]]** by Zoltan Hawryluk
