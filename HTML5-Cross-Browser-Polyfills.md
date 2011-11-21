@@ -229,8 +229,9 @@ Please also note that strings out of the ASCII range need an [additional layer o
 * [[audiolib.js |https://github.com/jussi-kalliokoski/audiolib.js]] by jussi kalliokoski 
   * specs: [[incubator group proposed spec|http://chromium.googlecode.com/svn/trunk/samples/audio/specification/specification.html]], [[Mozilla Audio Data API (temporary)|https://wiki.mozilla.org/Audio_Data_API]] 
 
-## classList
+## `classList`
 * **[[classList.js |http://purl.eligrey.com/github/classList.js]]** by Eli Grey.
+* **[[Minimal `classList` shim |https://gist.github.com/1381839]]** by Devon Govett.
 
 ## Cross-Document/Domain Messaging (postMessage)
 * **[[easyXDM | http://easyxdm.net/]]** by Sean Kinsey
@@ -378,5 +379,4 @@ Please also note that strings out of the ASCII range need an [additional layer o
 ## Contributors
 
 Edited and maintained by [[Paul Irish |http://paulirish.com]]. Contributions from [[Jonathan Cook |http://code.google.com/p/html5-shims/wiki/LinksandResources]], [[Mark Boas |http://www.html5patch.com/]], [[Michael Behan |http://twitter.com/#!/irishbehan]], [Mathias Bynens](http://mathiasbynens.be/), Eli Grey, Øyvind Sean Kinsey, and others.
-
 
