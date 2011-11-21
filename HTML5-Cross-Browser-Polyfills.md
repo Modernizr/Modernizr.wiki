@@ -231,7 +231,7 @@ Please also note that strings out of the ASCII range need an [additional layer o
 
 ## `classList`
 * **[[classList.js |http://purl.eligrey.com/github/classList.js]]** by Eli Grey.
-* **[[Minimal classList shim for IE9 |https://gist.github.com/1381839]]** by Devon Govett.
+* **[[Minimal classList shim |https://gist.github.com/1381839]]** by Devon Govett.
 
 ## Cross-Document/Domain Messaging (postMessage)
 * **[[easyXDM | http://easyxdm.net/]]** by Sean Kinsey
