@@ -342,7 +342,7 @@ Please also note that strings out of the ASCII range need an [additional layer o
 
 ## Illustrator export to Canvas
 
-* **[[Microsoft Ai to Canvas Plug-in|http://visitmix.com/work/ai2canvas/]]**
+* **[[Adobe Ai to Canvas Plug-in|http://visitmix.com/work/ai2canvas/]]**
   * Converts source Illustrator files (`ai`) to HTML5 canvas and JS.
   * Free plug-in for Adobe Illustrator (Mac OS X and Windows).
   * [BTW: you may also use the SVG export, natively supported by Illustrator]
