@@ -246,8 +246,9 @@ Please also note that strings out of the ASCII range need an [additional layer o
 
 ## DOM
 * **[Flow](http://flowjs.com)** implements DOM3 in IE6+
-* **[DOM-shim](https://github.com/Raynos/DOM-shim)** implements DOM4 in IE8+
+* **[DOM-shim](https://github.com/Raynos/DOM-shim)** implements [DOM4](http://dvcs.w3.org/hg/domcore/raw-file/tip/Overview.html) in IE8+
 * **[`document.head`](http://mathiasbynens.be/notes/document-head)**
+* **[url.js](https://gist.github.com/1384398)**  implements the [W3C URL API](http://dvcs.w3.org/hg/url/raw-file/tip/Overview.html), by Erik Arvidsson
 
 ## DOM Range and Selection
 * **[Rangy](http://code.google.com/p/rangy)** by Tim Down.
@@ -379,4 +380,3 @@ Please also note that strings out of the ASCII range need an [additional layer o
 ## Contributors
 
 Edited and maintained by [[Paul Irish |http://paulirish.com]]. Contributions from [[Jonathan Cook |http://code.google.com/p/html5-shims/wiki/LinksandResources]], [[Mark Boas |http://www.html5patch.com/]], [[Michael Behan |http://twitter.com/#!/irishbehan]], [Mathias Bynens](http://mathiasbynens.be/), Eli Grey, Øyvind Sean Kinsey, and others.
-
