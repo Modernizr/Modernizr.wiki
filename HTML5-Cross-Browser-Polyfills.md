@@ -203,6 +203,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 ## Base64 (`window.atob` and `window.btoa`)
 
 * [David Chambers' `window.btoa` and `window.atob` polyfill](https://bitbucket.org/davidchambers/base64.js)
+* [base64 with concatenated strings support and some testing](https://gist.github.com/1284012)
 
 Please also note that strings out of the ASCII range need an [additional layer of encoding][mdn-atob-u] in JavaScript.
 
