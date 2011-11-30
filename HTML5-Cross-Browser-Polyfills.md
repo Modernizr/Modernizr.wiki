@@ -363,6 +363,7 @@ Please also note that strings out of the ASCII range need an [additional layer o
 ## Other
 
 * **[`requestAnimationFrame`](https://gist.github.com/1256023)** – normalizes the `requestAnimationFrame` method across browsers and implements a JS fallback for browsers that don't
+* **[iScroll](https://github.com/cubiq/iscroll)** - The overflow:scroll for mobile webkit
 
 ## Mixed!
 
