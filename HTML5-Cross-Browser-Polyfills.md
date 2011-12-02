@@ -191,6 +191,9 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[datalist fallback|http://adactio.com/journal/4272/]]** by adactio. Not a polyfill, but it's done with PE. 
 * **[Webshims Lib](http://afarkas.github.com/webshim/demos/)** has support for datalist-element (includes input[list], input[selectedOption], datalist[options]) by Alexander Farkas
 
+## `<ol reversed>`
+* **[[polyfill for 'reversed' attribute on ordered lists|https://github.com/impressivewebs/HTML5-Reverse-Ordered-Lists]]** by Louis Lazaris. Also integrates with the 'start' attribute, which has 100% browser support. See also: [[Reverse Ordered Lists in HTML5|http://www.impressivewebs.com/reverse-ordered-lists-html5/]]
+
 ## File API / Drag and Drop
 * **[[dropfile.js|https://github.com/MrSwitch/dropfile]]** by Andrew Dodson
   * Creates the FileReader part of the [FileAPI](http://www.w3.org/TR/FileAPI/) via silverlight
