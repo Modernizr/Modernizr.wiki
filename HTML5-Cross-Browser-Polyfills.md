@@ -2,12 +2,12 @@ So here we're collecting all the shims, fallbacks, and polyfills in order to imp
 
 The general idea is that: we, as developers, should be able to develop with the HTML5 apis, and scripts can create the methods and objects that should exist. Developing in this future-proof way means as users upgrade, your code doesn't have to change but users will move to the better, native experience cleanly.
 
-Looking for a way to conditionally load these scripts client-side based on feature detects? See [[Modernizr |http://www.modernizr.com/]] 
+Looking for a way to conditionally load these scripts client-side based on feature detects? See [[Modernizr |http://www.modernizr.com/]]. Looking for a guide to writing your own polyfills? See [[Writing Cross-Browser JavaScript Polyfills |http://addyosmani.com/blog/writing-polyfills/]].
 
 # The All-In-One Entirely-Not-Alphabetical No-Bullshit Guide to HTML5 Fallbacks
 
 ## SVG
-* **[[svgweb |http://code.google.com/p/svgweb/]]** by brad neuberg & others
+**[[svgweb |http://code.google.com/p/svgweb/]]** by brad neuberg & others
   * fallback via Flash
 * **[[Raphaël |http://raphaeljs.com/]]** by dmitry baranovsky
   * abstracted API. adds features. fallback for IE via VML.
