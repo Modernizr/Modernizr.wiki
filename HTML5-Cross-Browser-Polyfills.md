@@ -24,9 +24,6 @@ Looking for a way to conditionally load these scripts client-side based on featu
   * can render SVG via canvas.
 * **[inline SVG polyfill](http://mstalfoort.posterous.com/inline-svg)** by mstalfoort
 
-### SVG smil
-* **[[fakesmil |http://leunen.d.free.fr/fakesmile/]]**
-
 ## Canvas
 * **[[FlashCanvas |http://flashcanvas.net/]]** by Shinya Muramatsu
   * reported to have [[33x better performance|https://github.com/paulirish/lazyweb-requests/issues#issue/21]] than excanvas.
