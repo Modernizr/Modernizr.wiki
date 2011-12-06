@@ -42,7 +42,8 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[YUI3 CacheOffline |http://developer.yahoo.com/yui/3/cache/#offline]]** by YUI team
 
 ### Non HTML5 API Solutions
-* **[[ssw |http://github.com/molily/javascript-client-side-session-storage]]**
+* **[[ssw |http://github.com/molily/javascript-client-side-session-storage]]** by matthias schäfer
+* **[[$.store |https://github.com/medialize/jQuery-store]]** by rodney rehm
 * **[[lawnchair |https://github.com/brianleroux/lawnchair]]** by brian leroux
 * **[[jStorage |http://www.jstorage.info/]]**
 * **[[webstorage |http://github.com/TrippingTheBits/webStorage]]** by ryan westphal
