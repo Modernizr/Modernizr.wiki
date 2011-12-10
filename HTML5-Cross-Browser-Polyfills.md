@@ -100,9 +100,9 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 ### Web Forms : input placeholder
 
-* **[Placeholder Enhanced](https://github.com/dciccale/placeholder-enhanced)** by Denis Ciccale
-* **[Placeholder jQuery plugin](http://github.com/mathiasbynens/Placeholder-jQuery-Plugin)** by Mathias Bynens
+* **[Placeholder jQuery plugin](http://github.com/mathiasbynens/jquery-placeholder)** by Mathias Bynens
 * **[placeholder.js](http://github.com/NV/placeholder.js)** by NV. Both jQuery and pure JS versions  (no longer maintained according to the author)
+* **[Placeholder Enhanced](https://github.com/dciccale/placeholder-enhanced)** by Denis Ciccale
 * **[[jQuery-Placeholder |http://github.com/danielstocks/jQuery-Placeholder]]** by Daniel Stocks
 * **[[jquery html5 placeholder |http://github.com/miketaylr/jQuery-html5-placeholder]]** by miketaylr
 * **[jquery-placeholder](https://github.com/wailqill/jquery-placeholder)** by Glenn Nilsson
