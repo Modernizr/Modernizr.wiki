@@ -173,6 +173,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 ##  `<details>` and `<summary>`
 * **[`<details>` fallback via jQuery](http://mathiasbynens.be/notes/html5-details-jquery)** by Mathias Bynens
 * **[Another `<details>` alternative, also based on jQuery](https://github.com/manuelbieh/Details-Polyfill)** by Manuel Bieh
+* **[jquery-details](http://akral.bitbucket.org/details-tag/)** by Denis Sokolov.
 
 ## `<meter>`
 * **[`<meter>` fallback](https://gist.github.com/667320)** by strings28
