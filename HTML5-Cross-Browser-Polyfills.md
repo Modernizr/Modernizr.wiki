@@ -188,6 +188,8 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[`dataset` fallback](http://eligrey.com/blog/post/html-5-dataset-support)** by Eli Grey
 
 ## `<datalist>`
+* **[jQuery HTML5 datalist plugin](http://miketaylr.com/code/datalist.html)** by miketaylr. 
+* **[Relevant Dropdowns](http://css-tricks.com/15346-relevant-dropdowns-polyfill-for-datalist/)** by Chris Coyier.
 * **[[datalist fallback|http://adactio.com/journal/4272/]]** by adactio. Not a polyfill, but it's done with PE. 
 * **[Webshims Lib](http://afarkas.github.com/webshim/demos/)** has support for datalist-element (includes input[list], input[selectedOption], datalist[options]) by Alexander Farkas
 
