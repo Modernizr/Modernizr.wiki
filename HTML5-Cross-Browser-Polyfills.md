@@ -251,6 +251,7 @@ Please also note that strings out of the ASCII range need an [additional layer o
 ## Cross-Origin Resource Sharing (CORS)<a id="CORS"/>
 * **[[pmxdr |http://purl.eligrey.com/github/pmxdr]]** by Eli Grey.
   * Implements a cross-domain XHR. Note that sites being requested must have a pmxdr host.
+* **[[postmessage-proxied-xhr (PPX) |https://github.com/toolness/postmessage-proxied-xhr/#readme]]** by Atul Varma.
 * **[[flXHR |http://flxhr.flensed.com/]]** by kyle simpson
   * Provides XHR API using Flash transport mechanism. Target server must have a crossdomain.xml policy file.
 
