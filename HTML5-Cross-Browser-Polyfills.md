@@ -201,6 +201,10 @@ Looking for a way to conditionally load these scripts client-side based on featu
 ## `<ol reversed>`
 * **[[polyfill for 'reversed' attribute on ordered lists|https://github.com/impressivewebs/HTML5-Reverse-Ordered-Lists]]** by Louis Lazaris. Also integrates with the 'start' attribute, which has 100% browser support. See also: [[Reverse Ordered Lists in HTML5|http://www.impressivewebs.com/reverse-ordered-lists-html5/]]
 
+## `<style scoped>`
+* **[[Scoped Styles |http://github.com/thingsinjars/jQuery-Scoped-CSS-plugin]]** by Simon Madine
+  * jQuery Plugin to enable the scoped attribute on style blocks so they only affect their parent element's children.
+
 ## File API / Drag and Drop
 * **[[dropfile.js|https://github.com/MrSwitch/dropfile]]** by Andrew Dodson
   * Creates the FileReader part of the [FileAPI](http://www.w3.org/TR/FileAPI/) via silverlight
@@ -303,8 +307,6 @@ Please also note that strings out of the ASCII range need an [additional layer o
 * **[[Flexie |http://github.com/doctyper/flexie]]** by doctyper
   * Flexible box model. (flexbox) Supports: box-orient, box-align, box-direction, box-pack, box-flex, box-ordinal-group
 * **[[CSS Template Layout jQuery plug-in |http://css-template-layout.googlecode.com]]** by Alexis Deveria
-* **[[Scoped Styles |http://github.com/thingsinjars/jQuery-Scoped-CSS-plugin]]** by Simon Madine
-  * jQuery Plugin to enable the scoped attribute on style blocks so they only affect their parent element's children.
 * **[[CSS3 - Multi Column |http://www.csscripting.com/css-multi-column/]]** by Cédric Savarese
   * supports: column-count, column-width, column-gap, column-rule
 * **[[jQuery Text Shadow|https://github.com/heygrady/textshadow]]** by heygrady
