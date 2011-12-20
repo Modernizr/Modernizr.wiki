@@ -101,6 +101,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[jquery.html5form](http://www.matiasmancini.com.ar/jquery-plugin-ajax-form-validation-html5.html)** by Matias Mancini
 * **[gallery-html5-forms YUI3 gallery module](http://yuilibrary.com/gallery/show/html5-forms)** (HTML5-enable forms for legacy browsers; requires YUI3) by Matt Snider
 * **[jquery.f5](http://github.com/akaspin/jquery.f5)** Another bicycle for HTML5 forms. Implements most low-level features. by Alexander Dorofeev
+* **[jscolor](https://github.com/jo/JSColor)** Polyfill version of [jscolor by Jan Odvárko](https://github.com/odvarko/JSColor). by Johannes J. Schmidt
 
 ### Web Forms : input placeholder
 
