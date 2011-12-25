@@ -286,6 +286,8 @@ Please also note that strings out of the ASCII range need an [additional layer o
 * **[[ddr-ecma5 |http://code.google.com/p/ddr-ecma5]]** by David de Rosier
 * **[[augment.js |http://augmentjs.com]]** by Oliver Nightingale
 
+## ECMAScript 6 (Harmony)
+* **[[es6-shim |http://github.com/paulmillr/es6-shim/]]** by Paul Miller.
 
 ## CSS3 Selectors
 * **[[selectivizr |http://selectivizr.com/]]** by Keith Clark
