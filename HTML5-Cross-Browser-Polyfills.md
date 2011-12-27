@@ -402,4 +402,4 @@ Please also note that strings out of the ASCII range need an [additional layer o
 
 ## Contributors
 
-Edited and maintained by [[Paul Irish |http://paulirish.com]]. Contributions from [[Jonathan Cook |http://code.google.com/p/html5-shims/wiki/LinksandResources]], [[Mark Boas |http://www.html5patch.com/]], [[Michael Behan |http://twitter.com/#!/irishbehan]], [Mathias Bynens](http://mathiasbynens.be/), Eli Grey, Øyvind Sean Kinsey, and others.
+Edited and maintained by [[Paul Irish |http://paulirish.com]]. Contributions from [[Jonathan Cook |http://code.google.com/p/html5-shims/wiki/LinksandResources]], [[Mark Boas |http://www.html5patch.com/]], [[Michael Behan |http://twitter.com/#!/irishbehan]], [Mathias Bynens](http://mathiasbynens.be/), [Eli Grey](http://eligrey.com), Øyvind Sean Kinsey, and others.
