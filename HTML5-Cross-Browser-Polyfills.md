@@ -131,8 +131,11 @@ Looking for a way to conditionally load these scripts client-side based on featu
   * commercial product. pure polyfill.
 * **[[web-socket-js |http://github.com/gimite/web-socket-js/]]**
   * supports CORS fallback
-* **[[atmosphere jquery plugin |http://jfarcand.wordpress.com/2010/06/15/using-atmospheres-jquery-plug-in-to-build-applicationsupporting-both-websocket-and-comet/]]**
+* **[[atmosphere jQuery plugin |http://jfarcand.wordpress.com/2010/06/15/using-atmospheres-jquery-plug-in-to-build-applicationsupporting-both-websocket-and-comet/]]**
   * fallback to comet long-polling
+* **[[Graceful WebSocket jQuery plugin |https://github.com/ffdead/jquery-graceful-websocket]]** by David Lindkvist
+  * fallback to comet long-polling
+
 
 ## Geo-Location
 * **[Webshims Lib](https://github.com/aFarkas/webshim/blob/master/demos/demos/geolocation.html)** has support for Geo location(among others) by Alexander Farkas
