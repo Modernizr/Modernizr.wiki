@@ -215,9 +215,8 @@ Looking for a way to conditionally load these scripts client-side based on featu
 ## File API / Drag and Drop
 * **[[dropfile.js|https://github.com/MrSwitch/dropfile]]** by Andrew Dodson
   * Creates the FileReader part of the [FileAPI](http://www.w3.org/TR/FileAPI/) via silverlight
-* **[[jsDataView|https://github.com/vjeux/jsDataView/]]** by vjeux
+* **[[jDataView|https://github.com/vjeux/jDataView/]]** by vjeux
   * DataView polyfill for structured data
-* **[[operaDragAndDrop.js|https://github.com/Yaffle/polyfills/tree/master/dragAndDrop]]** Basic support for HTML5 Drag and Drop for Opera
 * **[[FileSaver.js|https://github.com/eligrey/FileSaver.js]]** by eli grey
   * incl BlobBuilder shim
 
