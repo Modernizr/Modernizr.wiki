@@ -51,7 +51,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[webstorage |http://github.com/TrippingTheBits/webStorage]]** by ryan westphal
 * **[[store.js |https://github.com/marcuswestin/store.js]]** by marcus westin
 * **[[PersistJS |http://pablotron.org/?cid=1557]]** by paul duncan
-
+* **[[Squirrel.js |https://github.com/easy-designs/Squirrel.js]]** by Aaron Gustafson
 
 ## Sectioning Elements
 * **[[html5shim |http://code.google.com/p/html5shim]]** by remy sharp, jon neal & community
@@ -87,6 +87,10 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[webstorageportabilitylayer |http://code.google.com/p/webstorageportabilitylayer/]]** *requires gears. non-html5 api*
 * **[[SQLjs |http://code.google.com/p/sqljs/]]** *requires gears. non-html5 api*
 * **[[DomSQL |http://code.google.com/p/dom-storage-query-language/]]** *non-html5 api*
+
+### Local Database Abstractions (non-HTML5 APIs, but useful)
+* **[[localStorageDB |https://github.com/knadh/localStorageDB]]**   *non-html5 api*
+* **[[LocalStorageDB.js |https://github.com/easy-designs/LocalStorageDB.js]]**   *non-html5 api*
 
 ## Web Forms
 * **[Webshims Lib](http://afarkas.github.com/webshim/demos/)** several Polyfills including Constraint Validation and several input-widgets by Alexander Farkas
