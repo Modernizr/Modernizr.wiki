@@ -54,7 +54,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[Squirrel.js |https://github.com/easy-designs/Squirrel.js]]** by Aaron Gustafson
 
 ## Sectioning Elements
-* **[[html5shim |http://code.google.com/p/html5shim]]** by remy sharp, jon neal & community
+* **[[html5shiv |http://github.com/afarkas/html5shiv]]** by jon neal, afarkas & community
   * enables for print use, as well.
 * **[[innerShiv |http://jdbartlett.github.com/innershiv/]]** by joe bartlett
   * enables elements for innerhtml use
@@ -157,9 +157,10 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[offline-event.js |https://github.com/remy/polyfills/blob/master/offline-events.js]]** by Remy Sharp (Opera not supported, and Safari doesn't update navigator.onLine property)
 
 ### HTML5 History API (pushState, replaceState, popState)
-* **[[History.js|https://github.com/balupton/history.js]]** (cross-compatibility between HTML5 browser implementations and optional hashchange fallback for HTML4 browsers) by Benjamin Lupton
+* **[[History.js|https://github.com/balupton/history.js]]** by Benjamin Lupton - (optional hashchange fallback for HTML4 browsers) 
+* * **[[PJAX|http://pjax.heroku.com/]]** (pushState + ajax = pjax) by Chris Wanstrath (not a polyfill)
 
-### HTML4 Hashchange Event
+### Hashchange Event
 * **[[hashchange jQuery event |http://benalman.com/projects/jquery-hashchange-plugin/]]** by ben alman
 * **[[HistoryManager Mootools Plugin |http://mootools.net/forge/p/historymanager/]]** by arieh glazer
 * **[[SWFAddress |http://www.asual.com/swfaddress/]]** (popular among Flash developers) & **[[jQuery Address |http://www.asual.com/jquery/address/]]** by Asual DZZD
@@ -167,9 +168,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[jQuery Ajaxy|http://balupton.com/projects/jquery-ajaxy]]** by Benjamin Lupton
 * **[[Hasher|https://github.com/millermedeiros/hasher/]]** by Miller Medeiros
 
-### Not Polyfills but still useful
 
-* **[[PJAX|http://pjax.heroku.com/]]** (pushState + ajax = pjax) by Chris Wanstrath
 
 
 ## EventSource
@@ -184,7 +183,6 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 ## Ruby
 * **[Cross-browser ruby annotations using CSS](http://www.useragentman.com/blog/2010/10/29/cross-browser-html5-ruby-annotations-using-css/)** by Zoltan Hawryluk
-* Here’s a **[[basic CSS fallback |http://sideshowbarker.net/2009/11/13/html5-ruby/#comment-3388]]**
 
 ##  `<details>` and `<summary>`
 * **[`<details>` fallback via jQuery](http://mathiasbynens.be/notes/html5-details-jquery)** by Mathias Bynens ([repository](https://github.com/mathiasbynens/jquery-details))
@@ -338,8 +336,6 @@ Please also note that strings out of the ASCII range need an [additional layer o
   * A standardized way to check media query matching in script.
 * **[[jQuery Media Helpers | https://github.com/scottjehl/jQuery-Media-Helpers]]** by Scott Jehl
   * Some media query and cross-browser responsive design helpers, abstracted from jQuery Mobile
-* **[[Adapt.js|http://adapt.960.gs/]]**
-  * Selectively loads CSS files based on browser window size.
 
 ## Microdata API
 * **[[microdatajs | http://gitorious.org/microdatajs]]** by Philip Jägenstedt
@@ -352,27 +348,11 @@ Please also note that strings out of the ASCII range need an [additional layer o
 * **[[jiagra|https://github.com/samyk/jiagra]]** by samy kamkar
   * a psuedo-polyfill for preloading pages to browser cache
 
-## Flash without the plug-in… – Flash runtime written in JavaScript
+## Flash 
 
-* **[[Google Swiffy|http://swiffy.googlelabs.com/]]**
-  * Converts binary Flash files (`SWF`) to HTML+JS. It supports only a subset of SWF 8 and ActionScript 2.0, and the output renders only in Webkit-Browsers (Safari, Chrome).
-  * Free server-based service
-* **[[Adobe Wallaby|http://labs.adobe.com/technologies/wallaby/]]**
-  * Converts source Flash files (`FLA`) to HTML+JS.
-  * Free application for Mac OS and Windows
-* **[[Gordon|https://github.com/tobeytailor/gordon/wiki/]]**
-  * Interprets binary Flash files (`SWF`). Plays only SWF1 files completely, as well as most of the SWF2 features.
-  * An open source Flash runtime written in JavaScript.
-* **[[Smokescreen|http://smokescreen.us/]]**
-  * Interprets binary Flash files (`SWF`). Supports a sizable subset of Flash 8 animation capabilities, streaming sound, sound effects, some input, and basic ActionScript.
-  * Not yet released. Development seems to have stalled, on 1st May 2010 they announced: »A beta version will be released soon.«
-
-## Illustrator export to Canvas
-
-* **[[Adobe Ai to Canvas Plug-in|http://visitmix.com/work/ai2canvas/]]**
-  * Converts source Illustrator files (`ai`) to HTML5 canvas and JS.
-  * Free plug-in for Adobe Illustrator (Mac OS X and Windows).
-  * [BTW: you may also use the SVG export, natively supported by Illustrator]
+* **[[Google Swiffy|http://swiffy.googlelabs.com/]]** - webapp converts SWF to HTML+JS. Supports subset of SWF 8 and ActionScript 2.0, and webkit-only output.
+* **[[Adobe Wallaby|http://labs.adobe.com/technologies/wallaby/]]** desktop app converts FLA to HTML+JS.
+* **[[Gordon|https://github.com/tobeytailor/gordon/wiki/]]** javascript that interprets SWFs live. Plays only SWF1 files completely, as well as most of the SWF2 features.
 
 ## Visibility
 
@@ -383,13 +363,11 @@ Please also note that strings out of the ASCII range need an [additional layer o
 ## Hyphenation
 
 * **[[hyphenator|http://code.google.com/p/hyphenator/]]** by Mathias Nater 
-  * [[CSS3|http://www.w3.org/TR/css3-text/#hyphenation]] defines six properties and an at-rule that influence hyphenation. Native support (with prefixes): [[Safari 5.1|http://developer.apple.com/technologies/safari/whats-new.html]], [[FF 6|https://bugzilla.mozilla.org/show_bug.cgi?id=253317]]
-  * `hyphenator` is a JavaScript implementation with pattern files for many languages.
-  * [[Modernizr test needed|https://github.com/Modernizr/Modernizr/issues/312]]
+  * [[CSS3|http://www.w3.org/TR/css3-text/#hyphenation]] defines six properties and an at-rule that influence hyphenation.  `hyphenator` is a JavaScript implementation with pattern files for many languages.
 
 ## Other
 
-* **[`requestAnimationFrame`]http://paulirish.com/2011/requestanimationframe-for-smart-animating/)** by Erik Möller
+* **[`requestAnimationFrame`](http://paulirish.com/2011/requestanimationframe-for-smart-animating/)** by Erik Möller
 * **[iScroll](https://github.com/cubiq/iscroll)** - The overflow:scroll for mobile webkit
 
 ## Mixed!
