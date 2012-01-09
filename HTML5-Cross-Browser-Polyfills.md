@@ -332,6 +332,8 @@ Please also note that strings out of the ASCII range need an [additional layer o
 * **[[css3-mediaqueries-js |http://code.google.com/p/css3-mediaqueries-js/]]**
 * **[[Respond |https://github.com/scottjehl/Respond]]** by Scott Jehl
   * A fast & lightweight polyfill for min/max-width CSS3 Media Queries (for IE 6-8, and more)
+* **[[mediatizr |https://github.com/pyrsmk/mediatizr]]** by Aurélien Delogu
+  * Responsive-oriented CSS3 media queries polyfill
 * **[[matchMedia |https://github.com/paulirish/matchMedia.js/]]** by Scott Jehl, Paul Irish, Nicholas Zakas
   * A standardized way to check media query matching in script.
 * **[[jQuery Media Helpers | https://github.com/scottjehl/jQuery-Media-Helpers]]** by Scott Jehl
