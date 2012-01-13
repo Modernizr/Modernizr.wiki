@@ -327,6 +327,8 @@ Please also note that strings out of the ASCII range need an [additional layer o
   * css3-regions via jQuery plugin API (for [[developing standard|http://dev.w3.org/csswg/css3-regions/]])
 * **[[box-sizing-polyfill|https://github.com/Schepp/box-sizing-polyfill]]** by Christian "Schepp" Schaefer
   * `box-sizing: border-box;` for IE6 and IE7 via Microsoft's proprietary CSS behavior / .htc-script
+* **[[Units|https://github.com/heygrady/Units]]** by Grady Kuhnline
+  * Units is a JavaScript library for converting between angle and length units (including the 'rem' unit). Both are intended for use within other libraries that need to convert between acceptable CSS units when creating polyfills.
 
 ## CSS3 Media Queries
 * **[[css3-mediaqueries-js |http://code.google.com/p/css3-mediaqueries-js/]]**
