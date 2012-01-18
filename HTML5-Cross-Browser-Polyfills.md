@@ -341,6 +341,9 @@ Please also note that strings out of the ASCII range need an [additional layer o
 * **[[jQuery Media Helpers | https://github.com/scottjehl/jQuery-Media-Helpers]]** by Scott Jehl
   * Some media query and cross-browser responsive design helpers, abstracted from jQuery Mobile
 
+## CSS4 Selectors
+* **[[cssParentSelector |http://demo.idered.pl/jQuery.cssParentSelector/]]** by Kasper Mikiewicz
+
 ## Microdata API
 * **[[microdatajs | http://gitorious.org/microdatajs]]** by Philip Jägenstedt
 * **[[Microdata-JS | https://github.com/termi1uc1/Microdata-JS]]** (Extending Element.prototype with IE7, IE8 support) by Egor Nikolaev
