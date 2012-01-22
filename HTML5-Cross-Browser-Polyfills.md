@@ -117,6 +117,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[jquery-placeholder](https://github.com/wailqill/jquery-placeholder)** by Glenn Nilsson
 * **[jquery.HTML5Support](https://github.com/amiel/html5support)** (supports placeholder and autofocus) by Amiel Martin
 * **[placeholder](https://github.com/ajcates/placeholder)** by ajcates
+* **[jquery.placeholder.js](https://github.com/serby/jquery.placeholder.js)** by Paul Serby
 
 ## Accessibility / ARIA
 * **[accessifyhtml5.js](https://github.com/yatil/accessifyhtml5.js)**
