@@ -280,10 +280,8 @@ Please also note that strings out of the ASCII range need an [additional layer o
   * Implements [DOM Range and Selection](http://html5.org/specs/dom-range.html) APIs in IE < 9.
 
 ## DOM Parsing and Serialization
-* **[insertAdjacentHTML.js](https://gist.github.com/1276030)** by Eli Grey
-  * Implements **[insertAdjacentHTML](http://html5.org/specs/dom-parsing.html#insertadjacenthtml(\))**
-* **[outerHTML.js](https://gist.github.com/1044128)** by Eli Grey
-  * Implements **[outerHTML](http://html5.org/specs/dom-parsing.html#dom-element-outerhtml)**
+* **[insertAdjacentHTML.js](https://gist.github.com/1276030)** by Eli Grey, implements [insertAdjacentHTML](http://html5.org/specs/dom-parsing.html#insertadjacenthtml(\))
+* **[outerHTML.js](https://gist.github.com/1044128)** by Eli Grey, implements [outerHTML](http://html5.org/specs/dom-parsing.html#dom-element-outerhtml)
 
 ## ECMAScript 5
 * **[[es5-shim |http://github.com/kriskowal/es5-shim/]]** by kris kowal, tom robinson, community.
