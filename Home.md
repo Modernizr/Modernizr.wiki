@@ -20,7 +20,7 @@ Modernizr - a JavaScript library allowing you to use CSS3 & HTML5 while maintain
 * [[django modernizr|https://github.com/dgouldin/django-modernizr]]
 * [[modernizr-rails|https://github.com/russfrisch/modernizr-rails]] (rails 3.1+)
 * [[detector|https://github.com/dmolsen/Detector]] (php)
-
+* [[Modernizr for Grails|http://grails.org/plugin/modernizr]] / [[(github sources)|https://github.com/delight/grails-modernizr]]  (Grails 1.3++)
 
 ## Additional Tests, not in Modernizr core:
 * ie8 compat mode [[http://github.com/Modernizr/Modernizr/issues#issue/46]]
