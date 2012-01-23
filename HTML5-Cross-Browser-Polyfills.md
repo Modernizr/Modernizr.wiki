@@ -61,16 +61,18 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 
 ## Video
-* **[[mediaelement.js |http://mediaelementjs.com/]]** by john dyer
-  * swf player that mimics HTML5 media API. consistent UI across browsers and flash. `<track>` support
 * **[[html5media |http://github.com/etianen/html5media]]** 
-  * *uses flowplayer swf for fallback*
+  * *Uses flowplayer swf for fallback.*
+* **[[mediaelement.js |http://mediaelementjs.com/]]** by John Dyer
+  * swf player that mimics HTML5 media API. Consistent UI across browsers and flash. `<track>` support.
+* **[[playr |http://www.delphiki.com/html5/playr/]]** 
+  * Includes `<track>` support.
+* **[[SublimeVideo |http://sublimevideo.net/]]**
+  * World's first zero maintenance HTML5 video player as a service solution.
 * **[[video.js |http://videojs.com/]]** by Zencoder
   * Device fixes. `<track>` support
-* **[[playr |http://www.delphiki.com/html5/playr/]]** 
-  * includes `<track>` support
-* **[[video for everybody| http://web.archive.org/web/20101205155004/http://camendesign.com/code/video_for_everybody]]** by kroc camen ([[orig.| http://camendesign.com/code/video_for_everybody]])
-  * the granddaddy of `<video>` fallbacks. markup-based solution, works without javascript. a must read.
+* **[[video for everybody| http://web.archive.org/web/20101205155004/http://camendesign.com/code/video_for_everybody]]** by Kroc Camen ([[orig.| http://camendesign.com/code/video_for_everybody]])
+  * The granddaddy of `<video>` fallbacks. Markup-based solution, works without javascript. A must read.
 
 ### VTT: Video Timed Track (subtitles)
 * **[[videosub |http://www.storiesinflight.com/js_videosub/]]**
