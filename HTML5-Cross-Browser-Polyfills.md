@@ -211,6 +211,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 ## `<ol reversed>`
 * **[[polyfill for 'reversed' attribute on ordered lists|https://github.com/impressivewebs/HTML5-Reverse-Ordered-Lists]]** by Louis Lazaris. Also integrates with the 'start' attribute, which has 100% browser support. See also: [[Reverse Ordered Lists in HTML5|http://www.impressivewebs.com/reverse-ordered-lists-html5/]]
+* **[A vanilla-js polyfill (with `start` attribute support)](https://gist.github.com/1671548)**
 
 ## `<style scoped>`
 * **[[Scoped Styles |http://github.com/thingsinjars/jQuery-Scoped-CSS-plugin]]** by Simon Madine
