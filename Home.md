@@ -29,7 +29,6 @@ Modernizr - a JavaScript library allowing you to use CSS3 & HTML5 while maintain
 * mp3 play detection via data uri [[http://gist.github.com/253174]]
 * boxshadow inset and spread: [[http://pastie.org/967149]]
 * :target selector support (and all other selectors) [[http://gist.github.com/441842]]
-* [[elem.dataset test (from phiggins/dojo)|http://pastie.org/1098083]]
 * [[matchMedia|https://gist.github.com/1192923]] & [[MediaQueryListener|https://gist.github.com/1192960]]
 * min-device-pixel-ratio media query [[http://pastie.org/1034786]] (easy to rewrite with `Modernizr.mq`)
 * [[iOS5 scrolling|https://gist.github.com/1292309]] Indirect test for one-finger scrolling on iOS 5
