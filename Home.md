@@ -3,14 +3,15 @@ Modernizr - a JavaScript library allowing you to use CSS3 & HTML5 while maintain
 # Filing a bug?
 [Please read this page](https://github.com/Modernizr/Modernizr/wiki/Filing-a-bug) before filing an issue!
 
-# Other pages 
+# Modernizr Ecosystem
 ### [[HTML5 Cross browser Polyfills]]
-^ that has a lot of super useful links. Check it for sure.
-### [[Undetectables]]
-^ things that maybe cannot be feature detected.
+* links to shims and polyfills that add functionity of new features to older browser. they work well in combo with modernizr's detects.
 
-## modernizr lite
-[[modernizr lite gist |http://gist.github.com/598008]] just the basics.
+### [[Undetectables]]
+* things that maybe cannot be feature detected.
+
+### [Community Detects](https://github.com/Modernizr/Modernizr/tree/master/feature-detects) 
+* Feature detections beyond Modernizr Core. Basically best practice detects for *everything* worth detecting. Some tests may be listed below that are not part of the detects folder yet.
 
 
 ## Server-side implementations
@@ -24,32 +25,20 @@ Modernizr - a JavaScript library allowing you to use CSS3 & HTML5 while maintain
 
 ## Additional Tests, not in Modernizr core:
 * ie8 compat mode [[http://github.com/Modernizr/Modernizr/issues#issue/46]]
-* [[font smoothing |http://www.useragentman.com/blog/2009/11/29/how-to-detect-font-smoothing-using-javascript/]]
+* [[font smoothing |http://www.useragentman.com/blog/2009/11/29/how-to-detect-font-smoothing-using-javascript/]], [[font-smoothing css prop |http://github.com/Modernizr/Modernizr/pull/114]]
 * mp3 play detection via data uri [[http://gist.github.com/253174]]
 * boxshadow inset and spread: [[http://pastie.org/967149]]
 * :target selector support (and all other selectors) [[http://gist.github.com/441842]]
 * min-device-pixel-ratio media query [[http://pastie.org/1034786]]
-* [[file api test|http://github.com/IPGlider/Modernizr/commit/86e757bc3a42b787f79889ed4cf36f5eb4718b85]]
 * [[elem.dataset test (from phiggins/dojo)|http://pastie.org/1098083]]
 * [[position:fixed|http://gist.github.com/581815]]
-* [[background-clip: text|http://github.com/Modernizr/Modernizr/issues#issue/89/comment/289104]]
-* [[table display|http://pastebin.com/Gk9PeVaQ]]
-* [[data uri's|http://github.com/Modernizr/Modernizr/issues#issue/14]]
-* [[APNG|http://github.com/Modernizr/Modernizr/issues#issue/32/comment/273035]]
 * [[media queries|http://github.com/Modernizr/Modernizr/issues#issue/49]]
 * [[MediaQueryListener|https://gist.github.com/1192960]]
 * [[matchmedia|https://gist.github.com/1192923]]
 * [[iOS5 scrolling|https://gist.github.com/1292309]] Indirect test for one-finger scrolling on iOS 5
-* [[web audio api & audio data api|https://gist.github.com/877904]]
-* [[`details` element|http://github.com/Modernizr/Modernizr/issues#issue/75]]
-* [[`pointer-events:none` |http://github.com/Modernizr/Modernizr/issues#issue/80]]
-* [[font-smoothing css prop |http://github.com/Modernizr/Modernizr/pull/114]]
 * [[text-stroke css prop|http://github.com/Modernizr/Modernizr/issues#issue/116]]
 * [[iOS webapp mode|http://github.com/Modernizr/Modernizr/issues/#issue/88]]
-* [[desktop notifications|http://github.com/Modernizr/Modernizr/issues/#issue/128]]
-* [[background-size:cover|http://github.com/Modernizr/Modernizr/issues/#issue/137]]
 * [[attr modified mutation event |http://github.com/Modernizr/Modernizr/issues/#issue/45/]]
-* [[stylable scrollbars|https://gist.github.com/948808]]
 * [[volume control|https://gist.github.com/1044377]] (iOS devices volume can't be controlled)
 * [[unicode characters|https://gist.github.com/1437455]]
 
@@ -98,15 +87,15 @@ Modernizr - a JavaScript library allowing you to use CSS3 & HTML5 while maintain
 
 
 ### more feature tests..
-* lots of other small modernizr tests already in [[the issue tracker |http://github.com/Modernizr/Modernizr/issues]].
+* [[http://github.com/phiggins42/has.js]] covers common browser bugs and base features
+* [[https://github.com/Raynos/feature]] covers Host object detection
 * [[mark pilgrim's diveintohtml5 peeks pokes and pointers |http://diveintohtml5.org/peeks-pokes-and-pointers.html]] 
 * [[http://diveintohtml5.org/everything.html]] XHR 2.0 stuff in there now too.
-* [[http://github.com/phiggins42/has.js]]
 
 
-#### Sites that use it:
+#### Sites that use Modernizr
 
-* [[http://twitter.com/]], NFL, posterous, finishline, american eagle..  etc - [[http://trends.builtwith.com/javascript/Modernizr]]
+* [[http://twitter.com/]], Github, NFL, posterous, finishline, american eagle..  etc - [[http://trends.builtwith.com/javascript/Modernizr]]
 
 
 ### Modernizr is used by projects like
