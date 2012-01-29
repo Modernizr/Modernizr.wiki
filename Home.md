@@ -42,7 +42,8 @@ Modernizr - a JavaScript library allowing you to use CSS3 & HTML5 while maintain
 * [[https://github.com/Raynos/feature]] covers Host object detection
 * [[mark pilgrim's diveintohtml5 peeks pokes and pointers |http://diveintohtml5.info/peeks-pokes-and-pointers.html]] 
 * [[http://diveintohtml5.info/everything.html]] XHR 2.0 stuff in there now too.
-
+* [netzgesta supports](http://www.netzgesta.de/dev/supports/)
+* [html5test](https://github.com/NielsLeenheer/html5test)
 
 #### Sites that use Modernizr
 
