@@ -40,8 +40,8 @@ Modernizr - a JavaScript library allowing you to use CSS3 & HTML5 while maintain
 ### Other projects with feature detects: 
 * [[http://github.com/phiggins42/has.js]] covers common browser bugs and base features
 * [[https://github.com/Raynos/feature]] covers Host object detection
-* [[mark pilgrim's diveintohtml5 peeks pokes and pointers |http://diveintohtml5.org/peeks-pokes-and-pointers.html]] 
-* [[http://diveintohtml5.org/everything.html]] XHR 2.0 stuff in there now too.
+* [[mark pilgrim's diveintohtml5 peeks pokes and pointers |http://diveintohtml5.info/peeks-pokes-and-pointers.html]] 
+* [[http://diveintohtml5.info/everything.html]] XHR 2.0 stuff in there now too.
 
 
 #### Sites that use Modernizr
