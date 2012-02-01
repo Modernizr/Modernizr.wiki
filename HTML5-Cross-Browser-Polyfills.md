@@ -316,7 +316,7 @@ Please also note that strings out of the ASCII range need an [additional layer o
 * **[[jQuery Css3 Finalize |https://github.com/codler/jQuery-Css3-Finalize]]** by Han Lin Yap
 * **[[CSS3 PIE |http://css3pie.com/]]** by Jason Johnston
   * CSS3 decoration rendering for IE 6-9. Supports: border-radius, box-shadow, multiple backgrounds, linear gradients, border-image
-* **[[Flexie |http://github.com/doctyper/flexie]]** by doctyper
+* **[[Flexie |http://github.com/doctyper/flexie]]** by Richard Herrera
   * Flexible box model. (flexbox) Supports: box-orient, box-align, box-direction, box-pack, box-flex, box-ordinal-group
 * **[[CSS Template Layout jQuery plug-in |http://css-template-layout.googlecode.com]]** by Alexis Deveria
 * **[[CSS3 - Multi Column |http://www.csscripting.com/css-multi-column/]]** by Cédric Savarese
