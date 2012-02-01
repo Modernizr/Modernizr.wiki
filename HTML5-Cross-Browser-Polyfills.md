@@ -377,6 +377,10 @@ Please also note that strings out of the ASCII range need an [additional layer o
 * **[[hyphenator|http://code.google.com/p/hyphenator/]]** by Mathias Nater 
   * [[CSS3|http://www.w3.org/TR/css3-text/#hyphenation]] defines six properties and an at-rule that influence hyphenation.  `hyphenator` is a JavaScript implementation with pattern files for many languages.
 
+## Media Capture
+
+* **[[mediacapture.js|https://github.com/juandelortega/mediacapture.js]]** by João Martins
+
 ## Other
 
 * **[`requestAnimationFrame`](http://paulirish.com/2011/requestanimationframe-for-smart-animating/)** by Erik Möller
