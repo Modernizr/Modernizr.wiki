@@ -327,6 +327,8 @@ Please also note that strings out of the ASCII range need an [additional layer o
   * text-overflow via jQuery plugin API (for [[developing standard|http://dev.w3.org/csswg/css3-ui/#text-overflow]])
 * **[[Regions.js|http://ricardrobin.github.com/Regions.js/]]** by Robin Ricard
   * css3-regions via jQuery plugin API (for [[developing standard|http://dev.w3.org/csswg/css3-regions/]])
+* **[[borderBoxModel|https://github.com/albertogasparin/borderBoxModel]]** by Alberto Gasparin
+  * `box-sizing: border-box;` javascript polyfill for IE6+
 * **[[box-sizing-polyfill|https://github.com/Schepp/box-sizing-polyfill]]** by Christian "Schepp" Schaefer
   * `box-sizing: border-box;` for IE6 and IE7 via Microsoft's proprietary CSS behavior / .htc-script
 * **[[Borderbox for Compass|https://github.com/doctyper/compass-borderbox]]** by Richard Herrera
