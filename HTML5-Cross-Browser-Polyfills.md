@@ -76,7 +76,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[videosub |http://www.storiesinflight.com/js_videosub/]]**
 * **[[JSCaptions |https://bitbucket.org/tagawa/jscaptions]]** by Daniel Davis
 * **[[Captionator |https://github.com/cgiffard/Captionator]]** by Christopher Giffard (Supports WHATWG TextTrack spec & has experimental support for MediaTracks/synchronised media elements)
-* **[[playr |http://www.delphiki.com/html5/playr/]]** 
+* **[[playr |http://www.delphiki.com/html5/playr/]]** by Julien Villetorte (support both WebVTT & SubRip files)
 
 ### Audio
 * **[[jPlayer | http://github.com/happyworm/jPlayer]]** custom <audio> player with jQuery dependency, flash fallback
