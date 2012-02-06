@@ -65,8 +65,6 @@ Looking for a way to conditionally load these scripts client-side based on featu
   * *Uses flowplayer swf for fallback.*
 * **[[mediaelement.js |http://mediaelementjs.com/]]** by John Dyer
   * swf player that mimics HTML5 media API. Consistent UI across browsers and flash. `<track>` support.
-* **[[playr |http://www.delphiki.com/html5/playr/]]** 
-  * Includes `<track>` support.
 * **[[SublimeVideo |http://sublimevideo.net/]]**
   * World's first zero maintenance HTML5 video player as a service solution.
 * **[[video.js |http://videojs.com/]]** by Zencoder
@@ -78,6 +76,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[videosub |http://www.storiesinflight.com/js_videosub/]]**
 * **[[JSCaptions |https://bitbucket.org/tagawa/jscaptions]]** by Daniel Davis
 * **[[Captionator |https://github.com/cgiffard/Captionator]]** by Christopher Giffard (Supports WHATWG TextTrack spec & has experimental support for MediaTracks/synchronised media elements)
+* **[[playr |http://www.delphiki.com/html5/playr/]]** 
 
 ### Audio
 * **[[jPlayer | http://github.com/happyworm/jPlayer]]** custom <audio> player with jQuery dependency, flash fallback
