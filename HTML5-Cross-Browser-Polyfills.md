@@ -352,7 +352,7 @@ Please also note that strings out of the ASCII range need an [additional layer o
 
 ## Microdata API
 * **[[microdatajs | http://gitorious.org/microdatajs]]** by Philip Jägenstedt
-* **[[Microdata-JS | https://github.com/termi1uc1/Microdata-JS]]** (Extending Element.prototype with IE7, IE8 support) by Egor Nikolaev
+* **[[Microdata-JS | https://github.com/termi/Microdata-JS]]** pure JS (Extending Element.prototype with IE6+ support) by Egor Nikolaev
 
 ## XBL
 * **[[xbl.js|http://code.google.com/p/xbl/]]** by sergey ilinsky
