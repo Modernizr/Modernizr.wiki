@@ -274,7 +274,7 @@ Please also note that strings out of the ASCII range need an [additional layer o
 ## DOM
 * **[Flow](http://flowjs.com)** implements DOM3 in IE6+
 * **[DOM-shim](https://github.com/Raynos/DOM-shim)** implements [DOM4](http://dvcs.w3.org/hg/domcore/raw-file/tip/Overview.html) in IE8+
-* **[ES5/DOM shim](https://github.com/termi1uc1/ES5-DOM-SHIM)** implements [DOM API](http://dvcs.w3.org/hg/domcore/raw-file/tip/Overview.html) and EcmaScript 5 in IE6+
+* **[ES5/DOM shim](https://github.com/termi/ES5-DOM-SHIM)** implements [DOM API](http://dvcs.w3.org/hg/domcore/raw-file/tip/Overview.html) and EcmaScript 5 in IE6+
 * **[`document.head`](http://mathiasbynens.be/notes/document-head)**
 * **[url.js](https://gist.github.com/1384398)**  implements the [W3C URL API](http://dvcs.w3.org/hg/url/raw-file/tip/Overview.html), by Erik Arvidsson
 
