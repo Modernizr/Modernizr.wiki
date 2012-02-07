@@ -189,6 +189,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[`<details>` fallback via jQuery](http://mathiasbynens.be/notes/html5-details-jquery)** by Mathias Bynens ([repository](https://github.com/mathiasbynens/jquery-details))
 * **[Another `<details>` alternative, also based on jQuery](https://github.com/manuelbieh/Details-Polyfill)** by Manuel Bieh
 * **[jquery-details](http://akral.bitbucket.org/details-tag/)** by Denis Sokolov.
+* **[Pure JS polyfill with DOM API and IE6+ support](https://github.com/termi/Element.details)** by Егор Халимоненко
 
 ## `<meter>`
 * **[`<meter>` fallback](https://gist.github.com/667320)** by strings28
@@ -351,7 +352,7 @@ Please also note that strings out of the ASCII range need an [additional layer o
 
 ## Microdata API
 * **[[microdatajs | http://gitorious.org/microdatajs]]** by Philip Jägenstedt
-* **[[Microdata-JS | https://github.com/termi/Microdata-JS]]** pure JS (Extending Element.prototype with IE6+ support) by Egor Nikolaev
+* **[[Microdata-JS | https://github.com/termi/Microdata-JS]]** pure JS (Extending Element.prototype with IE6+ support) by Егор Халимоненко
 
 ## XBL
 * **[[xbl.js|http://code.google.com/p/xbl/]]** by sergey ilinsky
