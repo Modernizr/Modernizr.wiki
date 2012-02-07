@@ -274,7 +274,6 @@ Please also note that strings out of the ASCII range need an [additional layer o
 ## DOM
 * **[Flow](http://flowjs.com)** implements DOM3 in IE6+
 * **[DOM-shim](https://github.com/Raynos/DOM-shim)** implements [DOM4](http://dvcs.w3.org/hg/domcore/raw-file/tip/Overview.html) in IE8+
-* **[ES5/DOM shim](https://github.com/termi/ES5-DOM-SHIM)** implements [DOM API](http://dvcs.w3.org/hg/domcore/raw-file/tip/Overview.html) and EcmaScript 5 in IE6+
 * **[`document.head`](http://mathiasbynens.be/notes/document-head)**
 * **[url.js](https://gist.github.com/1384398)**  implements the [W3C URL API](http://dvcs.w3.org/hg/url/raw-file/tip/Overview.html), by Erik Arvidsson
 
@@ -394,6 +393,7 @@ Please also note that strings out of the ASCII range need an [additional layer o
 * **[Webshims Lib](http://afarkas.github.com/webshim/demos/)** several Polyfills using lightweight capability based loading concept (shiv, innershiv, canvas, forms, ES5, localStorage/sessionStorage, JSON, geolocation) by Alexander Farkas
 * **[Assorted file formats](https://github.com/bebraw/jswiki/wiki/File-Formats)** decoding of several file formats done in javascript, documented on the excellent [jswiki](https://github.com/bebraw/jswiki/wiki)
 * **[Polyfill.js](https://github.com/kbjr/polyfill.js)** Polyfills loaded dynamically based on need (list of available polyfills on the linked page) by James Brumond
+* **[ES5/DOM shim](https://github.com/termi/ES5-DOM-SHIM)** implements [DOM API](http://dvcs.w3.org/hg/domcore/raw-file/tip/Overview.html) and EcmaScript 5 (and some from ES6) in IE6+. Also bug fixing in IE6+ and over browsers
 
 ## Everything!
 
