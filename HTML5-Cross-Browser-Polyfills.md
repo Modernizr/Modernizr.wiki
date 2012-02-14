@@ -113,7 +113,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[placeholder.js](http://github.com/NV/placeholder.js)** by NV. Both jQuery and pure JS versions  (no longer maintained according to the author)
 * **[Placeholder Enhanced](https://github.com/dciccale/placeholder-enhanced)** by Denis Ciccale
 * **[[jQuery-Placeholder |http://github.com/danielstocks/jQuery-Placeholder]]** by Daniel Stocks
-* **[[jquery html5 placeholder |http://github.com/miketaylr/jQuery-html5-placeholder]]** by miketaylr
+* **[[jquery html5 placeholder |http://github.com/miketaylr/jQuery-html5-placeholder]]** by miketaylr (not touch input's value)
 * **[jquery-placeholder](https://github.com/wailqill/jquery-placeholder)** by Glenn Nilsson
 * **[jquery.HTML5Support](https://github.com/amiel/html5support)** (supports placeholder and autofocus) by Amiel Martin
 * **[placeholder](https://github.com/ajcates/placeholder)** by ajcates
