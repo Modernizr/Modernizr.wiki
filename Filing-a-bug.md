@@ -6,6 +6,6 @@ In order for the team to better fix issues we request that you include the follo
 * Create a reduced testcase; this helps a huge amount!
   * Use [jsfiddle](http://jsfiddle.net/) if you want.
 
-We can never have too much detail, so include as much info as you can.
+We can never have too much detail, so include as much info as you can. Have a look at issue [#501](https://github.com/Modernizr/Modernizr/issues/501) for a great example that ticks all the boxes.
 
 Thanks!
