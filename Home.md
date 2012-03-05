@@ -44,6 +44,7 @@ Modernizr - a JavaScript library allowing you to use CSS3 & HTML5 while maintain
 * [[http://diveintohtml5.info/everything.html]] XHR 2.0 stuff in there now too.
 * [netzgesta supports](http://www.netzgesta.de/dev/supports/)
 * [html5test](https://github.com/NielsLeenheer/html5test)
+* [ringmark](http://rng.io/)
 
 #### Sites that use Modernizr
 
