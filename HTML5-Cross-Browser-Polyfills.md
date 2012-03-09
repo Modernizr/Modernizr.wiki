@@ -168,7 +168,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[jQuery History Plugin|https://balupton.com/projects/jquery-history]]** by Benjamin Lupton
 * **[[jQuery Ajaxy|http://balupton.com/projects/jquery-ajaxy]]** by Benjamin Lupton
 * **[[Hasher|https://github.com/millermedeiros/hasher/]]** by Miller Medeiros
-
+* **[[sHistory|https://github.com/tatsh/sHistory]]** by Andrew Udvare
 
 
 
