@@ -21,6 +21,7 @@ Modernizr - a JavaScript library allowing you to use CSS3 & HTML5 while maintain
 * [[modernizr-rails|https://github.com/russfrisch/modernizr-rails]] (rails 3.1+)
 * [[detector|https://github.com/dmolsen/Detector]] (php)
 * [[Modernizr for Grails|http://grails.org/plugin/modernizr]] / [[(github sources)|https://github.com/delight/grails-modernizr]]  (Grails 1.3++)
+* [Modernizr for Rails Asset Pipeline](https://github.com/tsechingho/modernizr-rails)
 
 ## Additional Tests
 ##### Not in Modernizr [community detects](https://github.com/Modernizr/Modernizr/tree/master/feature-detects) yet (contribute them!)
