@@ -239,6 +239,10 @@ Please also note that strings out of the ASCII range need an [additional layer o
 * also this [[webcam glue code|http://www.peternitsch.net/blog/?p=741]] might be a [good start](https://github.com/pnitsch/WebGL-Webcam). [[w3c device spec|http://dev.w3.org/html5/html-device/]]
 * No polyfills available yet for [[`ConnectionPeer`|http://www.whatwg.org/specs/web-apps/current-work/multipage/commands.html#peer-to-peer-connections]]
 
+## WebRTC/getUserMedia()
+
+* [[getUserMedia.js |https://github.com/addyosmani/getUserMedia.js]] by Addy Osmani provides a cross-browser shim for getUserMedia() camera access.
+
 ## WebGL
 * [[jebgl|http://code.google.com/p/jebgl/]] uses a java applet to emulate.
 * [[webgl-compat|https://github.com/sinisterchipmunk/webgl-compat]] maps the API to 2D canvas
