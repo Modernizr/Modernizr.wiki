@@ -140,7 +140,8 @@ Looking for a way to conditionally load these scripts client-side based on featu
   * fallback to comet long-polling
 * **[[Graceful WebSocket jQuery plugin |https://github.com/ffdead/jquery-graceful-websocket]]** by David Lindkvist
   * fallback to comet long-polling
-
+* **[[jQuery Socket |https://github.com/flowersinthesand/jquery-socket]]** by Donghwan Kim
+  * server agnostic and supports WebSocket, Server-Sent Events, streaming and long polling.
 
 ## Geo-Location
 * **[Webshims Lib](https://github.com/aFarkas/webshim/blob/master/demos/demos/geolocation.html)** has support for Geo location(among others) by Alexander Farkas
