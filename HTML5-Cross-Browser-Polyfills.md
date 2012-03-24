@@ -297,7 +297,8 @@ Please also note that strings out of the ASCII range need an [additional layer o
   * Implements ES5 accessors (getters and setters) for browsers supporting legacy methods and/or legacy methods for browsers supporting ES5.
 * **[[getters and setters |http://blogs.msdn.com/b/ie/archive/2010/09/07/transitioning-existing-code-to-the-es5-getter-setter-apis.aspx]]** by the IE team. 
   * pick up get/set'ers for DOM elements in IE8
-* **[[json2.js |https://github.com/douglascrockford/JSON-js/blob/master/json2.js]]** by doug crockford
+* **[[json2.js |https://github.com/douglascrockford/JSON-js/blob/master/json2.js]]** by Douglas Crockford
+* **[[json3.js |http://bestiejs.github.com/json3/]]** by Kit Cambridge
 * **[[ddr-ecma5 |http://code.google.com/p/ddr-ecma5]]** by David de Rosier
 * **[[augment.js |http://augmentjs.com]]** by Oliver Nightingale
 
