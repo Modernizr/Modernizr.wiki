@@ -191,6 +191,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[Another `<details>` alternative, also based on jQuery](https://github.com/manuelbieh/Details-Polyfill)** by Manuel Bieh
 * **[jquery-details](http://akral.bitbucket.org/details-tag/)** by Denis Sokolov.
 * **[Pure JS polyfill with DOM API and IE6+ support](https://github.com/termi/Element.details)** by Егор Халимоненко
+* **[Deets - jQuery UI Widget based fallback + enhancements](https://github.com/Akkuma/jquery-deets)** by Gregory Waxman
 
 ## `<meter>`
 * **[`<meter>` fallback](https://gist.github.com/667320)** by strings28
