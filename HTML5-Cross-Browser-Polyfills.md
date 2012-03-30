@@ -227,6 +227,9 @@ Looking for a way to conditionally load these scripts client-side based on featu
   * DataView polyfill for structured data
 * **[[FileSaver.js|https://github.com/eligrey/FileSaver.js]]** by eli grey
   * incl BlobBuilder shim
+* **[[FileReader.js|https://github.com/Jahdrien/FileReader]]** by Jahdrien
+  * Creates FileReader and FileAPI using Flash, jQuery and jQuery UI
+  * No drag and drop support!
 
 ## Base64 (`window.atob` and `window.btoa`)
 
