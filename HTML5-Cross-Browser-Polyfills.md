@@ -346,6 +346,9 @@ Please also note that strings out of the ASCII range need an [additional layer o
   * `box-sizing: border-box;` polyfill for SASS/Compass. Outputs equivalent CSS for IE6 & 7
 * **[[Units|https://github.com/heygrady/Units]]** by Grady Kuhnline
   * Units is a JavaScript library for converting between angle and length units (including the 'rem' unit). Both are intended for use within other libraries that need to convert between acceptable CSS units when creating polyfills.
+* **[[cssMinMax|https://github.com/indyarmy/jquery.cssMinMax.plugin]]** by Russ Porosky
+  * `min()` and `max()` jQuery plugin polyfill
+  * includes JSCSSP, so it's a bit large
 
 ## CSS3 Media Queries
 * **[[css3-mediaqueries-js |http://code.google.com/p/css3-mediaqueries-js/]]**
