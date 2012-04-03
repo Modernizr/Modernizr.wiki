@@ -119,6 +119,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[placeholder](https://github.com/ajcates/placeholder)** by ajcates
 * **[jquery.placeholder.js](https://github.com/serby/jquery.placeholder.js)** by Paul Serby
 * **[HTML5 placeholder polyfill](https://github.com/ginader/HTML5-placeholder-polyfill)** by Dirk Ginader (jQuery powered with a focus on accessibility)
+* **[Placeholders.js - An HTML5 placeholder attribute polyfill](https://github.com/jamesallardice/Placeholders.js)** by James Allardice (non-jQuery, works in IE6+) 
 
 ## Accessibility / ARIA
 * **[accessifyhtml5.js](https://github.com/yatil/accessifyhtml5.js)**
