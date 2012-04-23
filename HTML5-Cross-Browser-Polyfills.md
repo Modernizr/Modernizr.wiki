@@ -234,6 +234,8 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[FileReader.js|https://github.com/Jahdrien/FileReader]]** by Jahdrien
   * Creates FileReader and FileAPI using Flash, jQuery and jQuery UI
   * No drag and drop support!
+* **[[idb.filesystem.js|https://github.com/ebidel/idb.filesystem.js]]** by Eric Bidelman
+  * HTML5 Filesystem API polyfill that uses IndexedDB as a storage layer.
 
 ## Base64 (`window.atob` and `window.btoa`)
 
