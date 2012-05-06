@@ -112,7 +112,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 ### Web Forms : input placeholder
 
-* **[Labels](https://github.com/steadicat/labels) by Stefano J. Attardi - the only one of these (as of 06/05/12) where [the label doesn't disappear on focus](http://stackoverflow.com/questions/8574356/html5-placeholder-disappears-on-focus), only when entering text.
+* **[Labels](https://github.com/steadicat/labels)** by Stefano J. Attardi - the only one of these (as of 06/05/12) where [the label doesn't disappear on focus](http://stackoverflow.com/questions/8574356/html5-placeholder-disappears-on-focus), only when entering text.
 * **[Placeholder jQuery plugin](http://github.com/mathiasbynens/jquery-placeholder)** by Mathias Bynens
 * **[placeholder.js](http://github.com/NV/placeholder.js)** by NV. Both jQuery and pure JS versions  (No longer maintained according to the author)
 * **[Placeholder Enhanced](https://github.com/dciccale/placeholder-enhanced)** by Denis Ciccale
