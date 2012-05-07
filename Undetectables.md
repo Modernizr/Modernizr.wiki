@@ -26,7 +26,7 @@ These things cannot be feature detected. They must rely on either:
 ### Networking
 * `script` tag onload/onerror/onreadystatechange actual behaviour (atomicity, order, etc etc)
 * `link` tag / stylesheet onload actual behaviour (exists in webkit / ff but never fires)
-* Network related metrics, a la the [[Browserscope Networking Results |http://www.browserscope.org/?category=network&]] (|| script, css, etc)
+* Network related metrics, a la the [[Browserscope Networking |http://www.browserscope.org/?category=network&]] [[Results |http://www.webmastersitesi.com/linux/]](|| script, css, etc)
 
 
 
