@@ -414,6 +414,7 @@ Please also note that strings out of the ASCII range need an [additional layer o
 * **[`requestAnimationFrame`](http://paulirish.com/2011/requestanimationframe-for-smart-animating/)** by Erik Möller
 * **[iScroll](https://github.com/cubiq/iscroll)** - The overflow:scroll for mobile webkit
 * **[`RadioNodeList` polyfill](https://gist.github.com/1647489)**
+* **[screenfull.js](https://github.com/sindresorhus/screenfull.js)** - Simple wrapper for cross-browser usage of the JavaScript Fullscreen API
 
 ## Mixed!
 
