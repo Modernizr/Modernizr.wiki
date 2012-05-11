@@ -10,7 +10,7 @@ Modernizr - a JavaScript library allowing you to use CSS3 & HTML5 while maintain
 * things that maybe cannot be feature detected.
 
 ## [Community Detects](https://github.com/Modernizr/Modernizr/tree/master/feature-detects) 
-* Feature detections beyond Modernizr Core. Basically best practice detects for *everything* worth detecting. Some tests may be listed below that are not part of the detects folder yet.
+* Feature detections beyond Modernizr Core. Basically best practice detects for *everything* worth detecting. [Some written tests](https://github.com/Modernizr/Modernizr/wiki/Other-feature-tests) have not been committed yet.
 
 ## [[How We Test]]
 
@@ -26,36 +26,20 @@ Modernizr - a JavaScript library allowing you to use CSS3 & HTML5 while maintain
 * [[Modernizr for Grails|http://grails.org/plugin/modernizr]] / [[(github sources)|https://github.com/delight/grails-modernizr]]  (Grails 1.3++)
 * [Modernizr for Rails Asset Pipeline](https://github.com/tsechingho/modernizr-rails)
 
-## Additional Tests
-##### Not in Modernizr [community detects](https://github.com/Modernizr/Modernizr/tree/master/feature-detects) yet (contribute them!)
-
-* [[font smoothing |http://www.useragentman.com/blog/2009/11/29/how-to-detect-font-smoothing-using-javascript/]], [[font-smoothing css prop |http://github.com/Modernizr/Modernizr/pull/114]]
-* mp3 play detection via data uri [[http://gist.github.com/253174]]
-* boxshadow inset and spread: [[http://pastie.org/967149]]
-* :target selector support (and all other selectors) [[http://gist.github.com/441842]]
-* [[matchMedia|https://gist.github.com/1192923]] & [[MediaQueryListener|https://gist.github.com/1192960]]
-* min-device-pixel-ratio media query [[http://pastie.org/1034786]] (easy to rewrite with `Modernizr.mq`)
-* [[iOS5 scrolling|https://gist.github.com/1292309]] Indirect test for one-finger scrolling on iOS 5
-* [[text-stroke css prop|http://github.com/Modernizr/Modernizr/issues#issue/116]]
-* [[iOS webapp mode|http://github.com/Modernizr/Modernizr/issues/#issue/88]]
-* [[attr modified mutation event |http://github.com/Modernizr/Modernizr/issues/#issue/45/]]
-* [[volume control|https://gist.github.com/1044377]] (iOS devices volume can't be controlled)
-
-### Other projects with feature detects: 
-* [[http://github.com/phiggins42/has.js]] covers common browser bugs and base features
-* [[https://github.com/Raynos/feature]] covers Host object detection
-* [[mark pilgrim's diveintohtml5 peeks pokes and pointers |http://diveintohtml5.info/peeks-pokes-and-pointers.html]] 
-* [[http://diveintohtml5.info/everything.html]] XHR 2.0 stuff in there now too.
+## Other feature detection projects: 
+* [ringmark](http://rng.io/)
 * [netzgesta supports](http://www.netzgesta.de/dev/supports/)
 * [html5test](https://github.com/NielsLeenheer/html5test)
-* [ringmark](http://rng.io/)
+* [[http://github.com/phiggins42/has.js]] covers common browser bugs and base features
+* [[https://github.com/Raynos/feature]] covers Host object detection
+* [[mark pilgrim's diveintohtml5 peeks pokes and pointers |http://diveintohtml5.info/peeks-pokes-and-pointers.html]] & [[http://diveintohtml5.info/everything.html]] *(deprecated)*
 
 ### Device detection projects: 
 * [[https://github.com/bjankord/Categorizr]] modern device detection script that categorizes devices into 4 categories; desktop, tv, tablet, or mobile
 
 #### Sites that use Modernizr
 
-* [[http://twitter.com/]], Github, NFL, posterous, finishline, american eagle..  etc - [[http://trends.builtwith.com/topsites/Modernizr]]
+* Twitter, Github, NFL, posterous, finishline, american eagle, ... [[http://trends.builtwith.com/topsites/Modernizr]]
 
 
 ### Modernizr is used by projects like
