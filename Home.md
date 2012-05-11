@@ -30,12 +30,12 @@ Modernizr - a JavaScript library allowing you to use CSS3 & HTML5 while maintain
 * [ringmark](http://rng.io/)
 * [netzgesta supports](http://www.netzgesta.de/dev/supports/)
 * [html5test](https://github.com/NielsLeenheer/html5test)
-* [[http://github.com/phiggins42/has.js]] covers common browser bugs and base features
-* [[https://github.com/Raynos/feature]] covers Host object detection
-* [[mark pilgrim's diveintohtml5 peeks pokes and pointers |http://diveintohtml5.info/peeks-pokes-and-pointers.html]] & [[http://diveintohtml5.info/everything.html]] *(deprecated)*
+* [has.js](http://github.com/phiggins42/has.js) covers common browser bugs and base features
+* [Raynos/feature](https://github.com/Raynos/feature) covers Host object detection
+* diveintohtml5 [peeks pokes and pointers](http://diveintohtml5.info/peeks-pokes-and-pointers.html) & [detect everything](http://diveintohtml5.info/everything.html) *(deprecated)*
 
 ### Device detection projects: 
-* [[https://github.com/bjankord/Categorizr]] modern device detection script that categorizes devices into 4 categories; desktop, tv, tablet, or mobile
+* [Categorizr](https://github.com/bjankord/Categorizr) modern device detection script that categorizes devices into 4 categories; desktop, tv, tablet, or mobile
 
 ## Related projects
 
