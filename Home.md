@@ -12,6 +12,9 @@ Modernizr - a JavaScript library allowing you to use CSS3 & HTML5 while maintain
 ## [Community Detects](https://github.com/Modernizr/Modernizr/tree/master/feature-detects) 
 * Feature detections beyond Modernizr Core. Basically best practice detects for *everything* worth detecting. Some tests may be listed below that are not part of the detects folder yet.
 
+## [[How We Test]]
+
+<hr>
 
 ## Server-side implementations
 * [[modernizr-server|http://github.com/jamesgpearce/modernizr-server]] (php)
