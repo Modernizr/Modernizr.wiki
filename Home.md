@@ -37,6 +37,12 @@ Modernizr - a JavaScript library allowing you to use CSS3 & HTML5 while maintain
 ### Device detection projects: 
 * [[https://github.com/bjankord/Categorizr]] modern device detection script that categorizes devices into 4 categories; desktop, tv, tablet, or mobile
 
+## Related projects
+
+* [caniuse](//caniuse.com) uses Modernizr for testing, but its a human-curated list of features and their availability in past and future browsers. (Plus % share of browsers with each feature)
+* [html5please](//html5please.com) recommends how to implement a number of newer browser features.
+* [browserfeatures](https://github.com/karlcow/browserfeatures) is a JSON document cross-referencing features and the various browser bug tracker tickets that own them
+
 #### Sites that use Modernizr
 
 * Twitter, Github, NFL, posterous, finishline, american eagle, ... [[http://trends.builtwith.com/topsites/Modernizr]]
