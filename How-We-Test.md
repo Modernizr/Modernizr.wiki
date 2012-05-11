@@ -1,4 +1,3 @@
-
 ## Modernizr's Feature detection approach
 
 * Conformance testing (like WebKit layoutTests, Mozilla Mochitests, and W3C Test Suites) test the full range of functionality to make sure the browser handles all edge cases in the spec correctly
@@ -15,6 +14,7 @@ So if a light sniff of `!!window.localStorage` will give the same result as a ru
 
 [Testling](//testling.com) is great for writing small tests that you can run on 30 different browsers in under a minute. Here are [some testling feature tests](https://gist.github.com/1431660) we used to explore possible feature detects.
 
+The [Browserstack](//browserstack.com) API is another great technique to try out some feature detects on a wide array of mobile phones. Look at [node-browserstack](https://github.com/scottgonzalez/node-browserstack) for digging into that.
 
 
 ## Browsers we test in
