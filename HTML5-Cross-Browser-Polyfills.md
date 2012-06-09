@@ -386,8 +386,8 @@ Please also note that strings out of the ASCII range need an [additional layer o
   * A psuedo-polyfill for preloading pages to browser cache
 
 ## Flash 
-
 * **[[Mozilla Shumway|https://github.com/mozilla/shumway]]** 
+  * Flash VM and runtime written in JavaScript.
 * **[[Google Swiffy|http://swiffy.googlelabs.com/]]**
   * Webapp converts SWF to HTML+JS. Supports subset of SWF 8 and ActionScript 2.0, and webkit-only output.
 * **[[Adobe Wallaby|http://labs.adobe.com/technologies/wallaby/]]** 
