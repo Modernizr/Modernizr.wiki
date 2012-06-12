@@ -417,6 +417,7 @@ Please also note that strings out of the ASCII range need an [additional layer o
 * **[iScroll](https://github.com/cubiq/iscroll)** - The overflow:scroll for mobile webkit
 * **[`RadioNodeList` polyfill](https://gist.github.com/1647489)**
 * **[screenfull.js](https://github.com/sindresorhus/screenfull.js)** - Simple wrapper for cross-browser usage of the JavaScript Fullscreen API
+* ``<marquee scrollamount="100%">blink</marquee>`` - HTML-only polyfill for the no longer supported ``<blink>`` element.
 
 ## Mixed!
 
