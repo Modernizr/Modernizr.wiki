@@ -323,6 +323,7 @@ Please also note that strings out of the ASCII range need an [additional layer o
 
 ## ECMAScript 6 (Harmony)
 * **[[es6-shim |http://github.com/paulmillr/es6-shim/]]** by Paul Miller.
+* **[[WeakMap, Map, Set, HashMap - ES6 Collections |https://github.com/Benvie/ES6-Harmony-Collections-Shim]]** by Brandon Benvie.
 
 ## CSS3 Selectors
 * **[[selectivizr |http://selectivizr.com/]]** by Keith Clark
