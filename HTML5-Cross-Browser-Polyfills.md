@@ -112,6 +112,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
   * uses webforms2 a few other battle-tested scripts for datepicker and colorpicker.
 * **[Accessible and unobtrusive slider / `<input type=range>` polyfill](http://github.com/freqdec/fd-slider)** by Brian McAllister
 * **[`<input type=range>` shim for Firefox 4](https://github.com/fryn/html5slider)** by Frank Yan
+* **[`<input type=number>` shim](https://github.com/jonstipe/number-polyfill)** by jonstipe
 * **[jquery.html5form](http://www.matiasmancini.com.ar/jquery-plugin-ajax-form-validation-html5.html)** by Matias Mancini
 * **[gallery-html5-forms YUI3 gallery module](http://yuilibrary.com/gallery/show/html5-forms)** (HTML5-enable forms for legacy browsers; requires YUI3) by Matt Snider
 * **[jscolor](https://github.com/jo/JSColor)** Polyfill version of [jscolor by Jan Odvárko](https://github.com/odvarko/JSColor). by Johannes J. Schmidt
