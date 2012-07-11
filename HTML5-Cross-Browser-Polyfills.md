@@ -120,9 +120,9 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 ### Web Forms : input placeholder
 
-* **[Labels](https://github.com/steadicat/labels)** by Stefano J. Attardi - the only one of these (as of 06/05/12) where [the label doesn't disappear on focus](http://stackoverflow.com/questions/8574356/html5-placeholder-disappears-on-focus), only when entering text.
+* **[HTML5 placeholder polyfill](https://github.com/ginader/HTML5-placeholder-polyfill)** by Dirk Ginader (jQuery powered with a focus on accessibility) 
+<br/> - the only one of these (as of 11/07/12) where [the label doesn't disappear on focus](http://stackoverflow.com/questions/8574356/html5-placeholder-disappears-on-focus), only when entering text. (available via option)
 * **[Placeholder jQuery plugin](http://github.com/mathiasbynens/jquery-placeholder)** by Mathias Bynens
-* **[placeholder.js](http://github.com/NV/placeholder.js)** by NV. Both jQuery and pure JS versions  (No longer maintained according to the author)
 * **[Placeholder Enhanced](https://github.com/dciccale/placeholder-enhanced)** by Denis Ciccale
 * **[[jQuery-Placeholder |http://github.com/danielstocks/jQuery-Placeholder]]** by Daniel Stocks
 * **[[jquery html5 placeholder |http://github.com/miketaylr/jQuery-html5-placeholder]]** by miketaylr (Not touch input's value)
@@ -131,8 +131,9 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[jquery.HTML5Support](https://github.com/amiel/html5support)** (supports placeholder and autofocus) by Amiel Martin
 * **[placeholder](https://github.com/ajcates/placeholder)** by ajcates
 * **[jquery.placeholder.js](https://github.com/serby/jquery.placeholder.js)** by Paul Serby
-* **[HTML5 placeholder polyfill](https://github.com/ginader/HTML5-placeholder-polyfill)** by Dirk Ginader (jQuery powered with a focus on accessibility)
 * **[Placeholders.js - An HTML5 placeholder attribute polyfill](https://github.com/jamesallardice/Placeholders.js)** by James Allardice (non-jQuery, works in IE6+) 
+* **[Labels](https://github.com/steadicat/labels)** by Stefano J. Attardi - not strictly a polyfill as it doesn't use the placeholder attribute
+* **[placeholder.js](http://github.com/NV/placeholder.js)** by NV. Both jQuery and pure JS versions  (No longer maintained according to the author)
 
 ## Accessibility / ARIA
 * **[accessifyhtml5.js](https://github.com/yatil/accessifyhtml5.js)**
