@@ -351,6 +351,8 @@ Please also note that strings out of the ASCII range need an [additional layer o
 * **[[CSS Template Layout jQuery plug-in |http://css-template-layout.googlecode.com]]** by Alexis Deveria
 * **[[CSS3 - Multi Column |http://www.csscripting.com/css-multi-column/]]** by Cédric Savarese
   * Supports: column-count, column-width, column-gap, column-rule
+* **[[CSS3 - REM Unit conversion |https://github.com/chuckcarpenter/REM-unit-polyfill]]** by Chuck Carpenter and Lucas Serven
+  * Evaluates stylesheets for REM declarations, converts them to pixels and appends to the HEAD. Has no dependancies, but can easily be implemented with Modernizr/Yepnope for loading. 
 * **[[jQuery Text Shadow|https://github.com/heygrady/textshadow]]** by heygrady
   * Text-shadow action via jQuery plugin API
 * **[[jQuery Text Overflow plugin|http://www.bramstein.com/projects/text-overflow/]]** by Devon Govett, Andrew A. Kononykhin, Micky Hulse
