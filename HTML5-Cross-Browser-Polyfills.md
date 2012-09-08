@@ -159,6 +159,9 @@ Looking for a way to conditionally load these scripts client-side based on featu
   * Fallback to comet long-polling
 * **[[jQuery Socket |https://github.com/flowersinthesand/jquery-socket]]** by Donghwan Kim
   * Server agnostic and supports WebSocket, Server-Sent Events, streaming and long polling.
+* **[[DataChannel polyfill|https://github.com/piranna/DataChannel-polyfill]]** by Jesús Leganés Combarro "Piranna"
+  * Add support for WebRTC DataChannels using a WebSockets proxy server as backend
+
 
 ## Geo-Location
 * **[Webshims Lib](https://github.com/aFarkas/webshim/blob/master/demos/demos/geolocation.html)** by Alexander Farkas
