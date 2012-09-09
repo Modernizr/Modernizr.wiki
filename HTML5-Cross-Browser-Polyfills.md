@@ -374,8 +374,8 @@ Please also note that strings out of the ASCII range need an [additional layer o
 * **[[cssMinMax|https://github.com/indyarmy/jquery.cssMinMax.plugin]]** by Russ Porosky
   * `min()` and `max()` jQuery plugin polyfill
   * Includes JSCSSP, so it's a bit large
-* **[[jQuery.object-fit.js|https://github.com/schmidsi/jquery-object-fit]]** by Simon Schmid
-  * CSS3 object-fit via jQuery plugin API. Currently only supports: ```object-fit: contain;``` (for [[developing standard|http://dev.w3.org/csswg/css3-images/#object-fit]])
+* **[[jQuery.object-fit.js|https://github.com/steveworkman/jquery-object-fit]]** by Steve Workman (fork of Simon Schmid's work)
+  * CSS3 object-fit via jQuery plugin API. Currently supports: ```object-fit: contain|cover;``` (for [[developing standard|http://dev.w3.org/csswg/css3-images/#object-fit]])
 
 ## CSS3 Media Queries
 * **[[css3-mediaqueries-js |http://code.google.com/p/css3-mediaqueries-js/]]**
