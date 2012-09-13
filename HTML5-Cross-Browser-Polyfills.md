@@ -330,6 +330,7 @@ Please also note that strings out of the ASCII range need an [additional layer o
 * **[[augment.js |http://augmentjs.com]]** by Oliver Nightingale
 
 ## ECMAScript 6 (Harmony)
+* **[[ECMAScript 6 polyfil |https://github.com/monolithed/ECMAScript-6]]** by Alexander Guinness.
 * **[[es6-shim |http://github.com/paulmillr/es6-shim/]]** by Paul Miller.
 * **[[WeakMap, Map, Set, HashMap - ES6 Collections |https://github.com/Benvie/ES6-Harmony-Collections-Shim]]** by Brandon Benvie.
 
