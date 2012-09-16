@@ -308,6 +308,7 @@ Please also note that strings out of the ASCII range need an [additional layer o
 * **[DOM-shim](https://github.com/Raynos/DOM-shim)** implements [DOM4](http://dvcs.w3.org/hg/domcore/raw-file/tip/Overview.html) in IE8+
 * **[`document.head`](http://mathiasbynens.be/notes/document-head)**
 * **[url.js](https://gist.github.com/1384398)**  implements the [W3C URL API](http://dvcs.w3.org/hg/url/raw-file/tip/Overview.html), by Erik Arvidsson
+* **[DOM Keyboard Event Level 3 polyfill](https://github.com/termi/DOM-Keyboard-Event-Level-3-polyfill)** with optional IE6-8 support, by Егор Халимоненко
 
 ## DOM Range and Selection
 * **[Rangy](http://code.google.com/p/rangy)** by Tim Down.
@@ -446,7 +447,14 @@ Please also note that strings out of the ASCII range need an [additional layer o
 * **[Webshims Lib](http://afarkas.github.com/webshim/demos/)** several Polyfills using lightweight capability based loading concept (shiv, innershiv, canvas, forms, ES5, localStorage/sessionStorage, JSON, geolocation) by Alexander Farkas
 * **[Assorted file formats](https://github.com/bebraw/jswiki/wiki/File-Formats)** decoding of several file formats done in javascript, documented on the excellent [jswiki](https://github.com/bebraw/jswiki/wiki)
 * **[Polyfill.js](https://github.com/kbjr/polyfill.js)** Polyfills loaded dynamically based on need (list of available polyfills on the linked page) by James Brumond
-* **[ES5/DOM shim](https://github.com/termi/ES5-DOM-SHIM)** implements [DOM API](http://dvcs.w3.org/hg/domcore/raw-file/tip/Overview.html) and EcmaScript 5 (and some from ES6), and bug fixing in IE6+ and other browsers
+* **[ES5/DOM shim](https://github.com/termi/ES5-DOM-SHIM)** implements [DOM API](http://dvcs.w3.org/hg/domcore/raw-file/tip/Overview.html) and EcmaScript 5 (and some from ES6), and bug fixing in IE6+ and other browsers:
+ * Add methods such [add/remove]EventListener, querySelector[All], setSelectionRange, etc in IE6+
+ * Add Element/Node properties such classList, children, [first/last]ElementChild, reversed, control, labels, etc in IE6+
+ * Add methods such insertAdjacentHTML (old FF), stopImmediatePropagation  (Opera < 12) and properties reversed, control, labels, etc in W3C browsers
+ * Add ES5/6 methods in all browsers
+ * Add DOM4 methods append, prepend, after, before, replace, remove, match in all browsers
+ * Provide bugs fixing for DOM and ES in IE, Opera, Chrome, FF
+ * and more with low cost (~8KiB for W3C browsers, ~16KiB for IE8 and ~18KiB for IE6/7 [gzip])
 
 ## Everything!
 
@@ -458,4 +466,4 @@ Please also note that strings out of the ASCII range need an [additional layer o
 
 ## Contributors
 
-Edited and maintained by [[Paul Irish |http://paulirish.com]]. Contributions from [[Jonathan Cook |http://code.google.com/p/html5-shims/wiki/LinksandResources]], [[Mark Boas |http://www.html5patch.com/]], [[Michael Behan |http://twitter.com/#!/irishbehan]], [Mathias Bynens](http://mathiasbynens.be/), [Eli Grey](http://eligrey.com), Øyvind Sean Kinsey, and others.
+Edited and maintained by [[1. * * ** 1.  Paul Irish * |http://paulirish.com]]. Contributions from [[Jonathan Cook |http://code.google.com/p/html5-shims/wiki/LinksandResources]], [[Mark Boas |http://www.html5patch.com/]], [[Michael Behan |http://twitter.com/#!/irishbehan]], [Mathias Bynens](http://mathiasbynens.be/), [Eli Grey](http://eligrey.com), Øyvind Sean Kinsey, and others.
