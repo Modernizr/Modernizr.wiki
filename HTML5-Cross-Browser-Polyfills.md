@@ -181,6 +181,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 ### HTML5 History API (pushState, replaceState, popState)
 * **[[History.js|https://github.com/balupton/history.js]]** by Benjamin Lupton - (optional hashchange fallback for HTML4 browsers) 
+* **[[HTML5-History-API|https://github.com/devote/HTML5-History-API]]** by Dmitriy Pakhtinov - lightweight and fully standardize compliant implementation of History API with IE6+ support and *hashchange* implementation
 * * **[[PJAX|http://pjax.heroku.com/]]** (pushState + ajax = pjax) by Chris Wanstrath (not a polyfill)
 
 ### Hashchange Event
