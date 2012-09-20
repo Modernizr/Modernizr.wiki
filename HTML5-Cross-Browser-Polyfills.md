@@ -46,12 +46,12 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[YUI3 CacheOffline |http://developer.yahoo.com/yui/3/cache/#offline]]** by YUI team
 * **[[sessionStorage polyfill |https://gist.github.com/2880273/]]** by Daniel Davis
 * **[[textStorage.js |https://gist.github.com/1221115]]** by sofish *Using localStorage API, fallback for IE6+*
+* **[[jStorage |http://www.jstorage.info/]]** by Andris Reinman *provides getter/setter based localStorage polyfills for IE6/7*
 
 ### Non HTML5 API Solutions
 * **[[ssw |http://github.com/molily/javascript-client-side-session-storage]]** by Matthias Schäfer
 * **[[$.store |https://github.com/medialize/jQuery-store]]** by Rodney Rehm
 * **[[lawnchair |https://github.com/brianleroux/lawnchair]]** by Brian Leroux
-* **[[jStorage |http://www.jstorage.info/]]**
 * **[[webstorage |http://github.com/TrippingTheBits/webStorage]]** by Ryan Westphal
 * **[[store.js |https://github.com/marcuswestin/store.js]]** by Marcus Westin
 * **[[PersistJS |http://pablotron.org/?cid=1557]]** by Paul Duncan
