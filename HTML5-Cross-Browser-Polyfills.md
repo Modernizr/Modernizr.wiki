@@ -276,6 +276,7 @@ Please also note that strings out of the ASCII range need an [additional layer o
 * [[jebgl|http://code.google.com/p/jebgl/]] uses a java applet to emulate.
 * [[webgl-compat|https://github.com/sinisterchipmunk/webgl-compat]] maps the API to 2D canvas
 * [[cwebgl|http://code.google.com/p/cwebgl/]]
+* [[IEWebGL|http://iewebgl.com/]]
 
 ## MathML
 * **[[MathJax|http://www.mathjax.org/]]**
