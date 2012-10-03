@@ -404,6 +404,9 @@ Please also note that strings out of the ASCII range need an [additional layer o
 * **[[Microdata-JS | https://github.com/termi/Microdata-JS]]** by Егор Халимоненко
   * Pure JS (Extending Element.prototype with IE6+ support)
 
+## Notification API
+* **[[notification.js| http://adodson.com/notification.js]]** by Andrew Dodson
+
 ## XBL
 * **[[xbl.js|http://code.google.com/p/xbl/]]** by Sergey Ilinsky
 
