@@ -117,6 +117,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[gallery-html5-forms YUI3 gallery module](http://yuilibrary.com/gallery/show/html5-forms)** (HTML5-enable forms for legacy browsers; requires YUI3) by Matt Snider
 * **[jscolor](https://github.com/jo/JSColor)** Polyfill version of [jscolor by Jan Odvárko](https://github.com/odvarko/JSColor). by Johannes J. Schmidt
 * **[HTML5 Form Shim](https://github.com/dsheiko/HTML5-Form-Shim)** by Dmitry Sheiko
+* **[jQuery form shim](http://adodson.com/jquery.form.js/)** by Andrew Dodson
 
 ### Web Forms : input placeholder
 
