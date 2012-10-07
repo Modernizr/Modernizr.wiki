@@ -61,7 +61,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[html5shiv |http://github.com/afarkas/html5shiv]]** by Jon Neal, afarkas & community
   * Enables for print use, as well
 * **[[innerShiv |http://jdbartlett.github.com/innershiv/]]** by Joe Bartlett
-  * Enables elements for innerHTML use
+  * Enables elements for innerHTML use (deprecated, replaced by html5shiv)
 
 
 ## Video
