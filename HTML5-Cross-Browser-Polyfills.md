@@ -15,7 +15,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[Ample SDK |http://www.amplesdk.com/examples/svg/]]** by Sergey Ilinsky
 * **[[canvg |http://code.google.com/p/canvg/]]** by Gabe Lerner
   * Writes SVG to canvas. Good for Android
-* **[[SVG Boilerplate|http://svgboilerplate.com/]]** 
+* **[[SVG Boilerplate|https://github.com/darobin/svgboilerplate]]** 
   * Alpha and still buggy, but handle multiple concurrent SVG shims together
 * **[[SIE SVG library|http://sie.sourceforge.jp/]]** by dhrname
   * Fallback to VML for oldIE
