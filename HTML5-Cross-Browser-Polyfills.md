@@ -90,7 +90,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 ## IndexedDB
 * **[[IndexedDB Polyfill | http://nparashuram.com/IndexedDBShim]] by [[Parashuram| http://nparashuram.com]]**
   * Polyfill for IndexedDB on WebSql
-  * Tested on IndexedDB libraries like [[PouchDB|http://pouchdb.com/]], [[JqueryIndexedDB Plugin| http://nparashuram.com/jquery-indexeddb/]], [[Linq2IndexedDB|http://http://linq2indexeddb.codeplex.com/]] and [[DBJS|http://aaronpowell.github.com/db.js/]]
+  * Tested on IndexedDB libraries like [[PouchDB|http://pouchdb.com/]], [[JqueryIndexedDB Plugin| http://nparashuram.com/jquery-indexeddb/]], [[Linq2IndexedDB|http://linq2indexeddb.codeplex.com/]] and [[DBJS|http://aaronpowell.github.com/db.js/]]
 
 ## Web SQL Database
 * **[[clientdb.js |http://bitbucket.org/malde/bespin-malde/src/16664c5e59e4/frontend/js/db/clientdb.js]]**   *Requires gears. non-html5 api*
