@@ -242,9 +242,9 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[Scoped Styles |http://github.com/thingsinjars/jQuery-Scoped-CSS-plugin]]** by Simon Madine
   * jQuery Plugin to enable the scoped attribute on style blocks so they only affect their parent element's children.
 
-## File API / Drag and Drop
+## File API
 * **[[dropfile.js|https://github.com/MrSwitch/dropfile]]** by Andrew Dodson
-  * Creates the FileReader part of the [FileAPI](http://www.w3.org/TR/FileAPI/) via silverlight
+  * Creates the FileReader part of the [FileAPI](http://www.w3.org/TR/FileAPI/) via silverlight for drag and drop files
 * **[[jDataView|https://github.com/vjeux/jDataView/]]** by vjeux
   * DataView polyfill for structured data
 * **[[FileSaver.js|https://github.com/eligrey/FileSaver.js]]** by eli grey
@@ -254,6 +254,9 @@ Looking for a way to conditionally load these scripts client-side based on featu
   * No drag and drop support!
 * **[[idb.filesystem.js|https://github.com/ebidel/idb.filesystem.js]]** by Eric Bidelman
   * HTML5 Filesystem API polyfill that uses IndexedDB as a storage layer.
+* **[[window.saveAs|https://gist.github.com/3552985]]** by Andrew Dodson
+  * Simple shim (for IE10 current Chrome and FireFox)
+
 
 ## Base64 (`window.atob` and `window.btoa`)
 
