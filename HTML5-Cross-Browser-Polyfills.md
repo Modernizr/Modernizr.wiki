@@ -398,6 +398,10 @@ Please also note that strings out of the ASCII range need an [additional layer o
 
 ## CSS4 Selectors
 * **[[cssParentSelector |http://demo.idered.pl/jQuery.cssParentSelector/]]** by Kasper Mikiewicz
+* **[[CSS3/4 querySelectorAll and matches polyfill |https://github.com/termi/CSS_selector_engine]]** by Егор Халимоненко. Pure JS with optional IE6/7 support. Currently CSS4 Selector API supporting:
+  * subject of a selector: "div! a[href*=twitter]"
+  * :scope pseudo-class: ":scope>*:nth-child(2n+1)"
+  * nodesRef: ``document.querySelector("a", <div>)`` -> ``<a>`` child of ``<div>``
 
 ## CSS4 -image-set on `<img>` elements
 * **[[-image-set on img elements |https://github.com/fabdrol/retina-img-set]]** by Fabian Tollenaar
