@@ -380,6 +380,8 @@ Please also note that strings out of the ASCII range need an [additional layer o
   * Includes JSCSSP, so it's a bit large
 * **[[jQuery.object-fit.js|https://github.com/steveworkman/jquery-object-fit]]** by Steve Workman (fork of Simon Schmid's work)
   * CSS3 object-fit via jQuery plugin API. Currently supports: ```object-fit: contain|cover;``` (for [[developing standard|http://dev.w3.org/csswg/css3-images/#object-fit]])
+* **[[Polyfilter - a CSS Filters Polyfill|https://github.com/Schepp/CSS-Filters-Polyfill]]** by Christian "Schepp" Schaefer
+  * CSS filter effects for Chrome 20+, Safari 6+, Firefox 4+, IE 6 - 9 and some mobile browsers.
 
 ## CSS3 Media Queries
 * **[[css3-mediaqueries-js |http://code.google.com/p/css3-mediaqueries-js/]]**
