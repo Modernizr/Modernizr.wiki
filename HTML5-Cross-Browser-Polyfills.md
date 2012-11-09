@@ -452,6 +452,7 @@ Please also note that strings out of the ASCII range need an [additional layer o
 * **[`RadioNodeList` polyfill](https://gist.github.com/1647489)**
 * **[screenfull.js](https://github.com/sindresorhus/screenfull.js)** - Simple wrapper for cross-browser usage of the JavaScript Fullscreen API
 * ``<marquee scrollamount="100%">blink</marquee>`` - HTML-only polyfill for the no longer supported ``<blink>`` element.
+* **[rsvp.js](https://github.com/tildeio/rsvp.js)** - Implementation of Promises/A with mixin for turning objects into event targets.
 
 ## Mixed!
 
