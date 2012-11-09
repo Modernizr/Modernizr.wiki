@@ -154,8 +154,8 @@ Looking for a way to conditionally load these scripts client-side based on featu
   * Fallback to comet long-polling
 * **[[Graceful WebSocket jQuery plugin |https://github.com/ffdead/jquery-graceful-websocket]]** by David Lindkvist
   * Fallback to comet long-polling
-* **[[jQuery Socket |https://github.com/flowersinthesand/jquery-socket]]** by Donghwan Kim
-  * Server agnostic and supports WebSocket, Server-Sent Events, streaming and long polling.
+* **[[Portal |https://github.com/flowersinthesand/portal]]** by Donghwan Kim
+  * Server agnostic and supports Sharing connection, WebSocket, Server-Sent Events, Streaming and Long polling.
 * **[[DataChannel polyfill|https://github.com/piranna/DataChannel-polyfill]]** by Jesús Leganés Combarro "Piranna"
   * Add support for WebRTC DataChannels using a WebSockets proxy server as backend
 
