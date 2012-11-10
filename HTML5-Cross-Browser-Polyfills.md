@@ -331,6 +331,8 @@ Please also note that strings out of the ASCII range need an [additional layer o
 * **[[json3.js |http://bestiejs.github.com/json3/]]** by Kit Cambridge
 * **[[ddr-ecma5 |http://code.google.com/p/ddr-ecma5]]** by David de Rosier
 * **[[augment.js |http://augmentjs.com]]** by Oliver Nightingale
+* **[[String.js |https://gist.github.com/4050063]]** by Brett Zamir
+  * Allows array-like accessors on strings created via ```new String()``` (admittedly, not very useful)
 
 ## ECMAScript 6 (Harmony)
 * **[[ECMAScript 6 polyfil |https://github.com/monolithed/ECMAScript-6]]** by Alexander Guinness.
