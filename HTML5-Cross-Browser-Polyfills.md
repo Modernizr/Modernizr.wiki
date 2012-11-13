@@ -248,6 +248,11 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[FileReader.js|https://github.com/Jahdrien/FileReader]]** by Jahdrien
   * Creates FileReader and FileAPI using Flash, jQuery and jQuery UI
   * No drag and drop support!
+* **[[FileAPI|https://github.com/mailru/FileAPI]]** by Konstantin Lebedev (© Mail.ru Group)
+  * Multiupload: all browsers that support HTML5 or Flash
+  * Drag'n'Drop upload: files (HTML5) & directories (Chrome 21+)
+  * Upload one file: all browsers
+  * Working with Images: IE6+, FF 3.6+, Chrome 10+, Opera 11.1+, Safari 5.4+
 * **[[idb.filesystem.js|https://github.com/ebidel/idb.filesystem.js]]** by Eric Bidelman
   * HTML5 Filesystem API polyfill that uses IndexedDB as a storage layer.
 * **[[window.saveAs|https://gist.github.com/3552985]]** by Andrew Dodson
