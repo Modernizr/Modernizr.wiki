@@ -132,7 +132,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[jquery.HTML5Support](https://github.com/amiel/html5support)** (supports placeholder and autofocus) by Amiel Martin
 * **[jquery.placeholder.js](https://github.com/serby/jquery.placeholder.js)** by Paul Serby
 * **[Placeholders.js - An HTML5 placeholder attribute polyfill](https://github.com/jamesallardice/Placeholders.js)** by James Allardice (non-jQuery, works in IE6+, and also now allows for placeholders that don't disappear on focus)
-* **[placeholder-augment](https://github.com/jethrolarson/placeholder-augment]** by Jethro Larson (jQuery, IE6,  iPhone, android, etc. Placeholders don't disappear on focus.)
+* **[placeholder-augment](https://github.com/jethrolarson/placeholder-augment)** by Jethro Larson (jQuery, IE6,  iPhone, android, etc. Placeholders don't disappear on focus.)
 
 ## Accessibility / ARIA
 * **[accessifyhtml5.js](https://github.com/yatil/accessifyhtml5.js)**
