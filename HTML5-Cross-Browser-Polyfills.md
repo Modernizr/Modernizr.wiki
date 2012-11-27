@@ -329,6 +329,8 @@ Please also note that strings out of the ASCII range need an [additional layer o
 * **[DOMParser HTML extension](https://gist.github.com/1129031)** by Eli Grey, implements [DOMParser `text/html` support](http://html5.org/specs/dom-parsing.html#the-domparser-interface)
 
 ## ECMAScript 5
+* Array.prototype methods from MDN: 
+**[[indexOf | https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/indexOf]]**, **[[lastIndexOf | https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/lastIndexOf]]**, **[[forEach | https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/forEach]]**, **[[every | https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/every]]**, **[[filter | https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/filter]]**, **[[some | https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/some]]**, **[[map | https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/map]]**, **[[reduce | https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/reduce]]**, **[[reduceRight | https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/reduceRight]]**
 * **[[es5-shim |http://github.com/kriskowal/es5-shim/]]** by Kris Kowal, Tom Robinson, community.
 * **[[Xccessors |http://purl.eligrey.com/github/Xccessors]]** by Eli Grey. 
   * Implements ES5 accessors (getters and setters) for browsers supporting legacy methods and/or legacy methods for browsers supporting ES5.
