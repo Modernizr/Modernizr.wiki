@@ -118,7 +118,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[jscolor](https://github.com/jo/JSColor)** Polyfill version of [jscolor by Jan Odvárko](https://github.com/odvarko/JSColor). by Johannes J. Schmidt
 * **[HTML5 Form Shim](https://github.com/dsheiko/HTML5-Form-Shim)** by Dmitry Sheiko
 * **[jQuery form shim](http://adodson.com/jquery.form.js/)** by Andrew Dodson
-* **[selectedOptions multiple <select> shim](https://gist.github.com/4212217)** by Brett Zamir
+* **[selectedOptions multiple &lt;select&gt; shim](https://gist.github.com/4212217)** by Brett Zamir
 
 ### Web Forms : input placeholder
 
