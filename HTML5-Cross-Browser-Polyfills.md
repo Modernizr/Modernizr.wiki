@@ -421,6 +421,9 @@ Please also note that strings out of the ASCII range need an [additional layer o
 ## CSS4 -image-set on `<img>` elements
 * **[[-image-set on img elements |https://github.com/fabdrol/retina-img-set]]** by Fabian Tollenaar
 
+## [CSS interface](http://www.w3.org/TR/css3-conditional/#CSS-interface)
+* **[[CSS.supports polyfill | https://github.com/termi/CSS.supports/]]** by Егор Халимоненко
+
 ## Microdata API
 * **[[microdatajs | http://gitorious.org/microdatajs]]** by Philip Jägenstedt
 * **[[Microdata-JS | https://github.com/termi/Microdata-JS]]** by Егор Халимоненко
