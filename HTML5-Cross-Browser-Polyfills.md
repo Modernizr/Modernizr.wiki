@@ -87,6 +87,9 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[audio.js | http://kolber.github.com/audiojs]]** custom <audio> player, flash fallback by ab+c
 * **[[SoundManager2 | http://www.schillmania.com/projects/soundmanager2]]** custom <audio> player, flash fallback, api, extensive documentation
 
+## New Events
+* **[[transitionEnd |https://github.com/EvandroLG/transitionEnd/]]**   *Agnostic lib cross-browser to work with event transitionend.*
+
 ## IndexedDB
 * **[[IndexedDB Polyfill | http://nparashuram.com/IndexedDBShim]] by [[Parashuram| http://nparashuram.com]]**
   * Polyfill for IndexedDB on WebSql
