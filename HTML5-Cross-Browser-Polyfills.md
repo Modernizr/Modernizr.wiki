@@ -271,10 +271,6 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * [David Chambers' `window.btoa` and `window.atob` polyfill](https://github.com/davidchambers/Base64.js)
 * [Base64 with concatenated strings support and some testing](https://gist.github.com/1284012)
 
-## Device Access via `<device>`
-* [[jQuery webcam plugin| http://www.xarg.org/project/jquery-webcam-plugin/]] is not quite a polyfill but useful!
-* Also this [[webcam glue code|http://www.peternitsch.net/blog/?p=741]] might be a [good start](https://github.com/pnitsch/WebGL-Webcam). [[w3c device spec|http://dev.w3.org/html5/html-device/]]
-* No polyfills available yet for [[`ConnectionPeer`|http://www.whatwg.org/specs/web-apps/current-work/multipage/commands.html#peer-to-peer-connections]]
 
 ## WebRTC/getUserMedia()
 
