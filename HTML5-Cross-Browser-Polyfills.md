@@ -39,14 +39,12 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[fxCanvas|http://burzak.com/proj/fxcanvas/]]**
 
 ## Web Storage (LocalStorage and SessionStorage)
+* **[storage polyfill](http://www.calormen.com/polyfill/#storage) by Joshua Bell
 * **[[storage polyfill |http://gist.github.com/350433]]** by Remy Sharp
 * **[[sessionstorage |http://code.google.com/p/sessionstorage/]]** by Andrea Giammarchi 
-* **[[Amplify.js |http://amplifyjs.com/]]** by appendTo *HTML5 API with fallbacks for HTML4 browsers (including IE6)*
-* **[[realStorage |http://code.google.com/p/realstorage/]]** *HTML5 API is a subset of overall API*
+* **[[Amplify.js |http://amplifyjs.com/]]** by appendTo 
 * **[[YUI3 CacheOffline |http://developer.yahoo.com/yui/3/cache/#offline]]** by YUI team
-* **[[sessionStorage polyfill |https://gist.github.com/2880273/]]** by Daniel Davis
 * **[[textStorage.js |https://gist.github.com/1221115]]** by sofish *Using localStorage API, fallback for IE6+*
-* **[[jStorage |http://www.jstorage.info/]]** by Andris Reinman *provides getter/setter based localStorage polyfills for IE6/7*
 
 ### Non HTML5 API Solutions
 * **[[ssw |http://github.com/molily/javascript-client-side-session-storage]]** by Matthias Schäfer
@@ -58,7 +56,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[Squirrel.js |https://github.com/easy-designs/Squirrel.js]]** by Aaron Gustafson
 
 ## Sectioning Elements
-* **[[html5shiv |http://github.com/afarkas/html5shiv]]** by Jon Neal, afarkas & community
+* **[[html5shiv |http://github.com/afarkas/html5shiv]]** by afarkas, Jon Neal & community
   * Enables for print use, as well
 * **[[innerShiv |http://jdbartlett.github.com/innershiv/]]** by Joe Bartlett
   * Enables elements for innerHTML use (deprecated, replaced by html5shiv)
@@ -167,7 +165,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 ## Geo-Location
 * **[Webshims Lib](https://github.com/aFarkas/webshim/blob/master/demos/demos/geolocation.html)** by Alexander Farkas
-  * Has support for Geo location and more. 
+* [geolocation polyfill](http://www.calormen.com/polyfill/#geo) by Joshua Bell
 * **[[geolocation shim |http://gist.github.com/366184]]** by Paul Irish
 * **[[geo-location-javascript |http://code.google.com/p/geo-location-javascript/]]**
   * Mobile-centric: non-standard blackberry and webos tricks
@@ -247,8 +245,6 @@ Looking for a way to conditionally load these scripts client-side based on featu
 ## File API
 * **[[dropfile.js|https://github.com/MrSwitch/dropfile]]** by Andrew Dodson
   * Creates the FileReader part of the [FileAPI](http://www.w3.org/TR/FileAPI/) via silverlight for drag and drop files
-* **[[jDataView|https://github.com/vjeux/jDataView/]]** by vjeux
-  * DataView polyfill for structured data
 * **[[FileSaver.js|https://github.com/eligrey/FileSaver.js]]** by eli grey
   * incl BlobBuilder shim
 * **[[FileReader.js|https://github.com/Jahdrien/FileReader]]** by Jahdrien
@@ -264,15 +260,16 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[window.saveAs|https://gist.github.com/3552985]]** by Andrew Dodson
   * Simple shim (for IE10 current Chrome and FireFox)
 
+## Binary and Typed data
+
+* **[[jDataView|https://github.com/vjeux/jDataView/]]** by vjeux
+  * DataView polyfill for structured data
+* [Typed Arrays](http://www.calormen.com/polyfill/#typedarray) by Joshua Bell
 
 ## Base64 (`window.atob` and `window.btoa`)
 
 * [David Chambers' `window.btoa` and `window.atob` polyfill](https://github.com/davidchambers/Base64.js)
 * [Base64 with concatenated strings support and some testing](https://gist.github.com/1284012)
-
-Please also note that strings out of the ASCII range need an [additional layer of encoding][mdn-atob-u] in JavaScript.
-
-[mdn-atob-u]: https://developer.mozilla.org/en/DOM/window.btoa#Unicode_Strings
 
 ## Device Access via `<device>`
 * [[jQuery webcam plugin| http://www.xarg.org/project/jquery-webcam-plugin/]] is not quite a polyfill but useful!
@@ -321,6 +318,7 @@ Please also note that strings out of the ASCII range need an [additional layer o
 * **[DOM-shim](https://github.com/Raynos/DOM-shim)** implements [DOM4](http://dvcs.w3.org/hg/domcore/raw-file/tip/Overview.html) in IE8+
 * **[`document.head`](http://mathiasbynens.be/notes/document-head)**
 * **[url.js](https://gist.github.com/1384398)**  implements the [W3C URL API](http://dvcs.w3.org/hg/url/raw-file/tip/Overview.html), by Erik Arvidsson
+  * also [polyfilled by Joshua Bell](http://www.calormen.com/polyfill/#url)
 * **[DOM Keyboard Event Level 3 polyfill](https://github.com/termi/DOM-Keyboard-Event-Level-3-polyfill)** with optional IE6-8 support, by Егор Халимоненко
 * **[DOMImplementation.prototype.createDocument](https://gist.github.com/4274369)**
 
