@@ -1,0 +1,13 @@
+Please add false positives—tests that return false, but have a buggy or broken implementation in one or more browsers—to this page, describing:
+
+* The feature test in question
+* Which browser(s) it is a false positive in
+* Whether it is buggy, broken or incomplete
+
+Also, please [report all false positives as bugs to their corresponding browser vendors](http://coding.smashingmagazine.com/2011/09/07/help-the-community-report-browser-bugs/).
+
+* * *
+
+Feature test: **sample test**
+Browsers: Chrome, Safari, Firefox, Opera, Internet Explorer, other (please specify)
+Issue: (describe what is wrong with the implementation)
