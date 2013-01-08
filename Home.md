@@ -9,10 +9,9 @@ Modernizr - a JavaScript library allowing you to use CSS3 & HTML5 while maintain
 ## [[Undetectables]]
 * things that maybe cannot be feature detected.
 
-## [Community Detects](https://github.com/Modernizr/Modernizr/tree/master/feature-detects) 
-* Feature detections beyond Modernizr Core. Basically best practice detects for *everything* worth detecting. [Some written tests](https://github.com/Modernizr/Modernizr/wiki/Other-feature-tests) have not been committed yet.
-
 ## [[How We Test]]
+
+### [Other wiki pages](https://github.com/Modernizr/Modernizr/wiki/_pages)
 
 <hr>
 
@@ -36,6 +35,7 @@ Modernizr - a JavaScript library allowing you to use CSS3 & HTML5 while maintain
 
 ### Device detection projects: 
 * [Categorizr](https://github.com/bjankord/Categorizr) modern device detection script that categorizes devices into 4 categories; desktop, tv, tablet, or mobile
+* Detector by dmolsen
 
 ## Related projects
 
@@ -45,7 +45,7 @@ Modernizr - a JavaScript library allowing you to use CSS3 & HTML5 while maintain
 
 #### Sites that use Modernizr
 
-* Twitter, Github, NFL, posterous, finishline, american eagle, ... [[http://trends.builtwith.com/topsites/Modernizr]]
+* Microsoft.com, Twitter.com, Github.com, NFL, posterous, finishline, american eagle, ... [[http://trends.builtwith.com/topsites/Modernizr]]
 
 
 ### Modernizr is used by projects like
