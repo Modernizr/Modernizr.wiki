@@ -8,6 +8,8 @@ Also, please [report all false positives as bugs to their corresponding browser 
 
 * * *
 
-* Feature test: **sample test**
-  Browsers: Chrome, Safari, Firefox, Opera, Internet Explorer, other (please specify)
+_Use two spaces at the end of a line to insert a line break_
+
+* Feature test: **sample test**  
+  Browsers: Chrome, Safari, Firefox, Opera, Internet Explorer, other (please specify)  
   Issue: (describe what is wrong with the implementation)
