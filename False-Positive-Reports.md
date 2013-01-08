@@ -9,5 +9,5 @@ Also, please [report all false positives as bugs to their corresponding browser 
 * * *
 
 * Feature test: **sample test**
-* Browsers: Chrome, Safari, Firefox, Opera, Internet Explorer, other (please specify)
-* Issue: (describe what is wrong with the implementation)
+  Browsers: Chrome, Safari, Firefox, Opera, Internet Explorer, other (please specify)
+  Issue: (describe what is wrong with the implementation)
