@@ -12,7 +12,7 @@ So if a light sniff of `!!window.localStorage` will give the same result as a ru
 
 ## Testing techniques
 
-[Testling](//testling.com) is great for writing small tests that you can run on 30 different browsers in under a minute. Here are [some testling feature tests](https://gist.github.com/1431660) we used to explore possible feature detects.
+[Testling](http://testling.com) is great for writing small tests that you can run on 30 different browsers in under a minute. Here are [some testling feature tests](https://gist.github.com/1431660) we used to explore possible feature detects.
 
 The [Browserstack](//browserstack.com) API is another great technique to try out some feature detects on a wide array of mobile phones. Look at [node-browserstack](https://github.com/scottgonzalez/node-browserstack) for digging into that.
 
