@@ -370,7 +370,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[CSS3 PIE |http://css3pie.com/]]** by Jason Johnston
   * CSS3 decoration rendering for IE 6-9. Supports: border-radius, box-shadow, multiple backgrounds, linear gradients, border-image
 * **[[Flexie |http://github.com/doctyper/flexie]]** by Richard Herrera
-  * Flexible box model. (flexbox) Supports: box-orient, box-align, box-direction, box-pack, box-flex, box-ordinal-group
+  * Flexible box model - _old spec from 2009_. (flexbox) Supports: box-orient, box-align, box-direction, box-pack, box-flex, box-ordinal-group
 * **[[CSS Template Layout jQuery plug-in |http://css-template-layout.googlecode.com]]** by Alexis Deveria
 * **[[CSS3 - Multi Column |http://www.csscripting.com/css-multi-column/]]** by Cédric Savarese
   * Supports: column-count, column-width, column-gap, column-rule
