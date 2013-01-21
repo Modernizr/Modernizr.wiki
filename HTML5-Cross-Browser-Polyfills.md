@@ -71,6 +71,8 @@ Looking for a way to conditionally load these scripts client-side based on featu
   * World's first zero maintenance HTML5 video player as a service solution.
 * **[[video.js |http://videojs.com/]]** by Zencoder
   * Device fixes. `<track>` support
+* **[[LeanBack Player - HTML5 audio/video media player |http://www.leanbackplayer.com/]]**
+  * HTML5 audio/video media player UI, easy to integrate and independent of other JS libraries.
 * **[[video for everybody| http://web.archive.org/web/20101205155004/http://camendesign.com/code/video_for_everybody]]** by Kroc Camen ([[orig.| http://camendesign.com/code/video_for_everybody]])
   * The granddaddy of `<video>` fallbacks. Markup-based solution, works without javascript. A must read.
 
@@ -84,6 +86,8 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[jPlayer | http://github.com/happyworm/jPlayer]]** custom <audio> player with jQuery dependency, flash fallback
 * **[[audio.js | http://kolber.github.com/audiojs]]** custom <audio> player, flash fallback by ab+c
 * **[[SoundManager2 | http://www.schillmania.com/projects/soundmanager2]]** custom <audio> player, flash fallback, api, extensive documentation
+* **[[LeanBack Player - HTML5 audio/video media player |http://www.leanbackplayer.com/]]**
+  * HTML5 audio/video media player UI, easy to integrate and independent of other JS libraries.
 
 ## New Events
 * **[[transitionEnd |https://github.com/EvandroLG/transitionEnd/]]**   *Agnostic lib cross-browser to work with event transitionend.*
