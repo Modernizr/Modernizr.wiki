@@ -39,7 +39,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[fxCanvas|http://burzak.com/proj/fxcanvas/]]**
 
 ## Web Storage (LocalStorage and SessionStorage)
-* **[storage polyfill](http://www.calormen.com/polyfill/#storage) by Joshua Bell
+* **[[storage polyfill |http://www.calormen.com/polyfill/#storage]]** by Joshua Bell
 * **[[storage polyfill |http://gist.github.com/350433]]** by Remy Sharp
 * **[[sessionstorage |http://code.google.com/p/sessionstorage/]]** by Andrea Giammarchi 
 * **[[Amplify.js |http://amplifyjs.com/]]** by appendTo 
