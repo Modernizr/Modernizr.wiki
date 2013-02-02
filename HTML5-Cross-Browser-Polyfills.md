@@ -37,6 +37,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[canvas-text |http://code.google.com/p/canvas-text/]]** 
   * Only necessary for canvastext in IE, really
 * **[[fxCanvas|http://burzak.com/proj/fxcanvas/]]**
+* **[[Kinetic.js |http://kineticjs.com/]]** by Eric Drowell
 
 ## Web Storage (LocalStorage and SessionStorage)
 * **[[storage polyfill |http://www.calormen.com/polyfill/#storage]]** by Joshua Bell
