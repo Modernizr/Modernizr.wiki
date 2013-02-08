@@ -125,6 +125,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[HTML5 Form Shim](https://github.com/dsheiko/HTML5-Form-Shim)** by Dmitry Sheiko
 * **[jQuery form shim](http://adodson.com/jquery.form.js/)** by Andrew Dodson
 * **[selectedOptions multiple &lt;select&gt; shim](https://gist.github.com/4212217)** by Brett Zamir
+* **[[formvalidation.js |https://github.com/chemerisuk/formvalidation.js]]** by Maksim Chemerisuk
 
 ### Web Forms : input placeholder
 
