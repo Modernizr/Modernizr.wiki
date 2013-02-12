@@ -405,6 +405,8 @@ Looking for a way to conditionally load these scripts client-side based on featu
   * CSS3 object-fit via jQuery plugin API. Currently supports: ```object-fit: contain|cover;``` (for [[developing standard|http://dev.w3.org/csswg/css3-images/#object-fit]])
 * **[[Polyfilter - a CSS Filters Polyfill|https://github.com/Schepp/CSS-Filters-Polyfill]]** by Christian "Schepp" Schaefer
   * CSS filter effects for Chrome 20+, Safari 6+, Firefox 4+, IE 6 - 9 and some mobile browsers.
+* **[[CSS Regions Polyfill|http://http://adobe-webplatform.github.com/css-regions-polyfill/]]** - by Mihai Corlan & Razvan Caliman
+  * JavaScript library for enabling support for CSS Regions proposal. Attention: Work in progress
 
 ## CSS3 Media Queries
 * **[[css3-mediaqueries-js |http://code.google.com/p/css3-mediaqueries-js/]]**
