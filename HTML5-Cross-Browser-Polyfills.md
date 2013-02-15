@@ -359,6 +359,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[WeakMap, Map, Set, HashMap - ES6 Collections |https://github.com/Benvie/ES6-Harmony-Collections-Shim]]** by Brandon Benvie.
 * **[[ES6 Map Shim |https://github.com/eriwen/es6-map-shim]]** by Eric Wendelin.
   * Destructive shim that follows the latest specification as closely as possible.
+* **[[Function.create |https://github.com/walling/Function.create.js]]** by Bjarke Walling.
 
 ## CSS3 Selectors
 * **[[selectivizr |http://selectivizr.com/]]** by Keith Clark
