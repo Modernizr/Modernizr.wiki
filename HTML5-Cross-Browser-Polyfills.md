@@ -399,6 +399,8 @@ Looking for a way to conditionally load these scripts client-side based on featu
   * `box-sizing: border-box;` polyfill for SASS/Compass. Outputs equivalent CSS for IE6 & 7
 * **[[Units|https://github.com/heygrady/Units]]** by Grady Kuhnline
   * Units is a JavaScript library for converting between angle and length units (including the 'rem' unit). Both are intended for use within other libraries that need to convert between acceptable CSS units when creating polyfills.
+* **[vminpoly](https://github.com/saabi/vminpoly)** by Sebastian Ferreyra 
+  * A polyfill for CSS units vw, vh & vmin. 
 * **[[cssMinMax|https://github.com/indyarmy/jquery.cssMinMax.plugin]]** by Russ Porosky
   * `min()` and `max()` jQuery plugin polyfill
   * Includes JSCSSP, so it's a bit large
