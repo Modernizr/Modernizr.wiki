@@ -361,6 +361,9 @@ Looking for a way to conditionally load these scripts client-side based on featu
   * Destructive shim that follows the latest specification as closely as possible.
 * **[[Function.create |https://github.com/walling/Function.create.js]]** by Bjarke Walling.
 
+## CSS3 Grid Layout
+* **[[Grid Layout Polyfill |https://github.com/codler/Grid-Layout-Polyfill]]** by Han Lin Yap
+
 ## CSS3 Selectors
 * **[[selectivizr |http://selectivizr.com/]]** by Keith Clark
 
