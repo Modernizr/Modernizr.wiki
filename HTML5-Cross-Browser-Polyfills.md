@@ -363,17 +363,8 @@ Looking for a way to conditionally load these scripts client-side based on featu
   * Destructive shim that follows the latest specification as closely as possible.
 * **[[Function.create |https://github.com/walling/Function.create.js]]** by Bjarke Walling.
 
-## CSS3 Grid Layout
-* **[[Grid Layout Polyfill |https://github.com/codler/Grid-Layout-Polyfill]]** by Han Lin Yap
+## CSS Prefix generators
 
-## CSS3 Selectors
-* **[[selectivizr |http://selectivizr.com/]]** by Keith Clark
-
-## CSS3 Transforms
-* **[[Transformie |https://github.com/pbakaus/transformie]]** by Paul Bakaus
-* **[[CSS Sandpaper |http://www.useragentman.com/blog/2010/03/09/cross-browser-css-transforms-even-in-ie/]]** by Zoltan Hawryluk
-
-## CSS3 Styles
 * **[[cssFx|http://imsky.github.com/cssFx/]]** - by Ivan Malopinsky
   * Standalone, lightweight, client-side JS; supports almost all CSS3 properties
 * **[[CSS Crush|http://the-echoplex.net/csscrush/]]**
@@ -381,42 +372,50 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[CSS Agent|http://www.keithclark.co.uk/labs/cssagent/]]** by Keith Clark
   * A ASP.Net based CSS pre-processor for handling vendor prefixes, CSS variables and minification
 * **[[jQuery Css3 Finalize |https://github.com/codler/jQuery-Css3-Finalize]]** by Han Lin Yap
-* **[[CSS3 PIE |http://css3pie.com/]]** by Jason Johnston
-  * CSS3 decoration rendering for IE 6-9. Supports: border-radius, box-shadow, multiple backgrounds, linear gradients, border-image
-* **[[Flexie |http://github.com/doctyper/flexie]]** by Richard Herrera
-  * Flexible box model - _old spec from 2009_. (flexbox) Supports: box-orient, box-align, box-direction, box-pack, box-flex, box-ordinal-group
-* **[[CSS Template Layout jQuery plug-in |http://css-template-layout.googlecode.com]]** by Alexis Deveria
-* **[[CSS3 - Multi Column |http://www.csscripting.com/css-multi-column/]]** by Cédric Savarese
-  * Supports: column-count, column-width, column-gap, column-rule
+
+## CSS, core modules
+
+#### Selectors, [L3-spec](http://www.w3.org/TR/selectors/), [L4-spec](http://www.w3.org/TR/selectors4/)
+* **[[selectivizr |http://selectivizr.com/]]** by Keith Clark
+* **[[cssParentSelector |http://demo.idered.pl/jQuery.cssParentSelector/]]** by Kasper Mikiewicz
+* **[[CSS3/4 querySelectorAll and matches polyfill |https://github.com/termi/CSS_selector_engine]]** by Егор Халимоненко. Pure JS with optional IE6/7 support. Currently CSS4 Selector API supporting:
+  * subject of a selector: "div! a[href*=twitter]"
+  * :scope pseudo-class: ":scope>*:nth-child(2n+1)"
+  * nodesRef: ``document.querySelector("a", <div>)`` -> ``<a>`` child of ``<div>``
+
+#### Values and Units, [spec](http://www.w3.org/TR/css3-values/)
 * **[[CSS3 - REM Unit conversion |https://github.com/chuckcarpenter/REM-unit-polyfill]]** by Chuck Carpenter and Lucas Serven
   * Evaluates stylesheets for REM declarations, converts them to pixels and appends to the HEAD. Has no dependancies, but can easily be implemented with Modernizr/Yepnope for loading. 
-* **[[jQuery Text Shadow|https://github.com/heygrady/textshadow]]** by heygrady
-  * Text-shadow action via jQuery plugin API
+* **[[Units|https://github.com/heygrady/Units]]** by Grady Kuhnline
+  * Units is a JavaScript library for converting between angle and length units (including the 'rem' unit). Both are intended for use within other libraries that need to convert between acceptable CSS units when creating polyfills.
+* **[vminpoly](https://github.com/saabi/vminpoly)** by Sebastian Ferreyra 
+  * A polyfill for CSS units vw, vh & vmin.
+* **[[cssMinMax|https://github.com/indyarmy/jquery.cssMinMax.plugin]]** by Russ Porosky
+  * `min()` and `max()` jQuery plugin polyfill
+  * Includes JSCSSP, so it's a bit large
+
+#### Image Values and Replaced Content, [L3-spec](http://www.w3.org/TR/css3-images/), [L4-spec](http://www.w3.org/TR/css4-images/)
+* **[[jQuery.object-fit.js|https://github.com/steveworkman/jquery-object-fit]]** by Steve Workman (fork of Simon Schmid's work)
+  * CSS3 object-fit via jQuery plugin API. Currently supports: ```object-fit: contain|cover;``` (for [[developing standard|http://dev.w3.org/csswg/css3-images/#object-fit]])
+* **[[-image-set on img elements |https://github.com/fabdrol/retina-img-set]]** by Fabian Tollenaar
+
+#### Backgrounds and Borders, [spec](http://www.w3.org/TR/css3-background/)
+* **[[CSS3 PIE |http://css3pie.com/]]** by Jason Johnston
+  * CSS3 decoration rendering for IE 6-9. Supports: border-radius, box-shadow, multiple backgrounds, linear gradients, border-image
+
+#### Basic user interface, [spec](http://www.w3.org/TR/css3-ui/)
 * **[[jQuery Text Overflow plugin|http://www.bramstein.com/projects/text-overflow/]]** by Devon Govett, Andrew A. Kononykhin, Micky Hulse
   * Text-overflow via jQuery plugin API (for [[developing standard|http://dev.w3.org/csswg/css3-ui/#text-overflow]])
-* **[[Regions.js|http://ricardrobin.github.com/Regions.js/]]** by Robin Ricard
-  * CSS3-regions via jQuery plugin API (for [[developing standard|http://dev.w3.org/csswg/css3-regions/]])
 * **[[borderBoxModel|https://github.com/albertogasparin/borderBoxModel]]** by Alberto Gasparin
   * `box-sizing: border-box;` javascript polyfill for IE6+
 * **[[box-sizing-polyfill|https://github.com/Schepp/box-sizing-polyfill]]** by Christian "Schepp" Schaefer
   * `box-sizing: border-box;` for IE6 and IE7 via Microsoft's proprietary CSS behavior / .htc-script
 * **[[Borderbox for Compass|https://github.com/doctyper/compass-borderbox]]** by Richard Herrera
   * `box-sizing: border-box;` polyfill for SASS/Compass. Outputs equivalent CSS for IE6 & 7
-* **[[Units|https://github.com/heygrady/Units]]** by Grady Kuhnline
-  * Units is a JavaScript library for converting between angle and length units (including the 'rem' unit). Both are intended for use within other libraries that need to convert between acceptable CSS units when creating polyfills.
-* **[vminpoly](https://github.com/saabi/vminpoly)** by Sebastian Ferreyra 
-  * A polyfill for CSS units vw, vh & vmin. 
-* **[[cssMinMax|https://github.com/indyarmy/jquery.cssMinMax.plugin]]** by Russ Porosky
-  * `min()` and `max()` jQuery plugin polyfill
-  * Includes JSCSSP, so it's a bit large
-* **[[jQuery.object-fit.js|https://github.com/steveworkman/jquery-object-fit]]** by Steve Workman (fork of Simon Schmid's work)
-  * CSS3 object-fit via jQuery plugin API. Currently supports: ```object-fit: contain|cover;``` (for [[developing standard|http://dev.w3.org/csswg/css3-images/#object-fit]])
-* **[[Polyfilter - a CSS Filters Polyfill|https://github.com/Schepp/CSS-Filters-Polyfill]]** by Christian "Schepp" Schaefer
-  * CSS filter effects for Chrome 20+, Safari 6+, Firefox 4+, IE 6 - 9 and some mobile browsers.
-* **[[CSS Regions Polyfill|http://adobe-webplatform.github.com/css-regions-polyfill/]]** - by Mihai Corlan & Razvan Caliman
-  * JavaScript library for enabling support for CSS Regions proposal. Attention: work in progress!
 
-## CSS3 Media Queries
+## CSS, responsive design modules
+
+#### Media Queries, [spec](http://www.w3.org/TR/css3-mediaqueries/)
 * **[[css3-mediaqueries-js |http://code.google.com/p/css3-mediaqueries-js/]]**
 * **[[Respond |https://github.com/scottjehl/Respond]]** by Scott Jehl
   * A fast & lightweight polyfill for min/max-width CSS3 Media Queries (for IE 6-8, and more)
@@ -427,18 +426,46 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[jQuery Media Helpers | https://github.com/scottjehl/jQuery-Media-Helpers]]** by Scott Jehl
   * Some media query and cross-browser responsive design helpers, abstracted from jQuery Mobile
 
-## CSS4 Selectors
-* **[[cssParentSelector |http://demo.idered.pl/jQuery.cssParentSelector/]]** by Kasper Mikiewicz
-* **[[CSS3/4 querySelectorAll and matches polyfill |https://github.com/termi/CSS_selector_engine]]** by Егор Халимоненко. Pure JS with optional IE6/7 support. Currently CSS4 Selector API supporting:
-  * subject of a selector: "div! a[href*=twitter]"
-  * :scope pseudo-class: ":scope>*:nth-child(2n+1)"
-  * nodesRef: ``document.querySelector("a", <div>)`` -> ``<a>`` child of ``<div>``
-
-## CSS4 -image-set on `<img>` elements
-* **[[-image-set on img elements |https://github.com/fabdrol/retina-img-set]]** by Fabian Tollenaar
-
-## [CSS interface](http://www.w3.org/TR/css3-conditional/#CSS-interface)
+#### Conditional rules, [spec](http://www.w3.org/TR/css3-conditional/)
 * **[[CSS.supports polyfill | https://github.com/termi/CSS.supports/]]** by Егор Халимоненко
+
+## CSS, text modules
+
+#### Text decoration, [spec](http://www.w3.org/TR/css-text-decor-3/)
+* **[[jQuery Text Shadow|https://github.com/heygrady/textshadow]]** by heygrady
+  * Text-shadow action via jQuery plugin API
+
+## CSS, layout modules
+
+#### Multi-column Layout, [spec](http://www.w3.org/TR/css3-multicol/)
+* **[[CSS3 - Multi Column |http://www.csscripting.com/css-multi-column/]]** by Cédric Savarese
+  * Supports: column-count, column-width, column-gap, column-rule
+
+#### Flexible Box Layout, [spec](http://www.w3.org/TR/css3-flexbox/)
+* **[[Flexie |http://github.com/doctyper/flexie]]** by Richard Herrera
+  * Flexible box model - _old spec from 2009_. (flexbox) Supports: box-orient, box-align, box-direction, box-pack, box-flex, box-ordinal-group
+
+#### Grid Layout, [spec](http://www.w3.org/TR/css3-grid-layout/)
+* **[[Grid Layout Polyfill |https://github.com/codler/Grid-Layout-Polyfill]]** by Han Lin Yap
+
+#### Template Layout, [spec](http://www.w3.org/TR/css3-layout/)
+* **[[CSS Template Layout jQuery plug-in |http://css-template-layout.googlecode.com]]** by Alexis Deveria
+
+### Regions, [spec](http://www.w3.org/TR/css3-regions/)
+* **[[Regions.js|http://ricardrobin.github.com/Regions.js/]]** by Robin Ricard
+  * CSS3-regions via jQuery plugin API (for [[developing standard|http://dev.w3.org/csswg/css3-regions/]])
+* **[[CSS Regions Polyfill|http://adobe-webplatform.github.com/css-regions-polyfill/]]** - by Mihai Corlan & Razvan Caliman
+  * JavaScript library for enabling support for CSS Regions proposal. Attention: work in progress!
+
+## CSS, effects modules
+
+#### Transforms, [spec](http://www.w3.org/TR/css3-transforms/)
+* **[[Transformie |https://github.com/pbakaus/transformie]]** by Paul Bakaus
+* **[[CSS Sandpaper |http://www.useragentman.com/blog/2010/03/09/cross-browser-css-transforms-even-in-ie/]]** by Zoltan Hawryluk
+
+#### Filter Effects, [spec](http://www.w3.org/TR/filter-effects/)
+* **[[Polyfilter - a CSS Filters Polyfill|https://github.com/Schepp/CSS-Filters-Polyfill]]** by Christian "Schepp" Schaefer
+  * CSS filter effects for Chrome 20+, Safari 6+, Firefox 4+, IE 6 - 9 and some mobile browsers.
 
 ## Microdata API
 * **[[microdatajs | http://gitorious.org/microdatajs]]** by Philip Jägenstedt
