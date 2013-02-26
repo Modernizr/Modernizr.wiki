@@ -294,6 +294,8 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[MathJax|http://www.mathjax.org/]]**
 
 ## (Web) Audio (Data) API
+* [WAAPISim](https://github.com/g200kg/WAAPISim) by g200kg
+  * Uses Audio Data API in Firefox. Falls back to Flash in Opera, IE.
 * [[XAudioJS |https://github.com/grantgalitz/XAudioJS]] by Grant Galitz
   * Audio sample stream output thin-abstraction library that supports mono and stereo audio, as well as resampling the audio stream.
   * Supports the Mozilla Audio Data API, Web Audio API, Adobe Flash 10, real-time WAV PCM Data URI generation
