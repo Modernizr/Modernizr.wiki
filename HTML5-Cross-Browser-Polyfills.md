@@ -356,11 +356,11 @@ Looking for a way to conditionally load these scripts client-side based on featu
   * Allows array-like accessors on strings created via ```new String()``` (admittedly, not very useful)
 
 ## ECMAScript 6 (Harmony)
-* **[[ECMAScript 6 polyfil |https://github.com/monolithed/ECMAScript-6]]** by Alexander Guinness.
 * **[[es6-shim |http://github.com/paulmillr/es6-shim/]]** by Paul Miller.
 * **[[WeakMap, Map, Set, HashMap - ES6 Collections |https://github.com/Benvie/ES6-Harmony-Collections-Shim]]** by Brandon Benvie.
 * **[[ES6 Map Shim |https://github.com/eriwen/es6-map-shim]]** by Eric Wendelin.
   * Destructive shim that follows the latest specification as closely as possible.
+* **[[ECMAScript 6 polyfil |https://github.com/monolithed/ECMAScript-6]]** by Alexander Guinness.
 * **[[Function.create |https://github.com/walling/Function.create.js]]** by Bjarke Walling.
 
 ## CSS Prefix generators
@@ -533,6 +533,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 ## Everything!
 
+* **[[console-polyfill|https://github.com/paulmillr/console-polyfill]]** by Paul Miller. Adds no-operation console methods to environments where console is not available. Basically makes console safe to use.
 * **[[Google Chrome Frame |http://code.google.com/chrome/chromeframe/]]**
   * Not exactly a feature shim, but... well... It'll help. :)
 * **[[ie7.js, ie8.js, ie9.js |http://code.google.com/p/ie7-js/]]** by Dean Edwards
