@@ -426,6 +426,8 @@ Looking for a way to conditionally load these scripts client-side based on featu
   * A standardized way to check media query matching in script.
 * **[[jQuery Media Helpers | https://github.com/scottjehl/jQuery-Media-Helpers]]** by Scott Jehl
   * Some media query and cross-browser responsive design helpers, abstracted from jQuery Mobile
+* **[pointeraccuracy.js](https://github.com/n-fuse/pointeraccuracy.js)** by n-fuse
+  * Implementation of the 'pointer' media query
 
 #### Conditional rules, [spec](http://www.w3.org/TR/css3-conditional/)
 * **[[CSS.supports polyfill | https://github.com/termi/CSS.supports/]]** by Егор Халимоненко
@@ -517,7 +519,6 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[screenfull.js](https://github.com/sindresorhus/screenfull.js)** - Simple wrapper for cross-browser usage of the JavaScript Fullscreen API
 * ``<marquee scrollamount="100%">blink</marquee>`` - HTML-only polyfill for the no longer supported ``<blink>`` element.
 * **[rsvp.js](https://github.com/tildeio/rsvp.js)** - Implementation of Promises/A with mixin for turning objects into event targets.
-* **[pointeraccuracy.js](https://github.com/n-fuse/pointeraccuracy.js)** - Implementation of the 'pointer' media query
 
 ## Mixed!
 
