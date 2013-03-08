@@ -517,6 +517,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[screenfull.js](https://github.com/sindresorhus/screenfull.js)** - Simple wrapper for cross-browser usage of the JavaScript Fullscreen API
 * ``<marquee scrollamount="100%">blink</marquee>`` - HTML-only polyfill for the no longer supported ``<blink>`` element.
 * **[rsvp.js](https://github.com/tildeio/rsvp.js)** - Implementation of Promises/A with mixin for turning objects into event targets.
+* **[pointeraccuracy.js](https://github.com/n-fuse/pointeraccuracy.js)** - Implementation of the 'pointer' media query
 
 ## Mixed!
 
