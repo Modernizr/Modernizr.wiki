@@ -329,6 +329,10 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[DOM Keyboard Event Level 3 polyfill](https://github.com/termi/DOM-Keyboard-Event-Level-3-polyfill)** with optional IE6-8 support, by Егор Халимоненко
 * **[DOMImplementation.prototype.createDocument](https://gist.github.com/4274369)**
 
+## Pointer Events
+* **[Hand.js](http://handjs.codeplex.com/)** by DeltaKosh
+  * Implements the [Pointer Events](http://www.w3.org/Submission/pointer-events/)
+
 ## DOM Range and Selection
 * **[Rangy](http://code.google.com/p/rangy)** by Tim Down.
   * Implements [DOM Range and Selection](http://html5.org/specs/dom-range.html) APIs in IE < 9.
