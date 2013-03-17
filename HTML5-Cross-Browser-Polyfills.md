@@ -367,6 +367,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
   * Destructive shim that follows the latest specification as closely as possible.
 * **[[ECMAScript 6 polyfil |https://github.com/monolithed/ECMAScript-6]]** by Alexander Guinness.
 * **[[Function.create |https://github.com/walling/Function.create.js]]** by Bjarke Walling.
+* **[[String.prototype.contains |https://github.com/robertkowalski/contains.js]]** by Robert Kowalski.
 
 ## CSS Prefix generators
 
