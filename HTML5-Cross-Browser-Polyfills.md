@@ -446,8 +446,9 @@ Looking for a way to conditionally load these scripts client-side based on featu
 ## CSS, layout modules
 
 #### Multi-column Layout, [spec](http://www.w3.org/TR/css3-multicol/)
-* **[[CSS3 - Multi Column |http://www.csscripting.com/css-multi-column/]]** by Cédric Savarese
+* **[[CSS3 - Multi Column |https://github.com/BetleyWhitehorne/CSS3MultiColumn]]** Updated for HTML5 tags
   * Supports: column-count, column-width, column-gap, column-rule
+ **[[Original by |http://www.csscripting.com/css-multi-column/]]** by Cédric Savarese
 
 #### Flexible Box Layout, [spec](http://www.w3.org/TR/css3-flexbox/)
 * **[[Flexie |http://github.com/doctyper/flexie]]** by Richard Herrera
