@@ -508,6 +508,10 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[Page Visibility shim for jQuery|https://github.com/mathiasbynens/jquery-visibility]]** by Mathias Bynens
   * The [[HTML5 Page Visibility API|http://www.w3.org/TR/page-visibility/]] allows you to determine whether your web page is visible to the user, is hidden in background tab or is prerendering. visibility.js deals with vendor-prefixes and provides a fallback for browsers without this API by assuming the page is always visible. However, this is a wrapper more than a polyfill.
 
+## Web Performance
+
+* **[[UserTiming.js|https://github.com/nicjansma/usertiming.js]]** by Nic Jansma
+
 ## Hyphenation
 
 * **[[hyphenator|http://code.google.com/p/hyphenator/]]** by Mathias Nater 
