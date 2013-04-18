@@ -315,7 +315,9 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 ## Cross-Origin Resource Sharing (CORS)<a id="CORS"/>
 * **[[pmxdr |http://purl.eligrey.com/github/pmxdr]]** by Eli Grey.
-  * Implements a cross-domain XHR. Note that sites being requested must have a pmxdr host.
+  * Implements a cross-domain XHR with postMessage. Note that sites being requested must have a pmxdr host.
+* **[[libxdr |http://purl.eligrey.com/github/libxdr]]** by Eli Grey.
+  * Implements a cross-domain XMLHttpRequest drop-in using pmxdr.
 * **[[postmessage-proxied-xhr (PPX) |https://github.com/toolness/postmessage-proxied-xhr/#readme]]** by Atul Varma.
 * **[[flXHR |http://flxhr.flensed.com/]]** by Kyle Simpson
   * Provides XHR API using Flash transport mechanism. Target server must have a crossdomain.xml policy file.
