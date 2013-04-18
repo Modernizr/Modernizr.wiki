@@ -109,6 +109,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[LocalStorageDB.js |https://github.com/easy-designs/LocalStorageDB.js]]**   *Non-html5 api*
 
 ## Web Forms
+* **[Range Input](http://jquerytools.org/demos/rangeinput/index.html)**
 * **[Webshims Lib](http://afarkas.github.com/webshim/demos/)** Several Polyfills including Constraint Validation and several input-widgets by Alexander Farkas
 * **[[H5F |http://github.com/ryanseddon/H5F]]** by Ryan Seddon
 * **[[webforms2|https://github.com/westonruter/webforms2]]** by Weston Ruter
