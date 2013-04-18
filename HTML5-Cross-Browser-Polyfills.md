@@ -253,8 +253,9 @@ Looking for a way to conditionally load these scripts client-side based on featu
 ## File API
 * **[[dropfile.js|https://github.com/MrSwitch/dropfile]]** by Andrew Dodson
   * Creates the FileReader part of the [FileAPI](http://www.w3.org/TR/FileAPI/) via silverlight for drag and drop files
-* **[[FileSaver.js|https://github.com/eligrey/FileSaver.js]]** by eli grey
-  * incl BlobBuilder shim
+* **[[FileSaver.js|https://github.com/eligrey/FileSaver.js]]** by Eli Grey
+  * Implements `saveAs()`
+  * Includes BlobBuilder shim
 * **[[FileReader.js|https://github.com/Jahdrien/FileReader]]** by Jahdrien
   * Creates FileReader and FileAPI using Flash, jQuery and jQuery UI
   * No drag and drop support!
