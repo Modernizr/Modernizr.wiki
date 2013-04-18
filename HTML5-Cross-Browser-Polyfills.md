@@ -234,7 +234,6 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 ## `dataset` property (for use with custom `data-*` attributes)
 
-* **[`dataset` fallback](http://eligrey.com/blog/post/html-5-dataset-support)** by Eli Grey
 * **[`dataset` fallback rewritten](https://gist.github.com/4093766#file_html5_dataset.js)** by Brett Zamir
 
 ## `<datalist>`
