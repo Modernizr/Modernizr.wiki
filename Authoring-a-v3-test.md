@@ -88,7 +88,8 @@ define(['Modernizr', 'createElement', 'test/canvas'], function( Modernizr, creat
 });
 ```
 
-* Refer to these dependencies by prefixing with `test/`
+* Refer to these dependencies by prefixing with `test/`, followed by the path to the detect
+    * e.g. to depend on `adownload`, you'd use `'test/a/download'`
 * By convention, these should always come after other dependencies
 * Detects don't have a return value, so you can omit them from the arguments list of the module
 * You can access the result of this dependency within the module via the `Modernizr` object; e.g.:
