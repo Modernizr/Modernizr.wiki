@@ -34,7 +34,7 @@ This is a parseable comment containing a JSON object of information about the te
 The available fields are:
 
 |     Name    |      Type      |                                                                                                   Description                                                                                                   |
-|-------------|----------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|:-----------:|:--------------:|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | `aliases`   | array          | Alternative aliases for this test                                                                                                                                                                               |
 | `async`     | Boolean        | Whether or not this test is asynchronous (i.e. uses `Modernizr.addAsyncTest()`)                                                                                                                                 |
 | `caniuse`   | string         | The equivalent feature name at [caniuse.com](http://caniuse.com)                                                                                                                                                |
