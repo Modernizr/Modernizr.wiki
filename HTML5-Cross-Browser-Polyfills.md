@@ -514,6 +514,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 ## Web Performance
 
 * **[[UserTiming.js|https://github.com/nicjansma/usertiming.js]]** by Nic Jansma
+* **[`performance.now()`](https://gist.github.com/paulirish/5438650)** by Paul Irish
 
 ## Hyphenation
 
