@@ -319,7 +319,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[libxdr |http://purl.eligrey.com/github/libxdr]]** by Eli Grey.
   * Implements a CORS XMLHttpRequest drop-in using pmxdr.
 * **[[postmessage-proxied-xhr (PPX) |https://github.com/toolness/postmessage-proxied-xhr/#readme]]** by Atul Varma.
-* **[[flXHR |http://flxhr.flensed.com/]]** by Kyle Simpson
+* **[[flXHR |https://github.com/flensed/flXHR]]** by Kyle Simpson
   * Provides XHR API using Flash transport mechanism. Target server must have a crossdomain.xml policy file.
 
 ## DOM
