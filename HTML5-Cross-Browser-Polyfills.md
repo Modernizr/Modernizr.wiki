@@ -371,6 +371,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[ECMAScript 6 polyfil |https://github.com/monolithed/ECMAScript-6]]** by Alexander Guinness.
 * **[[Function.create |https://github.com/walling/Function.create.js]]** by Bjarke Walling.
 * **[[String.prototype.contains |https://github.com/robertkowalski/contains.js]]** by Robert Kowalski.
+* **[Object.observe() shim](https://github.com/KapIT/observe-shim)** by Kap IT
 
 ## CSS Prefix generators
 
