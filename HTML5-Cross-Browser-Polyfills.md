@@ -41,7 +41,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 ## Web Storage (LocalStorage and SessionStorage)
 * **[[storage polyfill |http://www.calormen.com/polyfill/#storage]]** by Joshua Bell
-* **[[CupCake.js |http://www.rivindu.com/p/cupcakejs.html]]** by Rivindu Perera * Support both local and session storages with one API
+* **[[CupCake.js |http://www.rivindu.com/p/cupcakejs.html]]** by **[[Rivindu Perera |http://www.linkedin.com/in/rivinduperera]]** *Support both local and session storages with one generic API
 * **[[storage polyfill |http://gist.github.com/350433]]** by Remy Sharp
 * **[[sessionstorage |http://code.google.com/p/sessionstorage/]]** by Andrea Giammarchi 
 * **[[Amplify.js |http://amplifyjs.com/]]** by appendTo 
