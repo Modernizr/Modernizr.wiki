@@ -105,6 +105,8 @@ if (!Modernizr.canvas) {
 
 A test declaration either takes the form of a call to `Modernizr.addTest()` or `Modernizr.addAsyncTest()`, for synchronous and asynchronous tests respectively.
 
+This should be the only thing in the direct scope of the `define()` module declaration.
+
 ### Synchronous tests
 
 `Modernizr.addTest()` takes 2 arguments:
