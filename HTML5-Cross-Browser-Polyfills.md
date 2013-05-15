@@ -396,7 +396,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 #### Values and Units, [spec](http://www.w3.org/TR/css3-values/)
 * **[[CSS3 - REM Unit conversion |https://github.com/chuckcarpenter/REM-unit-polyfill]]** by Chuck Carpenter and Lucas Serven
-  * Evaluates stylesheets for REM declarations, converts them to pixels and appends to the HEAD. Has no dependancies, but can easily be implemented with Modernizr/Yepnope for loading. 
+  * Evaluates stylesheets for REM declarations, converts them to pixels and appends to the HEAD. Has no dependencies, but can easily be implemented with Modernizr/Yepnope for loading. 
 * **[[Units|https://github.com/heygrady/Units]]** by Grady Kuhnline
   * Units is a JavaScript library for converting between angle and length units (including the 'rem' unit). Both are intended for use within other libraries that need to convert between acceptable CSS units when creating polyfills.
 * **[vminpoly](https://github.com/saabi/vminpoly)** by Sebastian Ferreyra 
