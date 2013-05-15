@@ -324,7 +324,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
   * Provides XHR API using Flash transport mechanism. Target server must have a crossdomain.xml policy file.
 
 ## DOM
-* **[Flow](http://flowjs.com)** implements DOM3 in IE6+
+* **[Flow](https://code.google.com/p/flowjs/)** implements DOM3 in IE6+
 * **[DOM-shim](https://github.com/Raynos/DOM-shim)** implements [DOM4](http://dvcs.w3.org/hg/domcore/raw-file/tip/Overview.html) in IE8+
 * **[DOM4](https://github.com/WebReflection/dom4#dom4)** new methods: prepend, append, before, after, replace and remove W3C Draft compatible and fully tested
 * **[`document.head`](http://mathiasbynens.be/notes/document-head)**
