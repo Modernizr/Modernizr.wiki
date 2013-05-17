@@ -32,8 +32,8 @@ Looking for a way to conditionally load these scripts client-side based on featu
 ## Canvas
 * **[[FlashCanvas |http://flashcanvas.net/]]** by Shinya Muramatsu
   * Reported to have [[33x better performance|https://github.com/paulirish/lazyweb-requests/issues#issue/21]] than excanvas
-* **[[excanvas |http://code.google.com/p/explorercanvas/]]** by google, erik arvidsson
-* **[[slcanvas project|http://slcanvas.codeplex.com]]** ([[Original Silverlight bridge |http://blogs.msdn.com/b/delay/archive/2009/08/24/using-one-platform-to-build-another-html-5-s-canvas-tag-implemented-using-silverlight.aspx]], [[demo page|http://paulirish.com/work/canvasShims/]])
+* **[[excanvas |http://code.google.com/p/explorercanvas/]]** by Google, Erik Arvidsson
+* **[[slcanvas project|http://slcanvas.codeplex.com]]** ([[Original Silverlight bridge |http://blogs.msdn.com/b/delay/archive/2009/08/24/using-one-platform-to-build-another-html-5-s-canvas-tag-implemented-using-silverlight.aspx]])
 * **[[canvas-text |http://code.google.com/p/canvas-text/]]** 
   * Only necessary for canvastext in IE, really
 * **[[fxCanvas|http://burzak.com/proj/fxcanvas/]]**
@@ -52,7 +52,6 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[ssw |http://github.com/molily/javascript-client-side-session-storage]]** by Matthias Schäfer
 * **[[$.store |https://github.com/medialize/jQuery-store]]** by Rodney Rehm
 * **[[lawnchair |https://github.com/brianleroux/lawnchair]]** by Brian Leroux
-* **[[webstorage |http://github.com/TrippingTheBits/webStorage]]** by Ryan Westphal
 * **[[store.js |https://github.com/marcuswestin/store.js]]** by Marcus Westin
 * **[[PersistJS |http://pablotron.org/?cid=1557]]** by Paul Duncan
 * **[[Squirrel.js |https://github.com/easy-designs/Squirrel.js]]** by Aaron Gustafson
@@ -62,7 +61,6 @@ Looking for a way to conditionally load these scripts client-side based on featu
   * Enables for print use, as well
 * **[[innerShiv |http://jdbartlett.github.com/innershiv/]]** by Joe Bartlett
   * Enables elements for innerHTML use (deprecated, replaced by html5shiv)
-
 
 ## Video
 * **[[html5media |http://github.com/etianen/html5media]]** 
@@ -136,8 +134,6 @@ Looking for a way to conditionally load these scripts client-side based on featu
 <br/> - Requires a label for every input, or the placeholder won't work
 * **[Placeholder jQuery plugin](http://github.com/mathiasbynens/jquery-placeholder)** by Mathias Bynens
 * **[Placeholder Enhanced](https://github.com/dciccale/placeholder-enhanced)** by Denis Ciccale
-* **[[jQuery-Placeholder |http://github.com/danielstocks/jQuery-Placeholder]]** by Daniel Stocks
-* **[[jquery html5 placeholder |http://github.com/miketaylr/jQuery-html5-placeholder]]** by miketaylr (Not touch input's value)
 * **[jquery-placeholder](https://github.com/diy/jquery-placeholder)** by Brian Reavis (doesn't set input's value)
 * **[jquery.HTML5Support](https://github.com/amiel/html5support)** (supports placeholder and autofocus) by Amiel Martin
 * **[jquery.placeholder.js](https://github.com/serby/jquery.placeholder.js)** by Paul Serby
@@ -151,7 +147,6 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * *(Personally I can't think of a good reason to use fake workers... Just sayin')*
 * **[[fakeworker |http://code.google.com/p/fakeworker-js/]]**
 * **[[web worker api shim |http://html5-shims.googlecode.com/svn/trunk/demo/workers.html]]**
-
 
 ## Web Sockets
 * **[[SockJS | https://github.com/sockjs/sockjs-client]]** by Marek Majkowski
@@ -170,7 +165,6 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[DataChannel polyfill|https://github.com/piranna/DataChannel-polyfill]]** by Jesús Leganés Combarro "Piranna"
   * Add support for WebRTC DataChannels using a WebSockets proxy server as backend
 
-
 ## Geo-Location
 * **[Webshims Lib](https://github.com/aFarkas/webshim/blob/master/demos/demos/geolocation.html)** by Alexander Farkas
 * [geolocation polyfill](http://www.calormen.com/polyfill/#geo) by Joshua Bell
@@ -188,7 +182,6 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[offline-event.js |https://github.com/remy/polyfills/blob/master/offline-events.js]]** by Remy Sharp (Opera not supported, and Safari doesn't update navigator.onLine property)
 * **[[heyoffline.js |http://oskarkrawczyk.github.com/heyoffline.js]]** by oskarkrawczyk
 
-
 ### HTML5 History API (pushState, replaceState, popState)
 * **[[History.js|https://github.com/balupton/history.js]]** by Benjamin Lupton - (optional hashchange fallback for HTML4 browsers) 
 * **[[HTML5-History-API|https://github.com/devote/HTML5-History-API]]** by Dmitriy Pakhtinov - lightweight and fully standardize compliant implementation of History API with IE6+ support and *hashchange* implementation
@@ -198,12 +191,9 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[hashchange jQuery event |http://benalman.com/projects/jquery-hashchange-plugin/]]** by Ben Alman
 * **[[HistoryManager Mootools Plugin |http://mootools.net/forge/p/historymanager/]]** by Arieh Glazer
 * **[[SWFAddress |http://www.asual.com/swfaddress/]]** (popular among Flash developers) & **[[jQuery Address |http://www.asual.com/jquery/address/]]** by Asual DZZD
-* **[[jQuery History Plugin|https://balupton.com/projects/jquery-history]]** by Benjamin Lupton
 * **[[jQuery Ajaxy|http://balupton.com/projects/jquery-ajaxy]]** by Benjamin Lupton
 * **[[Hasher|https://github.com/millermedeiros/hasher/]]** by Miller Medeiros
 * **[[sHistory|https://github.com/tatsh/sHistory]]** by Andrew Udvare
-
-
 
 ## EventSource
 * **[[EventSource |https://github.com/remy/polyfills/blob/master/EventSource.js]]** by Remy Sharp
@@ -271,19 +261,15 @@ Looking for a way to conditionally load these scripts client-side based on featu
   * Simple shim (for IE10 current Chrome and FireFox)
 
 ## Binary and Typed data
-
 * **[[jDataView|https://github.com/vjeux/jDataView/]]** by vjeux
   * DataView polyfill for structured data
 * [Typed Arrays](http://www.calormen.com/polyfill/#typedarray) by Joshua Bell
 
 ## Base64 (`window.atob` and `window.btoa`)
-
 * [David Chambers' `window.btoa` and `window.atob` polyfill](https://github.com/davidchambers/Base64.js)
 * [Base64 with concatenated strings support and some testing](https://gist.github.com/1284012)
 
-
 ## WebRTC/getUserMedia()
-
 * [[getUserMedia.js |https://github.com/addyosmani/getUserMedia.js]] by Addy Osmani provides a cross-browser shim for getUserMedia() camera access.
 
 ## WebGL
@@ -375,7 +361,6 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[Object.observe() shim](https://github.com/KapIT/observe-shim)** by Kap IT
 
 ## CSS Prefix generators
-
 * **[[cssFx|http://imsky.github.com/cssFx/]]** - by Ivan Malopinsky
   * Standalone, lightweight, client-side JS; supports almost all CSS3 properties
 * **[[CSS Crush|http://the-echoplex.net/csscrush/]]**
@@ -466,10 +451,8 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[CSS Template Layout jQuery plug-in |http://css-template-layout.googlecode.com]]** by Alexis Deveria
 
 ### Regions, [spec](http://www.w3.org/TR/css3-regions/)
-* **[[Regions.js|http://ricardrobin.github.com/Regions.js/]]** by Robin Ricard
-  * CSS3-regions via jQuery plugin API (for [[developing standard|http://dev.w3.org/csswg/css3-regions/]])
 * **[[CSS Regions Polyfill|http://adobe-webplatform.github.com/css-regions-polyfill/]]** - by Mihai Corlan & Razvan Caliman
-  * JavaScript library for enabling support for CSS Regions proposal. Attention: work in progress!
+  * JavaScript library for enabling support for [[CSS Regions proposal|http://dev.w3.org/csswg/css3-regions/]]. Attention: work in progress!
 
 ## CSS, effects modules
 
@@ -507,7 +490,6 @@ Looking for a way to conditionally load these scripts client-side based on featu
   * Javascript that interprets SWFs live. Plays only SWF1 files completely, as well as most of the SWF2 features.
 
 ## Visibility
-
 * **[[Visibility.js|https://github.com/ai/visibility.js]]** by Andrey Sitnik
 * **[[visibly.js|https://github.com/addyosmani/visibly.js]]** by Addy Osmani
 * **[[Page Visibility shim for jQuery|https://github.com/mathiasbynens/jquery-visibility]]** by Mathias Bynens
@@ -519,16 +501,10 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[`performance.now()`](https://gist.github.com/paulirish/5438650)** by Paul Irish
 
 ## Hyphenation
-
 * **[[hyphenator|http://code.google.com/p/hyphenator/]]** by Mathias Nater 
   * [[CSS3|http://www.w3.org/TR/css3-text/#hyphenation]] defines six properties and an at-rule that influence hyphenation.  `hyphenator` is a JavaScript implementation with pattern files for many languages.
 
-## Media Capture
-
-* **[[mediacapture.js|https://github.com/juandelortega/mediacapture.js]]** by João Martins
-
 ## Other
-
 * **[`requestAnimationFrame`](http://paulirish.com/2011/requestanimationframe-for-smart-animating/)** by Erik Möller
 * **[iScroll](https://github.com/cubiq/iscroll)** - The overflow:scroll for mobile webkit
 * **[`RadioNodeList` polyfill](https://gist.github.com/1647489)**
@@ -559,7 +535,6 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[ie7.js, ie8.js, ie9.js |http://code.google.com/p/ie7-js/]]** by Dean Edwards
   * A JavaScript library to make MSIE behave like a modern browser.  Many fixes including PNG transparency, CSS styles/selectors, rendering bug fixes, etc.
 * **[[CSS3PIE|http://css3pie.com/]]**
-
 
 ## Contributors
 
