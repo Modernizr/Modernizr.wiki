@@ -8,7 +8,7 @@ In Modernizr 3, we use a new [AMD](https://github.com/amdjs/amdjs-api/wiki/AMD) 
 * Add it to the correct location inside of `/feature-detects/` and its subfolders.
 * Add a metadata block and documentation block
 
-See the detect for the `a[download]` attribute [here](/Modernizr/Modernizr/blob/master/feature-detects/a/download.js) for an example.
+[EXAMPLE](/Modernizr/Modernizr/blob/master/feature-detects/a/download.js)
 
 ## Structure
 
