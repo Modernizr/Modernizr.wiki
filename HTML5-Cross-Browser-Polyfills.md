@@ -247,6 +247,11 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[FileSaver.js|https://github.com/eligrey/FileSaver.js]]** by Eli Grey
   * Implements `saveAs()`
   * Includes BlobBuilder shim
+* **[[mOxie|https://github.com/moxiecode/moxie]]** Polyfill pulled out from Plupload
+  * FileReader, drag and drop
+  * XHR2 shim for storing on IE<10, FormData
+  * Flash fallback
+  * File input 'overlay'
 * **[[FileReader.js|https://github.com/Jahdrien/FileReader]]** by Jahdrien
   * Creates FileReader and FileAPI using Flash, jQuery and jQuery UI
   * No drag and drop support!
