@@ -509,6 +509,11 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[hyphenator|http://code.google.com/p/hyphenator/]]** by Mathias Nater 
   * [[CSS3|http://www.w3.org/TR/css3-text/#hyphenation]] defines six properties and an at-rule that influence hyphenation.  `hyphenator` is a JavaScript implementation with pattern files for many languages.
 
+## GamePad API
+
+* **[[JavaScript Joystick|https://code.google.com/p/javascript-joystick/]]** by Carl Woffenden
+* **[[Boomstick|https://github.com/STRd6/Boomstick]]** by Daniel X. Moore
+
 ## Other
 * **[`requestAnimationFrame`](http://paulirish.com/2011/requestanimationframe-for-smart-animating/)** by Erik Möller
 * **[iScroll](https://github.com/cubiq/iscroll)** - The overflow:scroll for mobile webkit
