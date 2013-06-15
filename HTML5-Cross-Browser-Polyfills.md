@@ -139,6 +139,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[jquery.placeholder.js](https://github.com/serby/jquery.placeholder.js)** by Paul Serby
 * **[Placeholders.js - An HTML5 placeholder attribute polyfill](https://github.com/jamesallardice/Placeholders.js)** by James Allardice (non-jQuery, works in IE6+, and also now allows for placeholders that don't disappear on focus)
 * **[placeholder-augment](https://github.com/jethrolarson/placeholder-augment)** by Jethro Larson (jQuery, IE6,  iPhone, android, etc. Placeholders don't disappear on focus.)
+* **[better-placeholder-polyfill](https://github.com/chemerisuk/better-placeholder-polyfill)** by Maksim Chemerisuk (doesn't require initialization for a dynamic content)
 
 ## Accessibility / ARIA
 * **[accessifyhtml5.js](https://github.com/yatil/accessifyhtml5.js)**
