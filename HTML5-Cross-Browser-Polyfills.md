@@ -275,7 +275,6 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 ## Base64 (`window.atob` and `window.btoa`)
 * [David Chambers' `window.btoa` and `window.atob` polyfill](https://github.com/davidchambers/Base64.js)
-* [Base64 with concatenated strings support and some testing](https://gist.github.com/1284012)
 
 ## WebRTC/getUserMedia()
 * [[getUserMedia.js |https://github.com/addyosmani/getUserMedia.js]] by Addy Osmani provides a cross-browser shim for getUserMedia() camera access.
