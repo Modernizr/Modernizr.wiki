@@ -62,7 +62,7 @@ When used on an `<a>`, this attribute signifies that ...
 */
 ```
 
-This will be extracted for documentation of this feature detect on the Modernizr website.
+This should contain documentation relevant to the user (rather than maintainer/implementation documentation) and will be extracted for documentation of this feature detect on the Modernizr website.
 
 ## AMD module declaration
 
