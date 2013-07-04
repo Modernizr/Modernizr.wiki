@@ -23,7 +23,6 @@ Looking for a way to conditionally load these scripts client-side based on featu
   * Fallback via VML, Canvas, Silverlight and Flash
 * **[[fabric.js |http://github.com/kangax/fabric.js]]** by kangax
   * Can render SVG via canvas
-* **[inline SVG polyfill](http://mstalfoort.posterous.com/inline-svg)** by mstalfoort
 
 ### SVG SMIL
 
