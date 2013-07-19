@@ -328,6 +328,8 @@ Looking for a way to conditionally load these scripts client-side based on featu
 ## Pointer Events
 * **[Hand.js](http://handjs.codeplex.com/)** by DeltaKosh
   * Implements the [Pointer Events](http://www.w3.org/Submission/pointer-events/) API
+* **[Pointer Events Polyfill](https://github.com/kmewhort/pointer_events_polyfill)** by Kent Mewhort.
+  * Implements *pointer-events: none* in IE and other non-supporting browsers.
 
 ## DOM Range and Selection
 * **[Rangy](http://code.google.com/p/rangy)** by Tim Down.
