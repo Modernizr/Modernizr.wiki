@@ -105,6 +105,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 ### Local Database Abstractions (non-HTML5 APIs, but useful)
 * **[[localStorageDB |https://github.com/knadh/localStorageDB]]**   *Non-html5 api*
 * **[[LocalStorageDB.js |https://github.com/easy-designs/LocalStorageDB.js]]**   *Non-html5 api*
+* **[[db.js |https://github.com/WebReflection/db#asyncstorage--a-developer-friendly-asynchronous-storage]]**   by Andrea Giammarchi *Non-html5 api*
 
 ## Web Forms
 * **[Range Input](http://jquerytools.org/demos/rangeinput/index.html)**
