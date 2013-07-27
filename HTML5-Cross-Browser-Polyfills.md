@@ -345,6 +345,9 @@ Looking for a way to conditionally load these scripts client-side based on featu
 ## XPath
 * **[js-xpath](http://nchc.dl.sourceforge.net/project/js-xpath/js-xpath/1.0.0/xpath.js)** provides document.evaluate/createNSResolver/createExpression and XPathResult/XPathNSResolver/XPathExpression support.
 
+## Arrays
+* **[[Array.prototype.slice | https://gist.github.com/brettz9/6093105]]** adds ability to treat DOM elements as arrays. This behavior is not required by any standard given that it applies to host object behavior (which is implementation-dependent), but it is not forbidden either.
+
 ## ECMAScript 5
 * Array.prototype methods from MDN: 
 **[[indexOf | https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/indexOf]]**, **[[lastIndexOf | https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/lastIndexOf]]**, **[[forEach | https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/forEach]]**, **[[every | https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/every]]**, **[[filter | https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/filter]]**, **[[some | https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/some]]**, **[[map | https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/map]]**, **[[reduce | https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/reduce]]**, **[[reduceRight | https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/reduceRight]]**
