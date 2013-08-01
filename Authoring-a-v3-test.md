@@ -62,7 +62,9 @@ When used on an `<a>`, this attribute signifies that ...
 */
 ```
 
-This should contain documentation relevant to the user (rather than maintainer/implementation documentation) and will be extracted for documentation of this feature detect on the Modernizr website.
+This should contain documentation relevant to the user and will be extracted for documentation of this feature detect on the Modernizr website.
+
+Maintainer/implementation documentation (i.e. how it works, why it's implemented how it is, etc) should be inline with the test code as usual.
 
 ## AMD module declaration
 
