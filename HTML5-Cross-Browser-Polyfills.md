@@ -131,9 +131,6 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 ### Web Forms : input placeholder
 
-* **[HTML5 placeholder polyfill](https://github.com/ginader/HTML5-placeholder-polyfill)** by Dirk Ginader (jQuery powered with a focus on accessibility) 
-<br/> - Option can be set so that [the label doesn't disappear on focus] (http://stackoverflow.com/questions/8574356/html5-placeholder-disappears-on-focus), only when entering text.
-<br/> - Requires a label for every input, or the placeholder won't work
 * **[Placeholder jQuery plugin](http://github.com/mathiasbynens/jquery-placeholder)** by Mathias Bynens
 * **[Placeholder Enhanced](https://github.com/dciccale/placeholder-enhanced)** by Denis Ciccale
 * **[jquery-placeholder](https://github.com/diy/jquery-placeholder)** by Brian Reavis (doesn't set input's value)
@@ -142,7 +139,8 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[Placeholders.js - An HTML5 placeholder attribute polyfill](https://github.com/jamesallardice/Placeholders.js)** by James Allardice (non-jQuery, works in IE6+, and also now allows for placeholders that don't disappear on focus)
 * **[placeholder-augment](https://github.com/jethrolarson/placeholder-augment)** by Jethro Larson (jQuery, IE6,  iPhone, android, etc. Placeholders don't disappear on focus.)
 * **[better-placeholder-polyfill](https://github.com/chemerisuk/better-placeholder-polyfill)** by Maksim Chemerisuk (doesn't require initialization for a dynamic content)
-* **[Placeholdr](https://github.com/vote539/placeholdr/blob/master/placeholdr.js)** by Shane Carr (less than 1KB, drop-in functionality, extends jQuery $.fn.val, empties placeholder text on form submit)
+* **[Placeholdr](https://github.com/vote539/placeholdr/blob/master/placeholdr.js)** by Shane Carr (less than 1KB, drop-in functionality, extends jQuery `$.fn.val`, empties placeholder text on form submit)
+* **[HTML5 placeholder polyfill](https://github.com/ginader/HTML5-placeholder-polyfill)** by Dirk Ginader (jQuery powered with a focus on accessibility)
 
 ## Accessibility / ARIA
 * **[accessifyhtml5.js](https://github.com/yatil/accessifyhtml5.js)**
