@@ -382,6 +382,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[CSS Agent|http://www.keithclark.co.uk/labs/cssagent/]]** by Keith Clark
   * A ASP.Net based CSS pre-processor for handling vendor prefixes, CSS variables and minification
 * **[[jQuery Css3 Finalize |https://github.com/codler/jQuery-Css3-Finalize]]** by Han Lin Yap
+* **[[-prefix-free|http://leaverou.github.io/prefixfree/]]** by Lea Verou
 
 ## CSS, core modules
 
