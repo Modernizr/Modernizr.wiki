@@ -551,8 +551,6 @@ Looking for a way to conditionally load these scripts client-side based on featu
 ## Everything!
 
 * **[[console-polyfill|https://github.com/paulmillr/console-polyfill]]** by Paul Miller. Adds no-operation console methods to environments where console is not available. Basically makes console safe to use.
-* **[[Google Chrome Frame |http://code.google.com/chrome/chromeframe/]]**
-  * Not exactly a feature shim, but... well... It'll help. :)
 * **[[ie7.js, ie8.js, ie9.js |http://code.google.com/p/ie7-js/]]** by Dean Edwards
   * A JavaScript library to make MSIE behave like a modern browser.  Many fixes including PNG transparency, CSS styles/selectors, rendering bug fixes, etc.
 * **[[CSS3PIE|http://css3pie.com/]]**
