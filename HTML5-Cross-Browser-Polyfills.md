@@ -347,7 +347,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 ## Arrays
 * **[[Array.prototype.slice | https://gist.github.com/brettz9/6093105]]** adds ability to treat DOM elements as arrays. This behavior is not required by any standard given that it applies to host object behavior (which is implementation-dependent), but it is not forbidden either.
-* **[[Array Generics | https://github.com/plusdude/array-generics]]** - Implementation of standard Array methods (introduced in ECMAScript 5th edition) and shorthand generics (JavaScript 1.8.5) Browser support: Internet Explorer 6+, Firefox 1+, Chrome, Safari, Opera.
+* **[[Array Generics | https://github.com/plusdude/array-generics]]** - Implementation of standard Array methods (introduced in ECMAScript 5th edition) and shorthand generics (JavaScript 1.8.5) Browser support: Internet Explorer 6+, Firefox 1.5+, Chrome, Safari, Opera.
 
 ## ECMAScript 5
 * Array.prototype methods from MDN: 
