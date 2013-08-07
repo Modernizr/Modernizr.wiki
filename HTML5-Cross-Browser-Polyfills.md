@@ -448,6 +448,11 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[jQuery Text Shadow|https://github.com/heygrady/textshadow]]** by heygrady
   * Text-shadow action via jQuery plugin API
 
+## CSS, font modules
+
+### Font events, [spec](http://dev.w3.org/csswg/css-font-load-events-3/)
+* **[[fontloader|https://github.com/bramstein/fontloader]]** by Bram Stein
+
 ## CSS, layout modules
 
 #### Multi-column Layout, [spec](http://www.w3.org/TR/css3-multicol/)
@@ -504,6 +509,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
   * Desktop app converts FLA to HTML+JS.
 * **[[Gordon|https://github.com/tobeytailor/gordon/wiki/]]** 
   * Javascript that interprets SWFs live. Plays only SWF1 files completely, as well as most of the SWF2 features.
+
 
 ## Visibility
 * **[[Visibility.js|https://github.com/ai/visibility.js]]** by Andrey Sitnik
