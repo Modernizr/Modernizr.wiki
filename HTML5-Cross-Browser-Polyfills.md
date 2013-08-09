@@ -531,6 +531,11 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[JavaScript Joystick|https://code.google.com/p/javascript-joystick/]]** by Carl Woffenden
 * **[[Boomstick|https://github.com/STRd6/Boomstick]]** by Daniel X. Moore
 
+## Media Fragments
+
+* **[[xywh.js|https://github.com/tomayac/xywh.js]]** Polyfill that lets you crop images and videos simply by using specific `x`, `y`, `w`(idth), and `h`(eight) parameters from their URIs. ﻿The library implements the [[spatial media fragments|http://www.w3.org/TR/media-frags/#naming-space]] dimension of the W3C Media Fragments URI specification.
+* **[[mediafragments.js|https://github.com/tomayac/Media-Fragments-URI]]** Polyfill that lets you place deep links into videos and audios simply by using a specific `t`(ime) parameter from their URIs. ﻿The library implements the [[temporal media fragments|http://www.w3.org/TR/media-frags/#naming-time]] dimension of the W3C Media Fragments URI specification.
+
 ## Other
 * **[`requestAnimationFrame`](http://paulirish.com/2011/requestanimationframe-for-smart-animating/)** by Erik Möller
 * **[iScroll](https://github.com/cubiq/iscroll)** - The overflow:scroll for mobile webkit
