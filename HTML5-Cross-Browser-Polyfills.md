@@ -373,6 +373,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[Function.create |https://github.com/walling/Function.create.js]]** by Bjarke Walling.
 * **[[String.prototype.contains |https://github.com/robertkowalski/contains.js]]** by Robert Kowalski.
 * **[Object.observe() shim](https://github.com/KapIT/observe-shim)** by Kap IT
+* **[[ES6 shim|https://github.com/inexorabletash/polyfill/blob/master/harmony.js]]** by inexorabletash
 
 ## CSS Prefix generators
 * **[[cssFx|http://imsky.github.com/cssFx/]]** - by Ivan Malopinsky
