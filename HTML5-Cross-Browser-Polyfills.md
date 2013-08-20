@@ -243,6 +243,10 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[Scoped Styles |http://github.com/thingsinjars/jQuery-Scoped-CSS-plugin]]** by Simon Madine
   * jQuery Plugin to enable the scoped attribute on style blocks so they only affect their parent element's children.
 
+## `<img srcset>`
+* **[[srcset plugin |https://github.com/culshaw/srcset]]** by Ian Culshaw
+  * vanilla polyfill to support `srcset` for `<img>` tags where `srcset` is not supported. Doesn't run in supported browsers.
+
 ## File API
 * **[[dropfile.js|https://github.com/MrSwitch/dropfile]]** by Andrew Dodson
   * Creates the FileReader part of the [FileAPI](http://www.w3.org/TR/FileAPI/) via silverlight for drag and drop files
