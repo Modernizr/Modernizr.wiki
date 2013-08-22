@@ -551,6 +551,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * ``<marquee scrollamount="100%">blink</marquee>`` - HTML-only polyfill for the no longer supported ``<blink>`` element.
 * **[rsvp.js](https://github.com/tildeio/rsvp.js)** - Implementation of Promises/A with mixin for turning objects into event targets.
 * **[pointeraccuracy.js](https://github.com/n-fuse/pointeraccuracy.js)** - Implementation of the 'pointer' media query
+* **[`scrollTo(x, y, 'smooth')`](https://github.com/iamdustan/smoothscroll)** – CSSOM View smooth scroll polyfill
 
 ## Mixed!
 
