@@ -149,6 +149,8 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * *(Personally I can't think of a good reason to use fake workers... Just sayin')*
 * **[[fakeworker |http://code.google.com/p/fakeworker-js/]]**
 * **[[web worker api shim |http://html5-shims.googlecode.com/svn/trunk/demo/workers.html]]**
+* **[[Simulated Web Workers |https://github.com/timdream/simworker]]** by Timothy Guan-tin Chien
+  * Web Workers for IEs and Mobile Safari; uses iframes to create separate environments for workers
 
 ## Web Sockets
 * **[[SockJS | https://github.com/sockjs/sockjs-client]]** by Marek Majkowski
