@@ -419,6 +419,8 @@ Looking for a way to conditionally load these scripts client-side based on featu
 #### Backgrounds and Borders, [spec](http://www.w3.org/TR/css3-background/)
 * **[[CSS3 PIE |http://css3pie.com/]]** by Jason Johnston
   * CSS3 decoration rendering for IE 6-9. Supports: border-radius, box-shadow, multiple backgrounds, linear gradients, border-image
+* **[[background-size polyfill|https://github.com/louisremi/background-size-polyfill]]** by Louis-Rémi Babé
+  * `background-size` for IE7 and IE8 via Microsoft's proprietary CSS behavior / .htc-script
 
 #### Basic user interface, [spec](http://www.w3.org/TR/css3-ui/)
 * **[[jQuery Text Overflow plugin|http://www.bramstein.com/projects/text-overflow/]]** by Devon Govett, Andrew A. Kononykhin, Micky Hulse
