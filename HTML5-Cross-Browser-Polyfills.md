@@ -350,6 +350,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 ## XPath
 * **[js-xpath](http://nchc.dl.sourceforge.net/project/js-xpath/js-xpath/1.0.0/xpath.js)** provides document.evaluate/createNSResolver/createExpression and XPathResult/XPathNSResolver/XPathExpression support.
+* **[wicked-good-xpath](https://code.google.com/p/wicked-good-xpath/)** rewrite of js-xpath with support for newer (>9) IE versions
 
 ## Arrays
 * **[[Array.prototype.slice | https://gist.github.com/brettz9/6093105]]** adds ability to treat DOM elements as arrays. This behavior is not required by any standard given that it applies to host object behavior (which is implementation-dependent), but it is not forbidden either.
