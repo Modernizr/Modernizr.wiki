@@ -313,6 +313,8 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[postMessage jquery plugin |http://benalman.com/projects/jquery-postmessage-plugin/]]** by Ben Alman.
 
 ## Cross-Origin Resource Sharing (CORS)<a id="CORS"/>
+* **[[XDomain |https://github.com/jpillora/xdomain]]** by Jaime Pillora
+  * Transparently enable cross-domain XMLHttpRequest by adding a small `proxy.html` on the destination domain*
 * **[[pmxdr |http://purl.eligrey.com/github/pmxdr]]** by Eli Grey.
   * Implements a CORS-compliant cross-domain XMLHttpRequest with postMessage. Note that sites being requested must have a pmxdr host.
 * **[[libxdr |http://purl.eligrey.com/github/libxdr]]** by Eli Grey.
