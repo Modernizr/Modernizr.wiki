@@ -394,6 +394,8 @@ Looking for a way to conditionally load these scripts client-side based on featu
   * A ASP.Net based CSS pre-processor for handling vendor prefixes, CSS variables and minification
 * **[[jQuery Css3 Finalize |https://github.com/codler/jQuery-Css3-Finalize]]** by Han Lin Yap
 * **[[-prefix-free|http://leaverou.github.io/prefixfree/]]** by Lea Verou
+* **[[Autoprefixer|http://https://github.com/ai/autoprefixer]]** by Andrey Sitnik
+  * A fast post-processor that uses the data on current browser popularity (caniuse.com) and adds their vendor prefixes or other required syntax changes.  Great integration with Grunt, Rails, Sublime Text, and others.
 
 ## CSS, core modules
 
