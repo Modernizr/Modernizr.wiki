@@ -336,9 +336,11 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[DOMImplementation.prototype.createDocument](https://gist.github.com/4274369)** by Brett Zamir
 * **[navigator.language](https://gist.github.com/brettz9/6150009)** very simple shim by Brett Zamir
 
-## Pointer Events
+## Pointer Events (API)
 * **[Hand.js](http://handjs.codeplex.com/)** by DeltaKosh
   * Implements the [Pointer Events](http://www.w3.org/Submission/pointer-events/) API
+
+## Pointer Events (CSS)
 * **[Pointer Events Polyfill](https://github.com/kmewhort/pointer_events_polyfill)** by Kent Mewhort.
   * Implements *pointer-events: none* in IE and other non-supporting browsers.
 
