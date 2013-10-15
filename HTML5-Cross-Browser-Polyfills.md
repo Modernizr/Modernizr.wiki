@@ -173,7 +173,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 ## Geo-Location
 * **[Webshims Lib](https://github.com/aFarkas/webshim/blob/master/demos/demos/geolocation.html)** by Alexander Farkas
 * [geolocation polyfill](http://www.calormen.com/polyfill/#geo) by Joshua Bell
-* **[[geolocation shim |http://gist.github.com/366184]]** by Paul Irish
+* **[[geolocation shim |https://gist.github.com/paulirish/366184]]** by Paul Irish
 * **[[geo-location-javascript |http://code.google.com/p/geo-location-javascript/]]**
   * Mobile-centric: non-standard blackberry and webos tricks
 * **[[Geolocation-API-Polyfill |https://github.com/manuelbieh/Geolocation-API-Polyfill]]** by Manuel Bieh
