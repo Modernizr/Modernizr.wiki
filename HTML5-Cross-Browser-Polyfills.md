@@ -461,6 +461,8 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 #### Conditional rules, [spec](http://www.w3.org/TR/css3-conditional/)
 * **[[CSS.supports polyfill | https://github.com/termi/CSS.supports/]]** by Егор Халимоненко
+* **[[@supports polyfill | https://github.com/kjarmicki/fq-polyfill]]** by Krystian Jarmicki
+  * Polyfills window.CSS.supports() method and @supports rules in stylesheets
 
 ## CSS, text modules
 
