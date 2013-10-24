@@ -284,6 +284,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 ## WebRTC/getUserMedia()
 * [[getUserMedia.js |https://github.com/addyosmani/getUserMedia.js]] by Addy Osmani provides a cross-browser shim for getUserMedia() camera access.
+* [[webrtc4all |https://code.google.com/p/webrtc4all/]] by  Doubango Telecom provides the WebRTC APIs for Safari, Opera and IE via an NPAPI/ActiveX plugin.
 
 ## WebGL
 * [[jebgl|http://code.google.com/p/jebgl/]] uses a java applet to emulate.
