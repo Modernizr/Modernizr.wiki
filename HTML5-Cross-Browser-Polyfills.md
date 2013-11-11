@@ -132,6 +132,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 ### Web Forms : input placeholder
 
+* **[Placeholder](https://github.com/UmbraEngineering/Placeholder)** (multiple different placeholder implementations for different use cases) by James Brumond
 * **[Placeholder jQuery plugin](http://github.com/mathiasbynens/jquery-placeholder)** by Mathias Bynens
 * **[Placeholder Enhanced](https://github.com/dciccale/placeholder-enhanced)** by Denis Ciccale
 * **[jquery-placeholder](https://github.com/diy/jquery-placeholder)** by Brian Reavis (doesn't set input's value)
