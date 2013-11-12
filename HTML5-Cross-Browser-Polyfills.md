@@ -82,6 +82,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[playr |http://www.delphiki.com/html5/playr/]]** by Julien Villetorte (support both WebVTT & SubRip files)
 
 ### Audio
+* **[[SoundJS | http://www.createjs.com/#!/SoundJS]]** SoundJS provides a simple API and powerful features that abstract away the difficulties in varied browser audio support.  Optional flash fallback for older browser support.  Extensive documentation and active community.
 * **[[audioJS | http://github.com/EvandroLG/audioJS]]** AudioJS is a agnostic and cross-browser lib to work easily with the AudioContext API of HTML5.
 * **[[jPlayer | http://github.com/happyworm/jPlayer]]** custom <audio> player with jQuery dependency, flash fallback
 * **[[audio.js | http://kolber.github.com/audiojs]]** custom <audio> player, flash fallback by ab+c
