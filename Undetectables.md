@@ -53,6 +53,8 @@ These things cannot be feature detected. They must rely on either:
   * You can add an event listener and hope, fall back to `document.readyState` or `window.onload` or in IE, the `doScroll` technique. 
 * [the `oninput` event](https://github.com/Modernizr/Modernizr/issues/210).
 * WebKit popstate (history API) out-of-synch issues (http://www.bcherry.net/playground/pushstate)
+* The `load` event of the `XHR2.upload` fires in different times in different implementations.
+Firefox fires it too lately (when the download of the response completed and not when the upload actually ends).
 
 ### CSS
 * `<select>` display in IE6
