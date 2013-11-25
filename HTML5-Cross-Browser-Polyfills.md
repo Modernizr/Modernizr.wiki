@@ -429,6 +429,8 @@ Looking for a way to conditionally load these scripts client-side based on featu
 #### Image Values and Replaced Content, [L3-spec](http://www.w3.org/TR/css3-images/), [L4-spec](http://www.w3.org/TR/css4-images/)
 * **[[jQuery.object-fit.js|https://github.com/steveworkman/jquery-object-fit]]** by Steve Workman (fork of Simon Schmid's work)
   * CSS3 object-fit via jQuery plugin API. Currently supports: ```object-fit: contain|cover;``` (for [[developing standard|http://dev.w3.org/csswg/css3-images/#object-fit]])
+* **[[object-fit.js|https://github.com/anselmh/object-fit]] by Anselm Hannemann (and Christian Schaefer)
+  * CSS3 ```object-fit``` via vanilla JS polyfill. Currently supports: ```object-fit: contain|cover|fill``` (for [[CR standard|http://www.w3.org/TR/css3-images/#the-object-fit]])
 * **[[-image-set on img elements |https://github.com/fabdrol/retina-img-set]]** by Fabian Tollenaar
 
 #### Backgrounds and Borders, [spec](http://www.w3.org/TR/css3-background/)
