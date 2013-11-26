@@ -128,7 +128,8 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[HTML5 Form Shim](https://github.com/dsheiko/HTML5-Form-Shim)** by Dmitry Sheiko
 * **[jQuery form shim](http://adodson.com/jquery.form.js/)** by Andrew Dodson
 * **[selectedOptions multiple &lt;select&gt; shim](https://gist.github.com/4212217)** by Brett Zamir
-* **[better-dateinput-polyfill](https://github.com/chemerisuk/better-dateinput-polyfill)** by Maksim Chemerisuk (supports keyboard, doesn't require initialization for a dynamic content)
+* **[better-dateinput-polyfill](https://github.com/chemerisuk/better-dateinput-polyfill)** by Maksim Chemerisuk
+* **[better-timeinput-polyfill](https://github.com/chemerisuk/better-timeinput-polyfill)** by Maksim Chemerisuk
 * **[oninput event shim](http://benalpert.com/2013/06/18/a-near-perfect-oninput-shim-for-ie-8-and-9.html)** by Ben Alpert
 
 ### Web Forms : input placeholder
