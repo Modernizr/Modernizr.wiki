@@ -391,6 +391,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[Object.observe() shim](https://github.com/KapIT/observe-shim)** by Kap IT
 * **[[ES6 shim|https://github.com/inexorabletash/polyfill/blob/master/harmony.js]]** by inexorabletash
 * **[[ES6 Map, Set, WeakMap|https://github.com/EliSnow/Blitz-Collections]]** by EliSnow
+* **[es6-promise](https://github.com/jakearchibald/ES6-Promises)** - Polyfill for JavaScript Promises, based on RSVP.js but matches ES6 API
 
 ## CSS Prefix generators
 * **[[cssFx|http://imsky.github.com/cssFx/]]** - by Ivan Malopinsky
@@ -572,7 +573,6 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[screenfull.js](https://github.com/sindresorhus/screenfull.js)** - Simple wrapper for cross-browser usage of the JavaScript Fullscreen API
 * ``<marquee scrollamount="100%">blink</marquee>`` - HTML-only polyfill for the no longer supported ``<blink>`` element.
 * **[rsvp.js](https://github.com/tildeio/rsvp.js)** - Implementation of Promises/A with mixin for turning objects into event targets.
-* **[es6-promise](https://github.com/jakearchibald/ES6-Promises)** - Polyfill for JavaScript Promises, based on RSVP.js but matches ES6 API
 * **[pointeraccuracy.js](https://github.com/n-fuse/pointeraccuracy.js)** - Implementation of the 'pointer' media query
 * **[`scrollTo(x, y, 'smooth')`](https://github.com/iamdustan/smoothscroll)** – CSSOM View smooth scroll polyfill
 * **[window.location.origin fix for IE](http://tosbourn.com/2013/08/javascript/a-fix-for-window-location-origin-in-internet-explorer/)** - A fix to allow you to use window.location.origin consistently
