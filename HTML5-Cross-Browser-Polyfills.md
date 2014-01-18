@@ -568,6 +568,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 ## Other
 * **[`requestAnimationFrame`](http://paulirish.com/2011/requestanimationframe-for-smart-animating/)** by Erik Möller
+* **[Overthrow](https://github.com/filamentgroup/Overthrow)** - overflow:auto detection and polyfill
 * **[iScroll](https://github.com/cubiq/iscroll)** - The overflow:scroll for mobile webkit
 * **[`RadioNodeList` polyfill](https://gist.github.com/1647489)**
 * **[screenfull.js](https://github.com/sindresorhus/screenfull.js)** - Simple wrapper for cross-browser usage of the JavaScript Fullscreen API
