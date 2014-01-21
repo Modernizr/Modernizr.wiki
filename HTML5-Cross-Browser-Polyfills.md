@@ -155,7 +155,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[web worker api shim |http://html5-shims.googlecode.com/svn/trunk/demo/workers.html]]**
 * **[[Simulated Web Workers |https://github.com/timdream/simworker]]** by Timothy Guan-tin Chien
   * Web Workers for IEs and Mobile Safari; uses iframes to create separate environments for workers
-* **[[EasyWebWorker |https://github.com/ramesaliyev/EasyWebWorker]]**
+* **[[EasyWebWorker |https://github.com/ramesaliyev/EasyWebWorker]]** by Rameş Aliyev
 
 ## Web Sockets
 * **[[SockJS | https://github.com/sockjs/sockjs-client]]** by Marek Majkowski
