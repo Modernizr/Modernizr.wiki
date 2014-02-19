@@ -96,12 +96,14 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[IndexedDB Polyfill | http://nparashuram.com/IndexedDBShim]] by [[Parashuram| http://nparashuram.com]]**
   * Polyfill for IndexedDB on WebSql
   * Tested on IndexedDB libraries like [[PouchDB|http://pouchdb.com/]], [[JqueryIndexedDB Plugin| http://nparashuram.com/jquery-indexeddb/]], [[Linq2IndexedDB|http://linq2indexeddb.codeplex.com/]] and [[DBJS|http://aaronpowell.github.com/db.js/]]
+* **[[localForage | https://github.com/mozilla/localForage]]** by Mozilla
 
 ## Web SQL Database
 * **[[clientdb.js |http://bitbucket.org/malde/bespin-malde/src/16664c5e59e4/frontend/js/db/clientdb.js]]**   *Requires gears. non-html5 api*
 * **[[webstorageportabilitylayer |http://code.google.com/p/webstorageportabilitylayer/]]** *Requires gears. non-html5 api*
 * **[[SQLjs |http://code.google.com/p/sqljs/]]** *Requires gears. non-html5 api*
 * **[[DomSQL |http://code.google.com/p/dom-storage-query-language/]]** *Non-html5 api*
+* **[[localForage | https://github.com/mozilla/localForage]]** by Mozilla
 
 ### Local Database Abstractions (non-HTML5 APIs, but useful)
 * **[[localStorageDB |https://github.com/knadh/localStorageDB]]**   *Non-html5 api*
