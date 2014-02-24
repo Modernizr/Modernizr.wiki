@@ -426,7 +426,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
   * Units is a JavaScript library for converting between angle and length units (including the 'rem' unit). Both are intended for use within other libraries that need to convert between acceptable CSS units when creating polyfills.
 * **[vminpoly](https://github.com/saabi/vminpoly)** by Sebastian Ferreyra 
   * A polyfill for CSS units vw, vh & vmin.
-* **[Prefixfree - Viewport Relative Units Plugin](http://leaverou.github.io/prefixfree/#plugins)** by Leah Verou
+* **[Prefixfree - Viewport Relative Units Plugin](http://leaverou.github.io/prefixfree/#plugins)** by Lea Verou
   * Another vw, vh and vmin polyfill but requires prefixfree (2kb).
 * **[[cssMinMax|https://github.com/indyarmy/jquery.cssMinMax.plugin]]** by Russ Porosky
   * `min()` and `max()` jQuery plugin polyfill
