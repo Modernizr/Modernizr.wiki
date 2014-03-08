@@ -355,6 +355,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 ## DOM Range and Selection
 * **[Rangy](http://code.google.com/p/rangy)** by Tim Down.
   * Implements [DOM Range and Selection](http://html5.org/specs/dom-range.html) APIs in IE < 9.
+* **[selection-polyfill](https://github.com/luwes/selection-polyfill)** by Wesley Luyten.
 
 ## DOM Parsing and Serialization
 * **[insertAdjacentHTML.js](https://gist.github.com/1276030)** by Eli Grey, implements [insertAdjacentHTML](http://html5.org/specs/dom-parsing.html#dom-element-insertadjacenthtml)
