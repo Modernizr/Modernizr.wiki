@@ -347,6 +347,8 @@ Looking for a way to conditionally load these scripts client-side based on featu
 ## Pointer Events (API)
 * **[Hand.js](http://handjs.codeplex.com/)** by DeltaKosh
   * Implements the [Pointer Events](http://www.w3.org/Submission/pointer-events/) API
+* **[Pointy.js](https://github.com/vistaprint/PointyJS)** by Vistaprint
+  * Implements the [Pointer Events](http://www.w3.org/Submission/pointer-events/) API
 
 ## Pointer Events (CSS)
 * **[Pointer Events Polyfill](https://github.com/kmewhort/pointer_events_polyfill)** by Kent Mewhort.
