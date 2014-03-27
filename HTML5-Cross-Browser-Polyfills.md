@@ -520,6 +520,10 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[Polyfilter - a CSS Filters Polyfill|https://github.com/Schepp/CSS-Filters-Polyfill]]** by Christian "Schepp" Schaefer
   * CSS filter effects for Chrome 20+, Safari 6+, Firefox 4+, IE 6 - 9 and some mobile browsers.
 
+## CSS, generated content
+* **[[CSS Polyfills|https://github.com/philschatz/css-polyfills.js]]** by philschatz
+  * Implements many of the CSS selectors and rules defined in CSS3 Generated and Replaced Content Module and CSS3 Generated Content for Paged Media Module
+
 ## Microdata API
 * **[[microdatajs | http://gitorious.org/microdatajs]]** by Philip Jägenstedt
 * **[[Microdata-JS | https://github.com/termi/Microdata-JS]]** by Егор Халимоненко
