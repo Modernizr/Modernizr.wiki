@@ -236,7 +236,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[`<menu type="context">` polyfill](https://github.com/medialize/jQuery-contextMenu)** by Rodney Rehm
 
 ## `dataset` property (for use with custom `data-*` attributes)
-
+* **[`dataset` shim](https://github.com/code42day/dataset)
 * **[`dataset` fallback rewritten](https://gist.github.com/4093766#file_html5_dataset.js)** by Brett Zamir
 
 ## `<datalist>`
