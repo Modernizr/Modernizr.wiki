@@ -4,7 +4,7 @@ The general idea is that: we, as developers, should be able to develop with the 
 
 Looking for a way to conditionally load these scripts client-side based on feature detects? See [[Modernizr |http://www.modernizr.com/]]. Looking for a guide to writing your own polyfills? See [[Writing Cross-Browser JavaScript Polyfills |http://addyosmani.com/blog/writing-polyfills/]]. Looking for a alphabetical guide on HTML5, CSS3, etc features and how you should use them? See [[HTML5PLEASE |http://html5please.com/]].
 
-# The No-Bullshit Guide to HTML5 Fallbacks
+# The No-Nonsense Guide to HTML5 Fallbacks
 
 ## SVG
 
