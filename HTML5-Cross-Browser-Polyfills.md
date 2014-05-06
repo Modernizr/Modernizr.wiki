@@ -336,7 +336,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 ## DOM
 * **[Flow](https://code.google.com/p/flowjs/)** implements DOM3 in IE6+
 * **[DOM-shim](https://github.com/Raynos/DOM-shim)** implements [DOM4](http://dvcs.w3.org/hg/domcore/raw-file/tip/Overview.html) in IE8+
-* **[DOM4](https://github.com/WebReflection/dom4#dom4)** new methods: prepend, append, before, after, replace and remove W3C Draft compatible and fully tested, by Andrea Giammarchi
+* **[DOM4](https://github.com/WebReflection/dom4#dom4)** HTMLElement prepend, append, before, after, replace and remove plus classList, matches and CustomEvent W3C Specs compatible and fully tested, by Andrea Giammarchi
 * **[IE8 DOM Level 2](https://github.com/WebReflection/ie8#ie8)** W3C Events, included custom bubbling events, for IE8, by Andrea Giammarchi
 * **[`document.head`](http://mathiasbynens.be/notes/document-head)**
 * **[url.js](https://gist.github.com/1384398)**  implements the [W3C URL API](http://dvcs.w3.org/hg/url/raw-file/tip/Overview.html), by Erik Arvidsson
