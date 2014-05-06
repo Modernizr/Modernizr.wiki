@@ -351,6 +351,10 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[Pointy.js](https://github.com/vistaprint/PointyJS)** by Vistaprint
   * Implements the [Pointer Events](http://www.w3.org/Submission/pointer-events/) API
 
+## Touch Events (API)
+* **[ie-touch.js](https://github.com/WebReflection/ie-touch#ie-touch)** by Andrea Giammarchi
+  * Implements the W3C [Touch Events](http://www.w3.org/TR/touch-events/) API for IE Mobile and Tablets
+
 ## Pointer Events (CSS)
 * **[Pointer Events Polyfill](https://github.com/kmewhort/pointer_events_polyfill)** by Kent Mewhort.
   * Implements *pointer-events: none* in IE and other non-supporting browsers.
