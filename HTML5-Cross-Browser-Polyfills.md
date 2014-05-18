@@ -211,7 +211,9 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[EventSource |https://github.com/remy/polyfills/blob/master/EventSource.js]]** by Remy Sharp
 * **[[jQuery.EventSource |http://github.com/rwldrn/jquery.eventsource]]** by Rick Waldron
 * **[[EventSource |https://github.com/Yaffle/EventSource/blob/master/eventsource.js]]** by Yaffle
-* **[[EventSource |https://github.com/amvtek/EventSource]]** by AmvTek (includes Unit Test suite | documents what needs to be considered when patching EventSource)
+* **[[EventSource |https://github.com/amvtek/EventSource]]** by AmvTek
+  * provides in browser **Unit Tests** suite
+  * documents what needs to be considered when patching EventSource
 
 ## Animated PNG (APNG)
 * **[APNG-Canvas](https://github.com/davidmz/apng-canvas)** by Давид Мзареулян
