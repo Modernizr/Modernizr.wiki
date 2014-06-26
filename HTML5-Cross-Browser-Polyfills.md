@@ -346,8 +346,9 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[url.js](https://gist.github.com/1384398)**  implements the [W3C URL API](http://dvcs.w3.org/hg/url/raw-file/tip/Overview.html), by Erik Arvidsson
   * also [polyfilled by Joshua Bell](http://www.calormen.com/polyfill/#url)
 * **[DOM Keyboard Event Level 3 polyfill](https://github.com/termi/DOM-Keyboard-Event-Level-3-polyfill)** with optional IE6-8 support, by Егор Халимоненко
-* **[DOMImplementation.prototype.createDocument](https://gist.github.com/4274369)** by Brett Zamir
-* **[navigator.language](https://gist.github.com/brettz9/6150009)** very simple shim by Brett Zamir
+* **[`DOMImplementation.prototype.createDocument`](https://gist.github.com/4274369)** by Brett Zamir
+* **[`navigator.language`](https://gist.github.com/brettz9/6150009)** very simple shim by Brett Zamir
+* [**`document.currentScript`**](https://github.com/JamesMGreene/document.currentScript) by James M. Greene
 
 ## Pointer Events (API)
 * **[Hand.js](http://handjs.codeplex.com/)** by DeltaKosh
