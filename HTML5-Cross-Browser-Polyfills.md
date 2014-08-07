@@ -207,6 +207,9 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[Hasher|https://github.com/millermedeiros/hasher/]]** by Miller Medeiros
 * **[[sHistory|https://github.com/tatsh/sHistory]]** by Andrew Udvare
 
+## Drag and drop
+* **[[Drag drop shim | https://github.com/timruffles/ios-html5-drag-drop-shim]]** by Tim Ruffles
+
 ## EventSource
 * **[[EventSource |https://github.com/remy/polyfills/blob/master/EventSource.js]]** by Remy Sharp
 * **[[jQuery.EventSource |http://github.com/rwldrn/jquery.eventsource]]** by Rick Waldron
