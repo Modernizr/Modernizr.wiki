@@ -560,8 +560,6 @@ Looking for a way to conditionally load these scripts client-side based on featu
   * Flash VM and runtime written in JavaScript.
 * **[[Google Swiffy|http://swiffy.googlelabs.com/]]**
   * Webapp converts SWF to HTML+JS. Supports subset of SWF 8 and ActionScript 2.0, and webkit-only output.
-* **[[Adobe Wallaby|http://labs.adobe.com/technologies/wallaby/]]** 
-  * Desktop app converts FLA to HTML+JS.
 * **[[Gordon|https://github.com/tobeytailor/gordon/wiki/]]** 
   * Javascript that interprets SWFs live. Plays only SWF1 files completely, as well as most of the SWF2 features.
 
