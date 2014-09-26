@@ -115,12 +115,10 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[H5F |http://github.com/ryanseddon/H5F]]** by Ryan Seddon
 * **[[webforms2|https://github.com/westonruter/webforms2]]** by Weston Ruter
 * **[[nwx forms|https://github.com/dperini/nwxforms]]** ([[demo|http://dl.dropbox.com/u/598365/html5forms/html5forms.html]]) by Diego Perini
-* **[[html5widgets |http://www.useragentman.com/blog/2010/07/27/cross-browser-html5-forms-using-modernizr-webforms2-and-html5widgets/]]** by Zoltan Hawryluk
-  * uses webforms2 a few other battle-tested scripts for datepicker and colorpicker.
-* **[jquery.html5form](http://www.matiasmancini.com.ar/jquery-plugin-ajax-form-validation-html5.html)** by Matias Mancini
-* **[gallery-html5-forms YUI3 gallery module](http://yuilibrary.com/gallery/show/html5-forms)** (HTML5-enable forms for legacy browsers; requires YUI3) by Matt Snider
 * **[HTML5 Form Shim](https://github.com/dsheiko/HTML5-Form-Shim)** by Dmitry Sheiko
-* **[jQuery form shim](http://adodson.com/jquery.form.js/)** by Andrew Dodson
+* **[jQuery form shim](http://adodson.com/jquery.form.js/)** by Andrew Dodson: [GitHub](https://github.com/MrSwitch/jquery.form.js)
+* **[[html5widgets |http://www.useragentman.com/blog/2010/07/27/cross-browser-html5-forms-using-modernizr-webforms2-and-html5widgets/]]** by Zoltan Hawryluk: uses webforms2 a few other battle-tested scripts for datepicker and colorpicker.
+* **[gallery-html5-forms YUI3 gallery module](http://yuilibrary.com/gallery/show/html5-forms)** (HTML5-enable forms for legacy browsers; requires YUI3) by Matt Snider (doesn't include `type=number` or `type=range`)
 * **[selectedOptions multiple &lt;select&gt; shim](https://gist.github.com/4212217)** by Brett Zamir
 * **[oninput event shim](http://benalpert.com/2013/06/18/a-near-perfect-oninput-shim-for-ie-8-and-9.html)** by Ben Alpert
 
@@ -130,8 +128,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[better-dateinput-polyfill](https://github.com/chemerisuk/better-dateinput-polyfill)** by Maksim Chemerisuk
 * **[better-timeinput-polyfill](https://github.com/chemerisuk/better-timeinput-polyfill)** by Maksim Chemerisuk
 * **[Accessible and unobtrusive slider / `<input type=range>` polyfill](http://github.com/freqdec/fd-slider)** by Brian McAllister
-* **[rangeslider.js](http://andreruffert.github.io/rangeslider.js/)** by André Ruffert
-  * Simple, small and fast JavaScript/jQuery polyfill for the HTML5 `<input type="range"`> slider element (not accessible)
+* **[rangeslider.js](http://andreruffert.github.io/rangeslider.js/)** by André Ruffert, simple, small and fast JavaScript/jQuery polyfill for the HTML5 `<input type="range"`> slider element (not accessible)
 * **[`<input type=range>` shim for Firefox](https://github.com/fryn/html5slider)** by Frank Yan
 * **[`<input type=number>` shim](https://github.com/jonstipe/number-polyfill)** by jonstipe
 
@@ -139,6 +136,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 * **[[h5Validate|http://ericleads.com/h5validate/]]** by Eric Hamilton
 * **[[formvalidation.js|https://github.com/chemerisuk/formvalidation.js/]]** by Maksim Chemerisuk
+* **[jquery.html5form](http://www.matiasmancini.com.ar/jquery-plugin-ajax-form-validation-html5.html)** by Matias Mancini
 
 ### Web Forms : input placeholder
 
