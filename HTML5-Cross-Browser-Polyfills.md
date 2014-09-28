@@ -491,6 +491,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
   * Implementation of the 'pointer' media query
 
 #### Conditional rules, [spec](http://www.w3.org/TR/css3-conditional/)
+* **[[CSS.supports() | https://gist.github.com/codler/03a0995195aa2859465f]]** by Han Lin Yap
 * **[[CSS.supports polyfill | https://github.com/termi/CSS.supports/]]** by Егор Халимоненко
 * **[[@supports polyfill | https://github.com/kjarmicki/fq-polyfill]]** by Krystian Jarmicki
   * Polyfills window.CSS.supports() method and @supports rules in stylesheets
