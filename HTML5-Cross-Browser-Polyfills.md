@@ -549,7 +549,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 ## Notification API
 * **[[notification.js| http://adodson.com/notification.js]]** by Andrew Dodson
-* **[[desktop-notify| https://github.com/ttsvetko/HTML5-Desktop-Notifications]]** by Tsvetan Tsvetkov
+* **[[desktop-notify| https://github.com/ttsvetko/HTML5-Desktop-Notifications]]** by Tsvetan Tsvetkov (uses deprecated syntax - createNotification)
 * **[[html5-notifications| https://gist.github.com/Asmod4n/6030828]]** by Hendrik Beskow
 
 ## XBL
