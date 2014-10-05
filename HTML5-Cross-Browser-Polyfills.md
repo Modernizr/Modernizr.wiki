@@ -266,6 +266,8 @@ Looking for a way to conditionally load these scripts client-side based on featu
 ## `<picture>` and `<img srcset>`
 * **[[picturefill |http://scottjehl.github.io/picturefill/]]** by Scott Jehl
   * A polyfill for `<picture>`, `srcset` and `sizes`.
+* **[[respimage |https://github.com/aFarkas/respimage]]** by Alexander Farkas
+  * A polyfill for `<picture>`, `srcset` and `sizes` with smart resource selection
 
 ## File API
 * **[[dropfile.js|https://github.com/MrSwitch/dropfile]]** by Andrew Dodson
