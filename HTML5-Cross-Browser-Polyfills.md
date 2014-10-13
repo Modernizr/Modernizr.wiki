@@ -414,7 +414,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[Function.create |https://github.com/walling/Function.create.js]]** by Bjarke Walling.
 * **[[String.prototype.contains |https://github.com/robertkowalski/contains.js]]** by Robert Kowalski.
 * **[Object.observe() shim](https://github.com/KapIT/observe-shim)** by Kap IT
-* **[[ES6 shim|https://github.com/inexorabletash/polyfill/blob/master/harmony.js]]** by inexorabletash
+* **[[ES6 shim|https://github.com/inexorabletash/polyfill/blob/master/es6.js]]** by inexorabletash
 * **[[ES6 Map, Set, WeakMap|https://github.com/EliSnow/Blitz-Collections]]** by EliSnow
 * **[es6-promise](https://github.com/jakearchibald/ES6-Promises)** - Polyfill for JavaScript Promises, based on RSVP.js but matches ES6 API
 
