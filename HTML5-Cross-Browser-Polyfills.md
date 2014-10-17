@@ -556,7 +556,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[html5-notifications| https://gist.github.com/Asmod4n/6030828]]** by Hendrik Beskow
 
 ## XBL
-* **[[xbl.js|http://code.google.com/p/xbl/]]** by Sergey Ilinsky
+* **[[xbl.js|https://github.com/ilinsky/xbl]]** by Sergey Ilinsky
 
 ## `<link rel="prefetch|prerender" ...`
 * **[[jiagra|https://github.com/samyk/jiagra]]** by Samy Kamkar
