@@ -581,6 +581,8 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 * **[[UserTiming.js|https://github.com/nicjansma/usertiming.js]]** by Nic Jansma
 * **[`performance.now()`](https://gist.github.com/paulirish/5438650)** by Paul Irish
+* **[[Core Estimator|https://github.com/oftn/core-estimator]]** by Eli Grey, Devin Samarin, and Yorick van Pelt
+  * A polyfill for [[navigator.hardwareConcurrency|https://wiki.whatwg.org/wiki/Navigator_HW_Concurrency]].
 
 ## Hyphenation
 * **[[hyphenator|http://code.google.com/p/hyphenator/]]** by Mathias Nater 
