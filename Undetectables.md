@@ -55,6 +55,7 @@ These things cannot be feature detected. They must rely on either:
 * WebKit popstate (history API) out-of-synch issues (http://www.bcherry.net/playground/pushstate)
 * The `load` event of the `XHR2.upload` fires in different times in different implementations.
 Firefox fires it too lately (when the download of the response completed and not when the upload actually ends).
+* iOS/Safari bounce scrolling: If the browser can temporarily scroll above to the top of the page (negative `window.pageYOffset || documentElement.scrollTop || body.scrollTop`) or below the bottom of the page.
 
 ### CSS
 * `<select>` display in IE6
