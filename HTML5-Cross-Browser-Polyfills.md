@@ -123,6 +123,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[gallery-html5-forms YUI3 gallery module](http://yuilibrary.com/gallery/show/html5-forms)** (HTML5-enable forms for legacy browsers; requires YUI3) by Matt Snider (doesn't include `type=number` or `type=range`)
 * **[selectedOptions multiple &lt;select&gt; shim](https://gist.github.com/4212217)** by Brett Zamir
 * **[oninput event shim](http://benalpert.com/2013/06/18/a-near-perfect-oninput-shim-for-ie-8-and-9.html)** by Ben Alpert
+* **["form" attribute polyfill](http://stackoverflow.com/a/26696165/214325)** by ChiChou
 
 ### Web Forms : individual input types
 
