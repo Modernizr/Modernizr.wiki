@@ -377,6 +377,8 @@ Looking for a way to conditionally load these scripts client-side based on featu
   * Implements *pointer-events: none* in IE and other non-supporting browsers.
 
 ## DOM Range and Selection
+* **[selecting](https://github.com/EvandroLG/selecting)** by EvandroLG
+  * A library that allows you to access the text selected by the user
 * **[Rangy](http://code.google.com/p/rangy)** by Tim Down.
   * Implements [DOM Range and Selection](http://html5.org/specs/dom-range.html) APIs in IE < 9.
 * **[selection-polyfill](https://github.com/luwes/selection-polyfill)** by Wesley Luyten.
