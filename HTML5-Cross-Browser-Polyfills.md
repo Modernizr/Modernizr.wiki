@@ -1,8 +1,15 @@
-So here we're collecting all the shims, fallbacks, and polyfills in order to implant html5 functionality in browsers that don't natively support them.
+So here we're collecting all the shims, fallbacks, and polyfills in order to implant HTML5 functionality in browsers that don't natively support them.
 
-The general idea is that: we, as developers, should be able to develop with the HTML5 apis, and scripts can create the methods and objects that should exist. Developing in this future-proof way means as users upgrade, your code doesn't have to change but users will move to the better, native experience cleanly.
+The general idea is that: we, as developers, should be able to develop with the HTML5 APIs, and scripts can create the methods and objects that should exist. Developing in this future-proof way means as users upgrade, your code doesn't have to change but users will move to the better, native experience cleanly.
 
-Looking for a way to conditionally load these scripts client-side based on feature detects? See [[Modernizr |http://www.modernizr.com/]]. Looking for a guide to writing your own polyfills? See [[Writing Cross-Browser JavaScript Polyfills |http://addyosmani.com/blog/writing-polyfills/]]. Looking for a alphabetical guide on HTML5, CSS3, etc features and how you should use them? See [[HTML5PLEASE |http://html5please.com/]].
+**Looking for a way to conditionally load these scripts client-side based on feature detects?** 
+See [[Modernizr |http://www.modernizr.com]]. 
+
+**Looking for a guide to writing your own polyfills?** 
+See [[Writing Cross-Browser JavaScript Polyfills |http://addyosmani.com/blog/writing-polyfills/]]. 
+
+**Looking for a alphabetical guide on HTML5, CSS3, etc features and how you should use them?** 
+See [[HTML5PLEASE |http://html5please.com]].
 
 # The No-Nonsense Guide to HTML5 Fallbacks
 
@@ -10,19 +17,19 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 * **[[svgweb |http://code.google.com/p/svgweb/]]** by Brad Neuberg & others
   * Fallback via Flash
-* **[[Raphaël |http://raphaeljs.com/]]** by Dmitry Baranovsky
-  * Abstracted API. adds features. fallback for IE via VML
+* **[[Raphaël |http://raphaeljs.com]]** by Dmitry Baranovsky
+  * Abstracted API. Adds features. Fallback for IE via VML.
 * **[[Ample SDK |http://www.amplesdk.com/examples/svg/]]** by Sergey Ilinsky
 * **[[canvg |http://code.google.com/p/canvg/]]** by Gabe Lerner
-  * Writes SVG to canvas. Good for Android
+  * Writes SVG to `canvas`. Good for Android
 * **[[SVG Boilerplate|https://github.com/darobin/svgboilerplate]]** 
-  * Alpha and still buggy, but handle multiple concurrent SVG shims together
+  * (alpha; still buggy) Handle multiple concurrent SVG shims together
 * **[[SIE SVG library|http://sie.sourceforge.jp/]]** by dhrname
-  * Fallback to VML for oldIE
+  * Fallback to VML for old IE
 * **[[dojo gfx |http://docs.dojocampus.org/dojox/gfx/]]** by Eugene Lazutkin, Kun Xi, Chris Mitchell
   * Fallback via VML, Canvas, Silverlight and Flash
 * **[[fabric.js |http://github.com/kangax/fabric.js]]** by kangax
-  * Can render SVG via canvas
+  * Render SVG via `canvas`
 
 ### SVG SMIL
 
@@ -36,15 +43,15 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[canvas-text |http://code.google.com/p/canvas-text/]]** 
   * Only necessary for canvastext in IE, really
 * **[[fxCanvas|http://burzak.com/proj/fxcanvas/]]**
-* **[[Kinetic.js |http://kineticjs.com/]]** by Eric Drowell
+* **[[Kinetic.js |http://kineticjs.com]]** by Eric Drowell
 
-## Web Storage (LocalStorage and SessionStorage)
+## Web Storage (`LocalStorage` and `SessionStorage`)
 * **[[storage polyfill |http://www.calormen.com/polyfill/#storage]]** by Joshua Bell
 * **[[storage polyfill |http://gist.github.com/350433]]** by Remy Sharp
-* **[[sessionstorage |http://code.google.com/p/sessionstorage/]]** by Andrea Giammarchi 
-* **[[Amplify.js |http://amplifyjs.com/]]** by appendTo 
+* **[[`sessionStorage` |http://code.google.com/p/sessionstorage/]]** by Andrea Giammarchi 
+* **[[Amplify.js |http://amplifyjs.com]]** by appendTo 
 * **[[YUI3 CacheOffline |http://developer.yahoo.com/yui/3/cache/#offline]]** by YUI team
-* **[[textStorage.js |https://gist.github.com/1221115]]** by sofish *Using localStorage API, fallback for IE6+*
+* **[[textStorage.js |https://gist.github.com/1221115]]** by sofish *Using `localStorage` API* *Fallback for IE6+*
 
 ### Non HTML5 API Solutions
 * **[[ssw |http://github.com/molily/javascript-client-side-session-storage]]** by Matthias Schäfer
@@ -57,22 +64,23 @@ Looking for a way to conditionally load these scripts client-side based on featu
 ## Sectioning Elements
 * **[[html5shiv |http://github.com/afarkas/html5shiv]]** by afarkas, Jon Neal & community
   * Enables for print use, as well
-* **[[innerShiv |http://jdbartlett.github.com/innershiv/]]** by Joe Bartlett
-  * Enables elements for innerHTML use (deprecated, replaced by html5shiv)
+* **[[ ~~innerShiv~~ |http://jdbartlett.github.com/innershiv]]** by Joe Bartlett
+  * ~~Enables elements for `innerHTML` use~~
+  * **Deprecated:** replaced by `html5shiv`
 
 ## Video
 * **[[html5media |http://github.com/etianen/html5media]]** 
   * *Uses flowplayer swf for fallback.*
-* **[[mediaelement.js |http://mediaelementjs.com/]]** by John Dyer
+* **[[mediaelement.js |http://mediaelementjs.com]]** by John Dyer
   * swf player that mimics HTML5 media API. Consistent UI across browsers and flash. `<track>` support.
 * **[[SublimeVideo |http://sublimevideo.net/]]**
   * World's first zero maintenance HTML5 video player as a service solution.
-* **[[video.js |http://videojs.com/]]** by Zencoder
+* **[[video.js |http://videojs.com]]** by Zencoder
   * Device fixes. `<track>` support
-* **[[LeanBack Player - HTML5 audio/video media player |http://www.leanbackplayer.com/]]**
+* **[[LeanBack Player - HTML5 audio/video media player |http://www.leanbackplayer.com]]**
   * HTML5 audio/video media player UI, easy to integrate and independent of other JS libraries.
 * **[[video for everybody| http://web.archive.org/web/20101205155004/http://camendesign.com/code/video_for_everybody]]** by Kroc Camen ([[orig.| http://camendesign.com/code/video_for_everybody]])
-  * The granddaddy of `<video>` fallbacks. Markup-based solution, works without javascript. A must read.
+  * The granddaddy of `<video>` fallbacks. Markup-based solution; works *without* javascript! A must read.
 
 ### VTT: Video Timed Track (subtitles)
 * **[[videosub |http://www.storiesinflight.com/js_videosub/]]**
@@ -83,37 +91,37 @@ Looking for a way to conditionally load these scripts client-side based on featu
 ### Audio
 * **[[SoundJS | http://www.createjs.com/#!/SoundJS]]** SoundJS provides a simple API and powerful features that abstract away the difficulties in varied browser audio support.  Optional flash fallback for older browser support.  Extensive documentation and active community.
 * **[[audioJS | http://github.com/EvandroLG/audioJS]]** AudioJS is a agnostic and cross-browser lib to work easily with the AudioContext API of HTML5.
-* **[[jPlayer | http://github.com/happyworm/jPlayer]]** custom <audio> player with jQuery dependency, flash fallback
-* **[[audio.js | http://kolber.github.com/audiojs]]** custom <audio> player, flash fallback by ab+c
-* **[[SoundManager2 | http://www.schillmania.com/projects/soundmanager2]]** custom <audio> player, flash fallback, api, extensive documentation
-* **[[LeanBack Player - HTML5 audio/video media player |http://www.leanbackplayer.com/]]**
+* **[[jPlayer | http://github.com/happyworm/jPlayer]]** custom `<audio>` player with jQuery dependency, flash fallback
+* **[[audio.js | http://kolber.github.com/audiojs]]** custom `<audio>` player, flash fallback by ab+c
+* **[[SoundManager2 | http://www.schillmania.com/projects/soundmanager2]]** custom <audio> player, flash fallback, API, extensive documentation
+* **[[LeanBack Player - HTML5 audio/video media player |http://www.leanbackplayer.com]]**
   * HTML5 audio/video media player UI, easy to integrate and independent of other JS libraries.
 
 ## New Events
-* **[[transitionEnd |https://github.com/EvandroLG/transitionEnd/]]**   *Agnostic lib cross-browser to work with event transitionend.*
+* **[[`transitionEnd` |https://github.com/EvandroLG/transitionEnd/]]** Agnostic, cross-browser lib. Work with the `transitionend` event.
 
 ## IndexedDB
 * **[[IndexedDB Polyfill | http://nparashuram.com/IndexedDBShim]] by [[Parashuram| http://nparashuram.com]]**
   * Polyfill for IndexedDB on WebSql
-  * Tested on IndexedDB libraries like [[PouchDB|http://pouchdb.com/]], [[JqueryIndexedDB Plugin| http://nparashuram.com/jquery-indexeddb/]], [[Linq2IndexedDB|http://linq2indexeddb.codeplex.com/]] and [[DBJS|http://aaronpowell.github.com/db.js/]]
+  * Tested on IndexedDB libraries like [[PouchDB|http://pouchdb.com]], [[JqueryIndexedDB Plugin| http://nparashuram.com/jquery-indexeddb/]], [[Linq2IndexedDB|http://linq2indexeddb.codeplex.com]] and [[DBJS|http://aaronpowell.github.com/db.js/]]
 * **[[localForage | https://github.com/mozilla/localForage]]** by Mozilla
 * **[[idb-iegap | https://github.com/dfahlander/idb-iegap]]** by [[David Fahlander| https://github.com/dfahlander]]
   * Makes IE10 and IE11 support the full indexedDB standard, as Chrome, Opera and Firefox does.
 
 ## Web SQL Database
-* **[[clientdb.js |http://bitbucket.org/malde/bespin-malde/src/16664c5e59e4/frontend/js/db/clientdb.js]]**   *Requires gears. non-html5 api*
-* **[[webstorageportabilitylayer |http://code.google.com/p/webstorageportabilitylayer/]]** *Requires gears. non-html5 api*
-* **[[SQLjs |http://code.google.com/p/sqljs/]]** *Requires gears. non-html5 api*
-* **[[DomSQL |http://code.google.com/p/dom-storage-query-language/]]** *Non-html5 api*
+* **[[clientdb.js |http://bitbucket.org/malde/bespin-malde/src/16664c5e59e4/frontend/js/db/clientdb.js]]**   *Requires gears.* *Non-HTML5 API*
+* **[[webstorageportabilitylayer |http://code.google.com/p/webstorageportabilitylayer/]]** *Requires gears.* *Non-HTML5 API*
+* **[[SQLjs |http://code.google.com/p/sqljs/]]** *Requires gears.* *Non-HTML5 API*
+* **[[DomSQL |http://code.google.com/p/dom-storage-query-language/]]** *Non-HTML5 API*
 * **[[localForage | https://github.com/mozilla/localForage]]** by Mozilla
 
 ### Local Database Abstractions (non-HTML5 APIs, but useful)
-* **[[localStorageDB |https://github.com/knadh/localStorageDB]]**   *Non-html5 api*
-* **[[LocalStorageDB.js |https://github.com/easy-designs/LocalStorageDB.js]]**   *Non-html5 api*
-* **[[db.js |https://github.com/WebReflection/db#asyncstorage--a-developer-friendly-asynchronous-storage]]**   by Andrea Giammarchi *Non-html5 api*
+* **[[localStorageDB |https://github.com/knadh/localStorageDB]]**   *Non-HTML5 API*
+* **[[LocalStorageDB.js |https://github.com/easy-designs/LocalStorageDB.js]]**   *Non-HTML5 API*
+* **[[db.js |https://github.com/WebReflection/db#asyncstorage--a-developer-friendly-asynchronous-storage]]**   by Andrea Giammarchi *Non-HTML5 API*
 
 ## Web Forms
-* **[Webshims Lib](http://afarkas.github.com/webshim/demos/)** Several Polyfills including Constraint Validation and several input-widgets by Alexander Farkas, the author of html5shiv
+* **[Webshims Lib](http://afarkas.github.com/webshim/demos/)** Several Polyfills including Constraint Validation and several input-widgets by Alexander Farkas (author of `html5shiv`)
 * **[[H5F |http://github.com/ryanseddon/H5F]]** by Ryan Seddon
 * **[[webforms2|https://github.com/westonruter/webforms2]]** by Weston Ruter
 * **[[nwx forms|https://github.com/dperini/nwxforms]]** ([[demo|http://dl.dropbox.com/u/598365/html5forms/html5forms.html]]) by Diego Perini
@@ -121,9 +129,9 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[jQuery form shim](http://adodson.com/jquery.form.js/)** by Andrew Dodson: [GitHub](https://github.com/MrSwitch/jquery.form.js)
 * **[[html5widgets |http://www.useragentman.com/blog/2010/07/27/cross-browser-html5-forms-using-modernizr-webforms2-and-html5widgets/]]** by Zoltan Hawryluk: uses webforms2 a few other battle-tested scripts for datepicker and colorpicker.
 * **[gallery-html5-forms YUI3 gallery module](http://yuilibrary.com/gallery/show/html5-forms)** (HTML5-enable forms for legacy browsers; requires YUI3) by Matt Snider (doesn't include `type=number` or `type=range`)
-* **[selectedOptions multiple &lt;select&gt; shim](https://gist.github.com/4212217)** by Brett Zamir
-* **[oninput event shim](http://benalpert.com/2013/06/18/a-near-perfect-oninput-shim-for-ie-8-and-9.html)** by Ben Alpert
-* **["form" attribute polyfill](http://stackoverflow.com/a/26696165/214325)** by ChiChou
+* **[selectedOptions multiple `<select>` shim](https://gist.github.com/4212217)** by Brett Zamir
+* **[`oninput` event shim](http://benalpert.com/2013/06/18/a-near-perfect-oninput-shim-for-ie-8-and-9.html)** by Ben Alpert
+* **[`form` attribute polyfill](http://stackoverflow.com/a/26696165/214325)** by ChiChou
 
 ### Web Forms : individual input types
 
@@ -146,13 +154,13 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[Placeholder](https://github.com/UmbraEngineering/Placeholder)** (multiple different placeholder implementations for different use cases) by James Brumond
 * **[Placeholder jQuery plugin](http://github.com/mathiasbynens/jquery-placeholder)** by Mathias Bynens
 * **[Placeholder Enhanced](https://github.com/dciccale/placeholder-enhanced)** by Denis Ciccale
-* **[jquery-placeholder](https://github.com/diy/jquery-placeholder)** by Brian Reavis (doesn't set input's value)
-* **[jquery.HTML5Support](https://github.com/amiel/html5support)** (supports placeholder and autofocus) by Amiel Martin
+* **[jquery-placeholder](https://github.com/diy/jquery-placeholder)** by Brian Reavis (doesn't set `input`'s value)
+* **[jquery.HTML5Support](https://github.com/amiel/html5support)** (supports `placeholder` and `autofocus`) by Amiel Martin
 * **[jquery.placeholder.js](https://github.com/serby/jquery.placeholder.js)** by Paul Serby
 * **[Placeholders.js - An HTML5 placeholder attribute polyfill](https://github.com/jamesallardice/Placeholders.js)** by James Allardice (non-jQuery, works in IE6+, and also now allows for placeholders that don't disappear on focus)
 * **[placeholder-augment](https://github.com/jethrolarson/placeholder-augment)** by Jethro Larson (jQuery, IE6,  iPhone, android, etc. Placeholders don't disappear on focus.)
 * **[better-placeholder-polyfill](https://github.com/chemerisuk/better-placeholder-polyfill)** by Maksim Chemerisuk (doesn't require initialization for a dynamic content)
-* **[Placeholdr](https://github.com/vote539/placeholdr/blob/master/placeholdr.js)** by Shane Carr (less than 1KB, drop-in functionality, extends jQuery `$.fn.val`, empties placeholder text on form submit)
+* **[Placeholdr](https://github.com/vote539/placeholdr/blob/master/placeholdr.js)** by Shane Carr (under 1KB, drop-in functionality, extends jQuery `$.fn.val`, empties `placeholder` text on form submit)
 * **[HTML5 placeholder polyfill](https://github.com/ginader/HTML5-placeholder-polyfill)** by Dirk Ginader (jQuery powered with a focus on accessibility)
 
 ## Accessibility / ARIA
@@ -163,7 +171,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[fakeworker |http://code.google.com/p/fakeworker-js/]]**
 * **[[web worker api shim |http://html5-shims.googlecode.com/svn/trunk/demo/workers.html]]**
 * **[[Simulated Web Workers |https://github.com/timdream/simworker]]** by Timothy Guan-tin Chien
-  * Web Workers for IEs and Mobile Safari; uses iframes to create separate environments for workers
+  * Web Workers for IEs and Mobile Safari; uses `iframes` to create separate environments for workers
 * **[[EasyWebWorker |https://github.com/ramesaliyev/EasyWebWorker]]** by Rameş Aliyev
 
 ## Web Sockets
@@ -171,7 +179,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[socket.io | http://socket.io/]]** by Guillermo Rauch
   * Abstracts API and adds features
 * **[[kaazing websocket gateway | http://kaazing.com/products/kaazing-websocket-gateway.html]]** 
-  * Commercial product. pure polyfill.
+  * Commercial product. Pure polyfill.
 * **[[web-socket-js |http://github.com/gimite/web-socket-js/]]**
   * Supports CORS fallback
 * **[[atmosphere jQuery plugin |http://jfarcand.wordpress.com/2010/06/15/using-atmospheres-jquery-plug-in-to-build-applicationsupporting-both-websocket-and-comet/]]**
@@ -188,7 +196,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * [geolocation polyfill](http://www.calormen.com/polyfill/#geo) by Joshua Bell
 * **[[geolocation shim |https://gist.github.com/paulirish/366184]]** by Paul Irish
 * **[[geo-location-javascript |http://code.google.com/p/geo-location-javascript/]]**
-  * Mobile-centric: non-standard blackberry and webos tricks
+  * Mobile-centric: non-standard Blackberry and WebOS tricks
 * **[[Geolocation-API-Polyfill |https://github.com/manuelbieh/Geolocation-API-Polyfill]]** by Manuel Bieh
 
 ## Application Cache
@@ -197,17 +205,17 @@ Looking for a way to conditionally load these scripts client-side based on featu
 ## Browser State Management
 
 ### Offline & Online Events
-* **[[offline-event.js |https://github.com/remy/polyfills/blob/master/offline-events.js]]** by Remy Sharp (Opera not supported, and Safari doesn't update navigator.onLine property)
+* **[[offline-event.js |https://github.com/remy/polyfills/blob/master/offline-events.js]]** by Remy Sharp (Opera not supported. Safari doesn't update `navigator.onLine` property.)
 * **[[heyoffline.js |http://oskarkrawczyk.github.com/heyoffline.js]]** by oskarkrawczyk
 
 ### HTML5 History API (pushState, replaceState, popState)
-* **[[History.js|https://github.com/browserstate/history.js]]** by Benjamin Lupton - (optional hashchange fallback for HTML4 browsers) 
-* **[[HTML5-History-API|https://github.com/devote/HTML5-History-API]]** by Dmitriy Pakhtinov - lightweight and fully standardize compliant implementation of History API with IE6+ support and *hashchange* implementation
-* * **[[PJAX|http://pjax.heroku.com/]]** (pushState + ajax = pjax) by Chris Wanstrath (not a polyfill)
+* **[[History.js|https://github.com/browserstate/history.js]]** by Benjamin Lupton - (optional `hashchange` fallback for HTML4 browsers) 
+* **[[HTML5-History-API|https://github.com/devote/HTML5-History-API]]** by Dmitriy Pakhtinov - lightweight and fully standardize compliant implementation of History API with IE6+ support and `hashchange` implementation
+* * **[[PJAX|http://pjax.heroku.com]]** (`pushState` + ajax = pjax) by Chris Wanstrath (not a polyfill)
 
-### Hashchange Event
-* **[[hashchange jQuery event |http://benalman.com/projects/jquery-hashchange-plugin/]]** by Ben Alman
-* **[[HistoryManager Mootools Plugin |http://mootools.net/forge/p/historymanager/]]** by Arieh Glazer
+### `hashchange` Event
+* **[[`hashchange` jQuery event |http://benalman.com/projects/jquery-hashchange-plugin/]]** by Ben Alman
+* **[[`HistoryManager` Mootools Plugin |http://mootools.net/forge/p/historymanager/]]** by Arieh Glazer
 * **[[SWFAddress |http://www.asual.com/swfaddress/]]** (popular among Flash developers) & **[[jQuery Address |http://www.asual.com/jquery/address/]]** by Asual DZZD
 * **[[jQuery Ajaxy|http://balupton.com/projects/jquery-ajaxy]]** by Benjamin Lupton
 * **[[Hasher|https://github.com/millermedeiros/hasher/]]** by Miller Medeiros
@@ -217,12 +225,12 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[Drag drop shim | https://github.com/timruffles/ios-html5-drag-drop-shim]]** by Tim Ruffles
 
 ## EventSource
-* **[[EventSource |https://github.com/remy/polyfills/blob/master/EventSource.js]]** by Remy Sharp
-* **[[jQuery.EventSource |http://github.com/rwldrn/jquery.eventsource]]** by Rick Waldron
-* **[[EventSource |https://github.com/Yaffle/EventSource/blob/master/eventsource.js]]** by Yaffle
-* **[[EventSource |https://github.com/amvtek/EventSource]]** by AmvTek
-  * provides in browser **Unit Tests** suite
-  * documents what needs to be considered when patching EventSource
+* **[[`EventSource` |https://github.com/remy/polyfills/blob/master/EventSource.js]]** by Remy Sharp
+* **[[`jQuery.EventSource` |http://github.com/rwldrn/jquery.eventsource]]** by Rick Waldron
+* **[[`EventSource` |https://github.com/Yaffle/EventSource/blob/master/eventsource.js]]** by Yaffle
+* **[[`EventSource` |https://github.com/amvtek/EventSource]]** by AmvTek
+  * Provides in-browser **Unit Tests** suite
+  * Documents what needs to be considered when patching `EventSource`
 
 ## Animated PNG (APNG)
 * **[APNG-Canvas](https://github.com/davidmz/apng-canvas)** by Давид Мзареулян
@@ -235,7 +243,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 ##  `<details>` and `<summary>`
 * **[Accessible `<details>` fallback via jQuery](http://mathiasbynens.be/notes/html5-details-jquery)** by Mathias Bynens ([repository](https://github.com/mathiasbynens/jquery-details))
 * **[Another `<details>` alternative, also based on jQuery](https://github.com/manuelbieh/Details-Polyfill)** by Manuel Bieh
-* **[jquery-details](http://akral.bitbucket.org/details-tag/)** by Denis Sokolov.
+* **[jquery-details](http://akral.bitbucket.org/details-tag/)** by Denis Sokolov
 * **[Pure JS polyfill with DOM API and IE6+ support](https://github.com/termi/Element.details)** by Егор Халимоненко
 * **[Deets - jQuery UI Widget based fallback + enhancements](https://github.com/Akkuma/jquery-deets)** by Gregory Waxman
 * **[better-details-polyfill](https://github.com/chemerisuk/better-details-polyfill)** by Maksim Chemerisuk
@@ -245,7 +253,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[`<meter>` jQuery plugin/shim](https://github.com/xjamundx/HTML5-Meter-Shim)** by xjamundx
 * **[`<meter>` Dojo Toolkit module](http://codepen.io/whymarrh/pen/rjawK)** by Whymarrh Whitby
 
-## Support for `<output>`, `<progress>`, `<menu>`, `<command>`,  `<keygen>` elements..
+## Support for `<output>`, `<progress>`, `<menu>`, `<command>`,  `<keygen>` elements
 * **[`<progress>` polyfill](https://github.com/LeaVerou/HTML5-Progress-polyfill)** by Lea Verou
 * **[`<menu type="context">` polyfill](https://github.com/medialize/jQuery-contextMenu)** by Rodney Rehm
 
@@ -254,13 +262,13 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[`dataset` fallback rewritten](https://gist.github.com/4093766#file_html5_dataset.js)** by Brett Zamir
 
 ## `<datalist>`
-* **[jQuery HTML5 datalist plugin](http://miketaylr.com/code/datalist.html)** by miketaylr. 
+* **[jQuery HTML5 `datalist` plugin](http://miketaylr.com/code/datalist.html)** by miketaylr. 
 * **[Relevant Dropdowns](http://css-tricks.com/15346-relevant-dropdowns-polyfill-for-datalist/)** by Chris Coyier.
-* **[[datalist fallback|http://adactio.com/journal/4272/]]** by adactio. Not a polyfill, but it's done with PE. 
-* **[Webshims Lib](http://afarkas.github.com/webshim/demos/)** has support for datalist-element (includes input[list], input[selectedOption], datalist[options]) by Alexander Farkas
+* **[[`datalist` fallback|http://adactio.com/journal/4272/]]** by adactio. Not a polyfill, but it's done with <abbr title="Progressive Enhancement">PE</abbr>. 
+* **[Webshims Lib](http://afarkas.github.com/webshim/demos/)** has support for `datalist` element (includes `input[list]`, `input[selectedOption]`, `datalist[options]`) by Alexander Farkas
 
 ## `<ol reversed>`
-* **[[Polyfill for 'reversed' attribute on ordered lists|https://github.com/impressivewebs/HTML5-Reverse-Ordered-Lists]]** by Louis Lazaris. Also integrates with the 'start' attribute, which has 100% browser support. See also: [[Reverse Ordered Lists in HTML5|http://www.impressivewebs.com/reverse-ordered-lists-html5/]]
+* **[[Polyfill for `reversed` attribute on ordered lists|https://github.com/impressivewebs/HTML5-Reverse-Ordered-Lists]]** by Louis Lazaris. Also integrates with the `start` attribute, which has 100% browser support. See also: [[Reverse Ordered Lists in HTML5|http://www.impressivewebs.com/reverse-ordered-lists-html5/]]
 * **[A vanilla-js polyfill (with `start` attribute support)](https://gist.github.com/1671548)**
 
 ## `<style scoped>`
@@ -275,7 +283,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 ## File API
 * **[[dropfile.js|https://github.com/MrSwitch/dropfile]]** by Andrew Dodson
-  * Creates the FileReader part of the [FileAPI](http://www.w3.org/TR/FileAPI/) via silverlight for drag and drop files
+  * Creates the FileReader part of the [FileAPI](http://www.w3.org/TR/FileAPI/) via Silverlight for drag and drop files
 * **[[FileSaver.js|https://github.com/eligrey/FileSaver.js]]** by Eli Grey
   * Implements `saveAs()`
   * Includes BlobBuilder shim
@@ -299,25 +307,25 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 ## Binary and Typed data
 * **[[jDataView|https://github.com/vjeux/jDataView/]]** by vjeux
-  * DataView polyfill for structured data
+  * `DataView` polyfill for structured data
 * [Typed Arrays](http://www.calormen.com/polyfill/#typedarray) by Joshua Bell
 
 ## Base64 (`window.atob` and `window.btoa`)
-* [David Chambers' `window.btoa` and `window.atob` polyfill](https://github.com/davidchambers/Base64.js)
+* [David Chambers’ `window.btoa` and `window.atob` polyfill](https://github.com/davidchambers/Base64.js)
 
-## WebRTC/getUserMedia()
-* [[getUserMedia.js |https://github.com/addyosmani/getUserMedia.js]] by Addy Osmani provides a cross-browser shim for getUserMedia() camera access.
+## WebRTC/`getUserMedia()`
+* [[getUserMedia.js |https://github.com/addyosmani/getUserMedia.js]] by Addy Osmani provides a cross-browser shim for `getUserMedia()` camera access.
 * [[webrtc4all |https://code.google.com/p/webrtc4all/]] by Doubango Telecom provides the WebRTC APIs for Safari, Opera Classic and IE via an NPAPI/ActiveX plugin.
 * [[Temasys WebRTC Plugin |https://temasys.atlassian.net/wiki/display/TWPP/WebRTC+Plugins/]] by Temasys provides the WebRTC APIs for Safari and IE via an NPAPI/ActiveX plugin.
 
 ## WebGL
-* [[jebgl|http://code.google.com/p/jebgl/]] uses a java applet to emulate.
+* [[jebgl|http://code.google.com/p/jebgl/]] Uses a Java applet to emulate.
 * [[webgl-compat|https://github.com/sinisterchipmunk/webgl-compat]] maps the API to 2D canvas
 * [[cwebgl|http://code.google.com/p/cwebgl/]]
-* [[IEWebGL|http://iewebgl.com/]]
+* [[IEWebGL|http://iewebgl.com]]
 
 ## MathML
-* **[[MathJax|http://www.mathjax.org/]]**
+* **[[MathJax|http://www.mathjax.org]]**
 
 ## (Web) Audio (Data) API
 * [WAAPISim](https://github.com/g200kg/WAAPISim) by g200kg
@@ -333,7 +341,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[classList.js |http://purl.eligrey.com/github/classList.js]]** by Eli Grey.
 * **[[Minimal classList shim |https://gist.github.com/1381839]]** by Devon Govett.
 
-## Cross-Document/Domain Messaging (postMessage)
+## Cross-Document/Domain Messaging (`postMessage`)
 * **[[easyXDM | http://easyxdm.net/]]** by Sean Kinsey
   * Implements XDM and RPC in most browsers since IE6. Also ships with an endpoint for exposing ajax across the domain boundary.
 * **[[postMessage jquery plugin |http://benalman.com/projects/jquery-postmessage-plugin/]]** by Ben Alman.
@@ -342,22 +350,26 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[XDomain |https://github.com/jpillora/xdomain]]** by Jaime Pillora
   * Transparently enable cross-domain XMLHttpRequest by adding a small `proxy.html` on the destination domain*
 * **[[pmxdr |http://purl.eligrey.com/github/pmxdr]]** by Eli Grey.
-  * Implements a CORS-compliant cross-domain XMLHttpRequest with postMessage. Note that sites being requested must have a pmxdr host.
+  * Implements a CORS-compliant cross-domain `XMLHttpRequest` with `postMessage`. Note that sites being requested must have a pmxdr host.
 * **[[libxdr |http://purl.eligrey.com/github/libxdr]]** by Eli Grey.
-  * Implements a CORS XMLHttpRequest drop-in using pmxdr.
+  * Implements a CORS `XMLHttpRequest` drop-in using pmxdr.
 * **[[postmessage-proxied-xhr (PPX) |https://github.com/toolness/postmessage-proxied-xhr/#readme]]** by Atul Varma.
 * **[[flXHR |https://github.com/flensed/flXHR]]** by Kyle Simpson
-  * Provides XHR API using Flash transport mechanism. Target server must have a crossdomain.xml policy file.
+  * Provides XHR API using Flash transport mechanism. Target server must have a `crossdomain.xml` policy file.
 
 ## DOM
 * **[Flow](https://code.google.com/p/flowjs/)** implements DOM3 in IE6+
 * **[DOM-shim](https://github.com/Raynos/DOM-shim)** implements [DOM4](http://dvcs.w3.org/hg/domcore/raw-file/tip/Overview.html) in IE8+
-* **[DOM4](https://github.com/WebReflection/dom4#dom4)** HTMLElement prepend, append, before, after, replace and remove plus classList, matches and CustomEvent W3C Specs compatible and fully tested, by Andrea Giammarchi
-* **[IE8 DOM Level 2](https://github.com/WebReflection/ie8#ie8)** W3C Events, included custom bubbling events, for IE8, by Andrea Giammarchi
+* **[DOM4](https://github.com/WebReflection/dom4#dom4)** by Andrea Giammarchi
+  * HTMLElement `prepend`, `append`, `before`, `after`, `replace`, and `remove`
+  * Also: `classList`, `matches`, and `CustomEvent` 
+  * W3C Specs compatible and fully tested
+* **[IE8 DOM Level 2](https://github.com/WebReflection/ie8#ie8)** by Andrea Giammarchi
+  * W3C Events, included custom bubbling events, for IE8
 * **[`document.head`](http://mathiasbynens.be/notes/document-head)**
 * **[url.js](https://gist.github.com/1384398)**  implements the [W3C URL API](http://dvcs.w3.org/hg/url/raw-file/tip/Overview.html), by Erik Arvidsson
   * also [polyfilled by Joshua Bell](http://www.calormen.com/polyfill/#url)
-* **[DOM Keyboard Event Level 3 polyfill](https://github.com/termi/DOM-Keyboard-Event-Level-3-polyfill)** with optional IE6-8 support, by Егор Халимоненко
+* **[DOM Keyboard Event Level 3 polyfill](https://github.com/termi/DOM-Keyboard-Event-Level-3-polyfill)** with optional IE6–8 support, by Егор Халимоненко
 * **[`DOMImplementation.prototype.createDocument`](https://gist.github.com/4274369)** by Brett Zamir
 * **[`navigator.language`](https://gist.github.com/brettz9/6150009)** very simple shim by Brett Zamir
 * [**`document.currentScript`**](https://github.com/JamesMGreene/document.currentScript) by James M. Greene
@@ -374,7 +386,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 ## Pointer Events (CSS)
 * **[Pointer Events Polyfill](https://github.com/kmewhort/pointer_events_polyfill)** by Kent Mewhort.
-  * Implements *pointer-events: none* in IE and other non-supporting browsers.
+  * Implements `pointer-events: none` in IE and other non-supporting browsers.
 
 ## DOM Range and Selection
 * **[selecting](https://github.com/EvandroLG/selecting)** by EvandroLG
@@ -384,22 +396,26 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[selection-polyfill](https://github.com/luwes/selection-polyfill)** by Wesley Luyten.
 
 ## DOM Parsing and Serialization
-* **[insertAdjacentHTML.js](https://gist.github.com/1276030)** by Eli Grey, implements [insertAdjacentHTML](http://html5.org/specs/dom-parsing.html#dom-element-insertadjacenthtml)
-* **[outerHTML.js](https://gist.github.com/1044128)** by Eli Grey, implements [outerHTML](http://html5.org/specs/dom-parsing.html#dom-element-outerhtml)
+* **[insertAdjacentHTML.js](https://gist.github.com/1276030)** by Eli Grey, implements [`insertAdjacentHTML`](http://html5.org/specs/dom-parsing.html#dom-element-insertadjacenthtml)
+* **[outerHTML.js](https://gist.github.com/1044128)** by Eli Grey, implements [`outerHTML`](http://html5.org/specs/dom-parsing.html#dom-element-outerhtml)
 * **[DOMParser HTML extension](https://gist.github.com/1129031)** by Eli Grey, implements [DOMParser `text/html` support](http://html5.org/specs/dom-parsing.html#the-domparser-interface)
 
 ## XPath
-* **[js-xpath](http://nchc.dl.sourceforge.net/project/js-xpath/js-xpath/1.0.0/xpath.js)** provides document.evaluate/createNSResolver/createExpression and XPathResult/XPathNSResolver/XPathExpression support.
+* **[js-xpath](http://nchc.dl.sourceforge.net/project/js-xpath/js-xpath/1.0.0/xpath.js)** 
+  * Provides `document` with `evaluate`, `createNSResolver`, `createExpression`
+  * Adds support for `XPathResult`, `XPathNSResolver`, and `XPathExpression`.
 * **[wicked-good-xpath](https://code.google.com/p/wicked-good-xpath/)** rewrite of js-xpath with support for newer (>9) IE versions
 
 ## Arrays
-* **[[Array.prototype.slice | https://gist.github.com/brettz9/6093105]]** adds ability to treat DOM elements as arrays. This behavior is not required by any standard given that it applies to host object behavior (which is implementation-dependent), but it is not forbidden either.
-* **[[Array Generics | https://github.com/plusdude/array-generics]]** - Implementation of standard Array methods (introduced in ECMAScript 5th edition) and shorthand generics (JavaScript 1.8.5) Browser support: Internet Explorer 6+, Firefox 1.5+, Chrome, Safari, Opera.
+* **[[`Array.prototype.slice` | https://gist.github.com/brettz9/6093105]]** adds ability to treat DOM elements as arrays. This behavior is not required by any standard given that it applies to host object behavior (which is implementation-dependent), but it is not forbidden either.
+* **[[Array Generics | https://github.com/plusdude/array-generics]]** 
+  * Implementation of standard Array methods (introduced in ECMAScript 5th edition) and shorthand generics (JavaScript 1.8.5) 
+  * Browser support: Internet Explorer 6+, Firefox 1.5+, Chrome, Safari, Opera.
 
 ## ECMAScript 5
-* Array.prototype methods from MDN: 
-**[[indexOf | https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/indexOf]]**, **[[lastIndexOf | https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/lastIndexOf]]**, **[[forEach | https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/forEach]]**, **[[every | https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/every]]**, **[[filter | https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/filter]]**, **[[some | https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/some]]**, **[[map | https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/map]]**, **[[reduce | https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/reduce]]**, **[[reduceRight | https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/reduceRight]]**
-* **[[Function.prototype.bind | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/bind]]** from MDN.
+* `Array.prototype` methods from MDN: 
+**[[`indexOf` | https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/indexOf]]**, **[[`lastIndexOf` | https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/lastIndexOf]]**, **[[`forEach` | https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/forEach]]**, **[[`every` | https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/every]]**, **[[`filter` | https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/filter]]**, **[[`some` | https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/some]]**, **[[`map` | https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/map]]**, **[[`reduce` | https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/reduce]]**, **[[`reduceRight` | https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/reduceRight]]**
+* **[[`Function.prototype.bind` | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/bind]]** from MDN.
 * **[[es5-shim |http://github.com/kriskowal/es5-shim/]]** by Kris Kowal, Tom Robinson, community.
 * **[[Xccessors |http://purl.eligrey.com/github/Xccessors]]** by Eli Grey. 
   * Implements ES5 accessors (getters and setters) for browsers supporting legacy methods and/or legacy methods for browsers supporting ES5.
@@ -410,19 +426,19 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[ddr-ecma5 |http://code.google.com/p/ddr-ecma5]]** by David de Rosier
 * **[[augment.js |http://augmentjs.com]]** by Oliver Nightingale
 * **[[String.js |https://gist.github.com/4050063]]** by Brett Zamir
-  * Allows array-like accessors on strings created via ```new String()``` (admittedly, not very useful)
+  * Allows array-like accessors on strings created via `new String()` (admittedly, not very useful)
 
 ## ECMAScript 6 (Harmony)
 * **[[es6-shim |http://github.com/paulmillr/es6-shim/]]** by Paul Miller.
-* **[[WeakMap, Map, Set, HashMap - ES6 Collections |https://github.com/Benvie/ES6-Harmony-Collections-Shim]]** by Brandon Benvie.
-* **[[ES6 Map Shim |https://github.com/eriwen/es6-map-shim]]** by Eric Wendelin.
+* **[[`WeakMap`, `Map`, `Set`, `HashMap` - ES6 Collections |https://github.com/Benvie/ES6-Harmony-Collections-Shim]]** by Brandon Benvie.
+* **[[ES6 `Map` Shim |https://github.com/eriwen/es6-map-shim]]** by Eric Wendelin.
   * Destructive shim that follows the latest specification as closely as possible.
 * **[[ECMAScript 6 polyfil |https://github.com/monolithed/ECMAScript-6]]** by Alexander Guinness.
-* **[[Function.create |https://github.com/walling/Function.create.js]]** by Bjarke Walling.
-* **[[String.prototype.contains |https://github.com/robertkowalski/contains.js]]** by Robert Kowalski.
-* **[Object.observe() shim](https://github.com/KapIT/observe-shim)** by Kap IT
+* **[[`Function.create` |https://github.com/walling/Function.create.js]]** by Bjarke Walling.
+* **[[`String.prototype.contains` |https://github.com/robertkowalski/contains.js]]** by Robert Kowalski.
+* **[`Object.observe()` shim](https://github.com/KapIT/observe-shim)** by Kap IT
 * **[[ES6 shim|https://github.com/inexorabletash/polyfill/blob/master/es6.js]]** by inexorabletash
-* **[[ES6 Map, Set, WeakMap|https://github.com/EliSnow/Blitz-Collections]]** by EliSnow
+* **[[ES6 `Map`, `Set`, `WeakMap`|https://github.com/EliSnow/Blitz-Collections]]** by EliSnow
 * **[es6-promise](https://github.com/jakearchibald/ES6-Promises)** - Polyfill for JavaScript Promises, based on RSVP.js but matches ES6 API
 
 
@@ -432,7 +448,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[CSS Crush|http://the-echoplex.net/csscrush/]]**
   * A PHP based CSS pre-processor for handling vendor prefixes, CSS variables, data-uris and minification
 * **[[CSS Agent|http://www.keithclark.co.uk/labs/cssagent/]]** by Keith Clark
-  * A ASP.Net based CSS pre-processor for handling vendor prefixes, CSS variables and minification
+  * A ASP.Net based CSS pre-processor for handling vendor prefixes, CSS variables, and minification
 * **[[jQuery Css3 Finalize |https://github.com/codler/jQuery-Css3-Finalize]]** by Han Lin Yap
 * **[[-prefix-free|http://leaverou.github.io/prefixfree/]]** by Lea Verou
 * **[[Autoprefixer|https://github.com/ai/autoprefixer]]** by Andrey Sitnik
@@ -441,46 +457,47 @@ Looking for a way to conditionally load these scripts client-side based on featu
 ## CSS, core modules
 
 #### Selectors, [L3-spec](http://www.w3.org/TR/selectors/), [L4-spec](http://www.w3.org/TR/selectors4/)
-* **[[selectivizr |http://selectivizr.com/]]** by Keith Clark
+* **[[selectivizr |http://selectivizr.com]]** by Keith Clark
 * **[[cssParentSelector |http://demo.idered.pl/jQuery.cssParentSelector/]]** by Kasper Mikiewicz
-* **[[CSS3/4 querySelectorAll and matches polyfill |https://github.com/termi/CSS_selector_engine]]** by Егор Халимоненко. Pure JS with optional IE6/7 support. Currently CSS4 Selector API supporting:
-  * subject of a selector: "div! a[href*=twitter]"
-  * :scope pseudo-class: ":scope>*:nth-child(2n+1)"
-  * nodesRef: ``document.querySelector("a", <div>)`` -> ``<a>`` child of ``<div>``
+* **[[CSS3/4 `querySelectorAll` and matches polyfill |https://github.com/termi/CSS_selector_engine]]** by Егор Халимоненко. Pure JS with optional IE6/7 support. Currently CSS4 Selector API supporting:
+  * subject of a selector: `div! a[href*=twitter]`
+  * `:scope` pseudo-class: `:scope>*:nth-child(2n+1)`
+  * nodesRef: `document.querySelector("a", <div>)` -> `<a>` child of `<div>`
 
 #### Values and Units, [spec](http://www.w3.org/TR/css3-values/)
 * **[[CSS3 - REM Unit conversion |https://github.com/chuckcarpenter/REM-unit-polyfill]]** by Chuck Carpenter and Lucas Serven
-  * Evaluates stylesheets for REM declarations, converts them to pixels and appends to the HEAD. Has no dependencies, but can easily be implemented with Modernizr/Yepnope for loading. 
+  * Evaluates stylesheets for `REM` declarations, converts them to pixels and appends to the `HEAD`. Has no dependencies, but can easily be implemented with Modernizr/Yepnope for loading. 
 * **[[Units|https://github.com/heygrady/Units]]** by Grady Kuhnline
-  * Units is a JavaScript library for converting between angle and length units (including the 'rem' unit). Both are intended for use within other libraries that need to convert between acceptable CSS units when creating polyfills.
+  * Units is a JavaScript library for converting between angle and length units (including the `rem` unit). Both are intended for use within other libraries that need to convert between acceptable CSS units when creating polyfills.
 * **[vminpoly](https://github.com/saabi/vminpoly)** by Sebastian Ferreyra 
-  * A polyfill for CSS units vw, vh & vmin.
+  * A polyfill for CSS units `vw`, `vh` & `vmin`.
 * **[Prefixfree - Viewport Relative Units Plugin](http://leaverou.github.io/prefixfree/#plugins)** by Lea Verou
-  * Another vw, vh and vmin polyfill but requires prefixfree (2kb).
+  * Another `vw`, `vh`, and `vmin` polyfill
+  * Requires prefixfree (2kb).
 * **[[cssMinMax|https://github.com/indyarmy/jquery.cssMinMax.plugin]]** by Russ Porosky
   * `min()` and `max()` jQuery plugin polyfill
   * Includes JSCSSP, so it's a bit large
 
 #### Image Values and Replaced Content, [L3-spec](http://www.w3.org/TR/css3-images/), [L4-spec](http://www.w3.org/TR/css4-images/)
 * **[[jQuery.object-fit.js|https://github.com/steveworkman/jquery-object-fit]]** by Steve Workman (fork of Simon Schmid's work)
-  * CSS3 object-fit via jQuery plugin API. Currently supports: ```object-fit: contain|cover;``` (for [[developing standard|http://dev.w3.org/csswg/css3-images/#object-fit]])
+  * CSS3 object-fit via jQuery plugin API. Currently supports: `object-fit: contain|cover;` (for [[developing standard|http://dev.w3.org/csswg/css3-images/#object-fit]])
 * **[[object-fit.js|https://github.com/anselmh/object-fit]]** by Anselm Hannemann (and Christian Schaefer)
-  * CSS3 ```object-fit``` via vanilla JS polyfill. Currently supports: ```object-fit: contain|cover|fill``` (for [[CR standard|http://www.w3.org/TR/css3-images/#the-object-fit]])
+  * CSS3 `object-fit` via vanilla JS polyfill. Currently supports: `object-fit: contain|cover|fill` (for [[CR standard|http://www.w3.org/TR/css3-images/#the-object-fit]])
 * **[[-image-set on img elements |https://github.com/fabdrol/retina-img-set]]** by Fabian Tollenaar
 
 #### Backgrounds and Borders, [spec](http://www.w3.org/TR/css3-background/)
-* **[[CSS3 PIE |http://css3pie.com/]]** by Jason Johnston
-  * CSS3 decoration rendering for IE 6-9. Supports: border-radius, box-shadow, multiple backgrounds, linear gradients, border-image
+* **[[CSS3 PIE |http://css3pie.com]]** by Jason Johnston
+  * CSS3 decoration rendering for IE 6-9. Supports: `border-radius`, `box-shadow`, multiple backgrounds, linear gradients, `border-image`
 * **[[background-size polyfill|https://github.com/louisremi/background-size-polyfill]]** by Louis-Rémi Babé
-  * `background-size` for IE7 and IE8 via Microsoft's proprietary CSS behavior / .htc-script
+  * `background-size` for IE7 and IE8 via Microsoft's proprietary CSS behavior / `.htc-script`
 
 #### Basic user interface, [spec](http://www.w3.org/TR/css3-ui/)
 * **[[jQuery Text Overflow plugin|http://www.bramstein.com/projects/text-overflow/]]** by Devon Govett, Andrew A. Kononykhin, Micky Hulse
-  * Text-overflow via jQuery plugin API (for [[developing standard|http://dev.w3.org/csswg/css3-ui/#text-overflow]])
+  * `text-overflow` via jQuery plugin API (for [[developing standard|http://dev.w3.org/csswg/css3-ui/#text-overflow]])
 * **[[borderBoxModel|https://github.com/albertogasparin/borderBoxModel]]** by Alberto Gasparin
   * `box-sizing: border-box;` javascript polyfill for IE6+
-* **[[box-sizing-polyfill|https://github.com/Schepp/box-sizing-polyfill]]** by Christian "Schepp" Schaefer
-  * `box-sizing: border-box;` for IE6 and IE7 via Microsoft's proprietary CSS behavior / .htc-script
+* **[[box-sizing-polyfill|https://github.com/Schepp/box-sizing-polyfill]]** by Christian “Schepp” Schaefer
+  * `box-sizing: border-box;` for IE6 and IE7 via Microsoft's proprietary CSS behavior / `.htc-script`
 * **[[Borderbox for Compass|https://github.com/doctyper/compass-borderbox]]** by Richard Herrera
   * `box-sizing: border-box;` polyfill for SASS/Compass. Outputs equivalent CSS for IE6 & 7
 
@@ -497,19 +514,19 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[jQuery Media Helpers | https://github.com/scottjehl/jQuery-Media-Helpers]]** by Scott Jehl
   * Some media query and cross-browser responsive design helpers, abstracted from jQuery Mobile
 * **[pointeraccuracy.js](https://github.com/n-fuse/pointeraccuracy.js)** by n-fuse
-  * Implementation of the 'pointer' media query
+  * Implementation of the `pointer` media query
 
 #### Conditional rules, [spec](http://www.w3.org/TR/css3-conditional/)
 * **[[CSS.supports() | https://gist.github.com/codler/03a0995195aa2859465f]]** by Han Lin Yap
 * **[[CSS.supports polyfill | https://github.com/termi/CSS.supports/]]** by Егор Халимоненко
 * **[[@supports polyfill | https://github.com/kjarmicki/fq-polyfill]]** by Krystian Jarmicki
-  * Polyfills window.CSS.supports() method and @supports rules in stylesheets
+  * Polyfills `window.CSS.supports()` method and `@supports` rules in stylesheets
 
 ## CSS, text modules
 
 #### Text decoration, [spec](http://www.w3.org/TR/css-text-decor-3/)
 * **[[jQuery Text Shadow|https://github.com/heygrady/textshadow]]** by heygrady
-  * Text-shadow action via jQuery plugin API
+  * `text-shadow` action via jQuery plugin API
 
 ## CSS, font modules
 
@@ -520,12 +537,12 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 #### Multi-column Layout, [spec](http://www.w3.org/TR/css3-multicol/)
 * **[[CSS3 - Multi Column |https://github.com/BetleyWhitehorne/CSS3MultiColumn]]** Updated for HTML5 tags
-  * Supports: column-count, column-width, column-gap, column-rule
+  * Supports: `column-count`, `column-width`, `column-gap`, `column-rule`
  **[[Original by |http://www.csscripting.com/css-multi-column/]]** by Cédric Savarese
 
 #### Flexible Box Layout, [spec](http://www.w3.org/TR/css3-flexbox/)
 * **[[Flexie |http://github.com/doctyper/flexie]]** by Richard Herrera
-  * Flexible box model - _old spec from 2009_. (flexbox) Supports: box-orient, box-align, box-direction, box-pack, box-flex, box-ordinal-group
+  * Flexible box model - _legacy spec from 2009_. (flexbox) Supports: `box-orient`, `box-align`, `box-direction`, `box-pack`, `box-flex`, `box-ordinal-group`
 
 #### Grid Layout, [spec](http://www.w3.org/TR/css3-grid-layout/)
 * **[[Grid Layout Polyfill |https://github.com/codler/Grid-Layout-Polyfill]]** by Han Lin Yap
@@ -535,7 +552,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 ### Regions, [spec](http://www.w3.org/TR/css3-regions/)
 * **[[CSS Regions Polyfill|http://adobe-webplatform.github.com/css-regions-polyfill/]]** - by Mihai Corlan & Razvan Caliman
-  * JavaScript library for enabling support for [[CSS Regions proposal|http://dev.w3.org/csswg/css3-regions/]]. Attention: work in progress!
+  * JavaScript library for enabling support for [[CSS Regions proposal|http://dev.w3.org/csswg/css3-regions/]]. _**Attention:** work in progress!_
 
 ## CSS, effects modules
 
@@ -545,7 +562,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 #### Filter Effects, [spec](http://www.w3.org/TR/filter-effects/)
 * **[[Polyfilter - a CSS Filters Polyfill|https://github.com/Schepp/CSS-Filters-Polyfill]]** by Christian "Schepp" Schaefer
-  * CSS filter effects for Chrome 20+, Safari 6+, Firefox 4+, IE 6 - 9 and some mobile browsers.
+  * CSS `filter` effects for Chrome 20+, Safari 6+, Firefox 4+, IE 6–9 and some mobile browsers.
 
 ## CSS, generated content
 * **[[CSS Polyfills|https://github.com/philschatz/css-polyfills.js]]** by philschatz
@@ -558,7 +575,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 ## Notification API
 * **[[notification.js| http://adodson.com/notification.js]]** by Andrew Dodson
-* **[[desktop-notify| https://github.com/ttsvetko/HTML5-Desktop-Notifications]]** by Tsvetan Tsvetkov (uses deprecated syntax - createNotification)
+* **[[`desktop-notify`| https://github.com/ttsvetko/HTML5-Desktop-Notifications]]** by Tsvetan Tsvetkov (uses deprecated syntax - createNotification)
 * **[[html5-notifications| https://gist.github.com/Asmod4n/6030828]]** by Hendrik Beskow
 
 ## XBL
@@ -571,7 +588,7 @@ Looking for a way to conditionally load these scripts client-side based on featu
 ## Flash 
 * **[[Mozilla Shumway|https://github.com/mozilla/shumway]]** 
   * Flash VM and runtime written in JavaScript.
-* **[[Google Swiffy|http://swiffy.googlelabs.com/]]**
+* **[[Google Swiffy|http://swiffy.googlelabs.com]]**
   * Webapp converts SWF to HTML+JS. Supports subset of SWF 8 and ActionScript 2.0, and webkit-only output.
 * **[[Gordon|https://github.com/tobeytailor/gordon/wiki/]]** 
   * Javascript that interprets SWFs live. Plays only SWF1 files completely, as well as most of the SWF2 features.
@@ -581,14 +598,14 @@ Looking for a way to conditionally load these scripts client-side based on featu
 * **[[Visibility.js|https://github.com/ai/visibility.js]]** by Andrey Sitnik
 * **[[visibly.js|https://github.com/addyosmani/visibly.js]]** by Addy Osmani
 * **[[Page Visibility shim for jQuery|https://github.com/mathiasbynens/jquery-visibility]]** by Mathias Bynens
-  * The [[HTML5 Page Visibility API|http://www.w3.org/TR/page-visibility/]] allows you to determine whether your web page is visible to the user, is hidden in background tab or is prerendering. visibility.js deals with vendor-prefixes and provides a fallback for browsers without this API by assuming the page is always visible. However, this is a wrapper more than a polyfill.
+  * The [[HTML5 Page Visibility API|http://www.w3.org/TR/page-visibility/]] allows you to determine whether your web page is visible to the user, is hidden in background tab, or is prerendering. visibility.js deals with vendor-prefixes and provides a fallback for browsers without this API by assuming the page is always visible. However, this is a wrapper more than a polyfill.
 
 ## Web Performance
 
 * **[[UserTiming.js|https://github.com/nicjansma/usertiming.js]]** by Nic Jansma
 * **[`performance.now()`](https://gist.github.com/paulirish/5438650)** by Paul Irish
 * **[[Core Estimator|https://github.com/oftn/core-estimator]]** by Eli Grey, Devin Samarin, and Yorick van Pelt
-  * A polyfill for [[navigator.hardwareConcurrency|https://wiki.whatwg.org/wiki/Navigator_HW_Concurrency]].
+  * A polyfill for [[`navigator.hardwareConcurrency`|https://wiki.whatwg.org/wiki/Navigator_HW_Concurrency]].
 
 ## Hyphenation
 * **[[hyphenator|http://code.google.com/p/hyphenator/]]** by Mathias Nater 
@@ -601,44 +618,50 @@ Looking for a way to conditionally load these scripts client-side based on featu
 
 ## Media Fragments
 
-* **[[xywh.js|https://github.com/tomayac/xywh.js]]** Polyfill that lets you crop images and videos simply by using specific `x`, `y`, `w`(idth), and `h`(eight) parameters from their URIs. ﻿The library implements the [[spatial media fragments|http://www.w3.org/TR/media-frags/#naming-space]] dimension of the W3C Media Fragments URI specification.
-* **[[mediafragments.js|https://github.com/tomayac/Media-Fragments-URI]]** Polyfill that lets you place deep links into videos and audios simply by using a specific `t`(ime) parameter from their URIs. ﻿The library implements the [[temporal media fragments|http://www.w3.org/TR/media-frags/#naming-time]] dimension of the W3C Media Fragments URI specification.
+* **[[xywh.js|https://github.com/tomayac/xywh.js]]** Polyfill that lets you crop images and videos simply by using specific `x`, `y`, `w`(idth), and `h`(eight) parameters from their URIs. 
+  * The library implements the [[spatial media fragments|http://www.w3.org/TR/media-frags/#naming-space]] dimension of the W3C Media Fragments URI specification.
+* **[[mediafragments.js|https://github.com/tomayac/Media-Fragments-URI]]** Polyfill that lets you place deep links into videos and audios simply by using a specific `t`(ime) parameter from their URIs. 
+  * The library implements the [[temporal media fragments|http://www.w3.org/TR/media-frags/#naming-time]] dimension of the W3C Media Fragments URI specification.
 
 ## Other
 * **[`AnimationFrame`](https://github.com/kof/animation-frame)** even better animation frame by Oleg Slobodskoi
 * **[`requestAnimationFrame`](http://paulirish.com/2011/requestanimationframe-for-smart-animating/)** by Erik Möller
-* **[Overthrow](https://github.com/filamentgroup/Overthrow)** - overflow:auto detection and polyfill
-* **[iScroll](https://github.com/cubiq/iscroll)** - The overflow:scroll for mobile webkit
+* **[Overthrow](https://github.com/filamentgroup/Overthrow)** - `overflow:auto` detection and polyfill
+* **[iScroll](https://github.com/cubiq/iscroll)** - The `overflow:scroll` for mobile webkit
 * **[`RadioNodeList` polyfill](https://gist.github.com/1647489)**
 * **[screenfull.js](https://github.com/sindresorhus/screenfull.js)** - Simple wrapper for cross-browser usage of the JavaScript Fullscreen API
-* ``<marquee scrollamount="100%">blink</marquee>`` - HTML-only polyfill for the no longer supported ``<blink>`` element.
+* `<marquee scrollamount="100%">blink</marquee>` - HTML-only polyfill for the no longer supported `<blink>` element.
 * **[rsvp.js](https://github.com/tildeio/rsvp.js)** - Implementation of Promises/A with mixin for turning objects into event targets.
-* **[P.js](https://github.com/EvandroLG/P)** - It's an agnostic, cross-browser and very lightweight library to help you to work with Promise in JavaScript.
-* **[pointeraccuracy.js](https://github.com/n-fuse/pointeraccuracy.js)** - Implementation of the 'pointer' media query
+* **[P.js](https://github.com/EvandroLG/P)** - An agnostic, cross-browser and very lightweight library to help you to work with Promise in JavaScript.
+* **[pointeraccuracy.js](https://github.com/n-fuse/pointeraccuracy.js)** - Implementation of the `pointer` media query
 * **[`scrollTo(x, y, 'smooth')`](https://github.com/iamdustan/smoothscroll)** – CSSOM View smooth scroll polyfill
-* **[window.location.origin fix for IE](http://tosbourn.com/2013/08/javascript/a-fix-for-window-location-origin-in-internet-explorer/)** - A fix to allow you to use window.location.origin consistently
+* **[`window.location.origin` fix for IE](http://tosbourn.com/2013/08/javascript/a-fix-for-window-location-origin-in-internet-explorer/)** - A fix to allow you to use window.location.origin consistently
 
 ## Mixed!
 
-* **[Webshims Lib](http://afarkas.github.com/webshim/demos/)** several Polyfills using lightweight capability based loading concept (shiv, innershiv, canvas, forms, ES5, localStorage/sessionStorage, JSON, geolocation) by Alexander Farkas
-* **[Assorted file formats](https://github.com/bebraw/jswiki/wiki/File-Formats)** decoding of several file formats done in javascript, documented on the excellent [jswiki](https://github.com/bebraw/jswiki/wiki)
+* **[Webshims Lib](http://afarkas.github.com/webshim/demos/)** several Polyfills using lightweight capability based loading concept (shiv, innershiv, canvas, forms, ES5, `localStorage`/`sessionStorage`, JSON, geolocation) by Alexander Farkas
+* **[Assorted file formats](https://github.com/bebraw/jswiki/wiki/File-Formats)** decoding of several file formats done in Javascript, documented on the excellent [jswiki](https://github.com/bebraw/jswiki/wiki)
 * **[Polyfill.js](https://github.com/kbjr/polyfill.js)** Polyfills loaded dynamically based on need (list of available polyfills on the linked page) by James Brumond
 * **[ES5/DOM shim](https://github.com/termi/ES5-DOM-SHIM)** implements [DOM API](http://dvcs.w3.org/hg/domcore/raw-file/tip/Overview.html) and EcmaScript 5 (and some from ES6), and bug fixing in IE6+ and other browsers:
- * Add methods such [add/remove]EventListener, querySelector[All], setSelectionRange, etc in IE6+
- * Add Element/Node properties such classList, children, [first/last]ElementChild, reversed, control, labels, etc in IE6+
- * Add methods such insertAdjacentHTML (old FF), stopImmediatePropagation  (Opera < 12) and properties reversed, control, labels, etc in W3C browsers
+ * Add methods such [`add`/`remove`]`EventListener`, `querySelector`[`All`], `setSelectionRange`, etc in IE6+
+ * Add `Element`/`Node` properties such `classList`, `children`, [`first`/`last`]`ElementChild`, `reversed`, `control`, `labels`, etc in IE6+
+ * Add methods such `insertAdjacentHTML` (old FF), `stopImmediatePropagation`  (Opera < 12) and properties `reversed`, `control`, `labels`, etc in W3C browsers
  * Add ES5/6 methods in all browsers
- * Add DOM4 methods append, prepend, after, before, replace, remove, match in all browsers
+ * Add DOM4 methods `append`, `prepend`, `after`, `before`, `replace`, `remove`, `match` in all browsers
  * Provide bugs fixing for DOM and ES in IE, Opera, Chrome, FF
- * and more with low cost (~8KiB for W3C browsers, ~16KiB for IE8 and ~18KiB for IE6/7 [gzip])
+ * and more with low cost: 
+   * ≈8KiB for W3C browsers
+   * ≈16KiB for IE8
+   * ≈18KiB for IE6/7 [gzip]
 
 ## Everything!
 
 * **[[console-polyfill|https://github.com/paulmillr/console-polyfill]]** by Paul Miller. Adds no-operation console methods to environments where console is not available. Basically makes console safe to use.
 * **[[ie7.js, ie8.js, ie9.js |http://code.google.com/p/ie7-js/]]** by Dean Edwards
   * A JavaScript library to make MSIE behave like a modern browser.  Many fixes including PNG transparency, CSS styles/selectors, rendering bug fixes, etc.
-* **[[CSS3PIE|http://css3pie.com/]]**
+* **[[CSS3PIE|http://css3pie.com]]**
 
 ## Contributors
 
-Edited and maintained by [[Paul Irish |http://paulirish.com]]. Contributions from [[Jonathan Cook |http://code.google.com/p/html5-shims/wiki/LinksandResources]], [[Mark Boas |http://www.html5patch.com/]], [[Michael Behan |http://twitter.com/#!/irishbehan]], [Mathias Bynens](http://mathiasbynens.be/), [Eli Grey](http://eligrey.com), Øyvind Sean Kinsey, and others.
+Edited and maintained by [[Paul Irish |http://paulirish.com]]. 
+Contributions from [[Jonathan Cook |http://code.google.com/p/html5-shims/wiki/LinksandResources]], [[Mark Boas |http://www.html5patch.com]], [[Michael Behan |http://twitter.com/#!/irishbehan]], [Mathias Bynens](http://mathiasbynens.be/), [Eli Grey](http://eligrey.com), Øyvind Sean Kinsey, and others.
