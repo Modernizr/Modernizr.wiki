@@ -48,14 +48,14 @@ See [[HTML5PLEASE |http://html5please.com]].
 ## Web Storage (`LocalStorage` and `SessionStorage`)
 * **[[storage polyfill |http://www.calormen.com/polyfill/#storage]]** by Joshua Bell
 * **[[storage polyfill |http://gist.github.com/350433]]** by Remy Sharp
-* **[[`sessionStorage` |http://code.google.com/p/sessionstorage/]]** by Andrea Giammarchi 
+* **[`sessionStorage`](http://code.google.com/p/sessionstorage/)** by Andrea Giammarchi 
 * **[[Amplify.js |http://amplifyjs.com]]** by appendTo 
 * **[[YUI3 CacheOffline |http://developer.yahoo.com/yui/3/cache/#offline]]** by YUI team
 * **[[textStorage.js |https://gist.github.com/1221115]]** by sofish *Using `localStorage` API* *Fallback for IE6+*
 
 ### Non HTML5 API Solutions
 * **[[ssw |http://github.com/molily/javascript-client-side-session-storage]]** by Matthias Schäfer
-* **[[$.store |https://github.com/medialize/jQuery-store]]** by Rodney Rehm
+* **[`$.store`](https://github.com/medialize/jQuery-store)** by Rodney Rehm
 * **[[lawnchair |https://github.com/brianleroux/lawnchair]]** by Brian Leroux
 * **[[store.js |https://github.com/marcuswestin/store.js]]** by Marcus Westin
 * **[[PersistJS |http://pablotron.org/?cid=1557]]** by Paul Duncan
@@ -64,15 +64,15 @@ See [[HTML5PLEASE |http://html5please.com]].
 ## Sectioning Elements
 * **[[html5shiv |http://github.com/afarkas/html5shiv]]** by afarkas, Jon Neal & community
   * Enables for print use, as well
-* **[[ ~~innerShiv~~ |http://jdbartlett.github.com/innershiv]]** by Joe Bartlett
+* **[~~innerShiv~~](http://jdbartlett.github.com/innershiv)** by Joe Bartlett
   * ~~Enables elements for `innerHTML` use~~
   * **Deprecated:** replaced by `html5shiv`
 
 ## Video
 * **[[html5media |http://github.com/etianen/html5media]]** 
-  * *Uses flowplayer swf for fallback.*
+  * *Uses Flowplayer SWF for fallback.*
 * **[[mediaelement.js |http://mediaelementjs.com]]** by John Dyer
-  * swf player that mimics HTML5 media API. Consistent UI across browsers and flash. `<track>` support.
+  * SWF player that mimics HTML5 media API. Consistent UI across browsers and flash. `<track>` support.
 * **[[SublimeVideo |http://sublimevideo.net/]]**
   * World's first zero maintenance HTML5 video player as a service solution.
 * **[[video.js |http://videojs.com]]** by Zencoder
@@ -98,7 +98,7 @@ See [[HTML5PLEASE |http://html5please.com]].
   * HTML5 audio/video media player UI, easy to integrate and independent of other JS libraries.
 
 ## New Events
-* **[[`transitionEnd` |https://github.com/EvandroLG/transitionEnd/]]** Agnostic, cross-browser lib. Work with the `transitionend` event.
+* **[`transitionEnd`](https://github.com/EvandroLG/transitionEnd/)** Agnostic, cross-browser lib. Work with the `transitionend` event.
 
 ## IndexedDB
 * **[[IndexedDB Polyfill | http://nparashuram.com/IndexedDBShim]] by [[Parashuram| http://nparashuram.com]]**
@@ -214,8 +214,8 @@ See [[HTML5PLEASE |http://html5please.com]].
 * * **[[PJAX|http://pjax.heroku.com]]** (`pushState` + ajax = pjax) by Chris Wanstrath (not a polyfill)
 
 ### `hashchange` Event
-* **[[`hashchange` jQuery event |http://benalman.com/projects/jquery-hashchange-plugin/]]** by Ben Alman
-* **[[`HistoryManager` Mootools Plugin |http://mootools.net/forge/p/historymanager/]]** by Arieh Glazer
+* **[`hashchange` jQuery event ](http://benalman.com/projects/jquery-hashchange-plugin/)** by Ben Alman
+* **[`HistoryManager` Mootools Plugin ](http://mootools.net/forge/p/historymanager/)** by Arieh Glazer
 * **[[SWFAddress |http://www.asual.com/swfaddress/]]** (popular among Flash developers) & **[[jQuery Address |http://www.asual.com/jquery/address/]]** by Asual DZZD
 * **[[jQuery Ajaxy|http://balupton.com/projects/jquery-ajaxy]]** by Benjamin Lupton
 * **[[Hasher|https://github.com/millermedeiros/hasher/]]** by Miller Medeiros
@@ -225,10 +225,10 @@ See [[HTML5PLEASE |http://html5please.com]].
 * **[[Drag drop shim | https://github.com/timruffles/ios-html5-drag-drop-shim]]** by Tim Ruffles
 
 ## EventSource
-* **[[`EventSource` |https://github.com/remy/polyfills/blob/master/EventSource.js]]** by Remy Sharp
-* **[[`jQuery.EventSource` |http://github.com/rwldrn/jquery.eventsource]]** by Rick Waldron
-* **[[`EventSource` |https://github.com/Yaffle/EventSource/blob/master/eventsource.js]]** by Yaffle
-* **[[`EventSource` |https://github.com/amvtek/EventSource]]** by AmvTek
+* **[`EventSource` ](https://github.com/remy/polyfills/blob/master/EventSource.js)** by Remy Sharp
+* **[`jQuery.EventSource` ](http://github.com/rwldrn/jquery.eventsource)** by Rick Waldron
+* **[`EventSource` ](https://github.com/Yaffle/EventSource/blob/master/eventsource.js)** by Yaffle
+* **[`EventSource` ](https://github.com/amvtek/EventSource)** by AmvTek
   * Provides in-browser **Unit Tests** suite
   * Documents what needs to be considered when patching `EventSource`
 
@@ -264,7 +264,7 @@ See [[HTML5PLEASE |http://html5please.com]].
 ## `<datalist>`
 * **[jQuery HTML5 `datalist` plugin](http://miketaylr.com/code/datalist.html)** by miketaylr. 
 * **[Relevant Dropdowns](http://css-tricks.com/15346-relevant-dropdowns-polyfill-for-datalist/)** by Chris Coyier.
-* **[[`datalist` fallback|http://adactio.com/journal/4272/]]** by adactio. Not a polyfill, but it's done with <abbr title="Progressive Enhancement">PE</abbr>. 
+* **[`datalist` fallback](http://adactio.com/journal/4272/)** by adactio. Not a polyfill, but it's done with <abbr title="Progressive Enhancement">PE</abbr>. 
 * **[Webshims Lib](http://afarkas.github.com/webshim/demos/)** has support for `datalist` element (includes `input[list]`, `input[selectedOption]`, `datalist[options]`) by Alexander Farkas
 
 ## `<ol reversed>`
@@ -407,15 +407,15 @@ See [[HTML5PLEASE |http://html5please.com]].
 * **[wicked-good-xpath](https://code.google.com/p/wicked-good-xpath/)** rewrite of js-xpath with support for newer (>9) IE versions
 
 ## Arrays
-* **[[`Array.prototype.slice` | https://gist.github.com/brettz9/6093105]]** adds ability to treat DOM elements as arrays. This behavior is not required by any standard given that it applies to host object behavior (which is implementation-dependent), but it is not forbidden either.
+* **[`Array.prototype.slice` ]( https://gist.github.com/brettz9/6093105)** adds ability to treat DOM elements as arrays. This behavior is not required by any standard given that it applies to host object behavior (which is implementation-dependent), but it is not forbidden either.
 * **[[Array Generics | https://github.com/plusdude/array-generics]]** 
   * Implementation of standard Array methods (introduced in ECMAScript 5th edition) and shorthand generics (JavaScript 1.8.5) 
   * Browser support: Internet Explorer 6+, Firefox 1.5+, Chrome, Safari, Opera.
 
 ## ECMAScript 5
 * `Array.prototype` methods from MDN: 
-**[[`indexOf` | https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/indexOf]]**, **[[`lastIndexOf` | https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/lastIndexOf]]**, **[[`forEach` | https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/forEach]]**, **[[`every` | https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/every]]**, **[[`filter` | https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/filter]]**, **[[`some` | https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/some]]**, **[[`map` | https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/map]]**, **[[`reduce` | https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/reduce]]**, **[[`reduceRight` | https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/reduceRight]]**
-* **[[`Function.prototype.bind` | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/bind]]** from MDN.
+**[`indexOf` ]( https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/indexOf)**, **[`lastIndexOf` ]( https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/lastIndexOf)**, **[`forEach` ]( https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/forEach)**, **[`every` ]( https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/every)**, **[`filter` ]( https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/filter)**, **[`some` ]( https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/some)**, **[`map` ]( https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/map)**, **[`reduce` ]( https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/reduce)**, **[`reduceRight` ]( https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/reduceRight)**
+* **[`Function.prototype.bind` ]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/bind)** from MDN.
 * **[[es5-shim |http://github.com/kriskowal/es5-shim/]]** by Kris Kowal, Tom Robinson, community.
 * **[[Xccessors |http://purl.eligrey.com/github/Xccessors]]** by Eli Grey. 
   * Implements ES5 accessors (getters and setters) for browsers supporting legacy methods and/or legacy methods for browsers supporting ES5.
@@ -430,12 +430,12 @@ See [[HTML5PLEASE |http://html5please.com]].
 
 ## ECMAScript 6 (Harmony)
 * **[[es6-shim |http://github.com/paulmillr/es6-shim/]]** by Paul Miller.
-* **[[`WeakMap`, `Map`, `Set`, `HashMap` - ES6 Collections |https://github.com/Benvie/ES6-Harmony-Collections-Shim]]** by Brandon Benvie.
+* **[`WeakMap`, `Map`, `Set`, `HashMap` - ES6 Collections ](https://github.com/Benvie/ES6-Harmony-Collections-Shim)** by Brandon Benvie.
 * **[[ES6 `Map` Shim |https://github.com/eriwen/es6-map-shim]]** by Eric Wendelin.
   * Destructive shim that follows the latest specification as closely as possible.
 * **[[ECMAScript 6 polyfil |https://github.com/monolithed/ECMAScript-6]]** by Alexander Guinness.
-* **[[`Function.create` |https://github.com/walling/Function.create.js]]** by Bjarke Walling.
-* **[[`String.prototype.contains` |https://github.com/robertkowalski/contains.js]]** by Robert Kowalski.
+* **[`Function.create` ](https://github.com/walling/Function.create.js)** by Bjarke Walling.
+* **[`String.prototype.contains` ](https://github.com/robertkowalski/contains.js)** by Robert Kowalski.
 * **[`Object.observe()` shim](https://github.com/KapIT/observe-shim)** by Kap IT
 * **[[ES6 shim|https://github.com/inexorabletash/polyfill/blob/master/es6.js]]** by inexorabletash
 * **[[ES6 `Map`, `Set`, `WeakMap`|https://github.com/EliSnow/Blitz-Collections]]** by EliSnow
@@ -575,7 +575,7 @@ See [[HTML5PLEASE |http://html5please.com]].
 
 ## Notification API
 * **[[notification.js| http://adodson.com/notification.js]]** by Andrew Dodson
-* **[[`desktop-notify`| https://github.com/ttsvetko/HTML5-Desktop-Notifications]]** by Tsvetan Tsvetkov (uses deprecated syntax - createNotification)
+* **[`desktop-notify`]( https://github.com/ttsvetko/HTML5-Desktop-Notifications)** by Tsvetan Tsvetkov (uses deprecated syntax - createNotification)
 * **[[html5-notifications| https://gist.github.com/Asmod4n/6030828]]** by Hendrik Beskow
 
 ## XBL
@@ -605,7 +605,7 @@ See [[HTML5PLEASE |http://html5please.com]].
 * **[[UserTiming.js|https://github.com/nicjansma/usertiming.js]]** by Nic Jansma
 * **[`performance.now()`](https://gist.github.com/paulirish/5438650)** by Paul Irish
 * **[[Core Estimator|https://github.com/oftn/core-estimator]]** by Eli Grey, Devin Samarin, and Yorick van Pelt
-  * A polyfill for [[`navigator.hardwareConcurrency`|https://wiki.whatwg.org/wiki/Navigator_HW_Concurrency]].
+  * A polyfill for [`navigator.hardwareConcurrency`](https://wiki.whatwg.org/wiki/Navigator_HW_Concurrency).
 
 ## Hyphenation
 * **[[hyphenator|http://code.google.com/p/hyphenator/]]** by Mathias Nater 
