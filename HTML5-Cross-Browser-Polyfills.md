@@ -79,8 +79,8 @@ See [[HTML5PLEASE |http://html5please.com]].
   * Device fixes. `<track>` support
 * **[[LeanBack Player - HTML5 audio/video media player |http://www.leanbackplayer.com]]**
   * HTML5 audio/video media player UI, easy to integrate and independent of other JS libraries.
-* **[[video for everybody| http://web.archive.org/web/20101205155004/http://camendesign.com/code/video_for_everybody]]** by Kroc Camen ([[orig.| http://camendesign.com/code/video_for_everybody]])
-  * The granddaddy of `<video>` fallbacks. Markup-based solution; works *without* javascript! A must read.
+* **[[video for everybody| http://web.archive.org/web/20101205155004/http://camendesign.com/code/video_for_everybody]]** by Kroc Camen ([original](http://camendesign.com/code/video_for_everybody))
+  * The granddaddy of `<video>` fallbacks. Markup-based solution; works *without* Javascript! A must read.
 
 ### VTT: Video Timed Track (subtitles)
 * **[[videosub |http://www.storiesinflight.com/js_videosub/]]**
@@ -93,7 +93,7 @@ See [[HTML5PLEASE |http://html5please.com]].
 * **[[audioJS | http://github.com/EvandroLG/audioJS]]** AudioJS is a agnostic and cross-browser lib to work easily with the AudioContext API of HTML5.
 * **[[jPlayer | http://github.com/happyworm/jPlayer]]** custom `<audio>` player with jQuery dependency, flash fallback
 * **[[audio.js | http://kolber.github.com/audiojs]]** custom `<audio>` player, flash fallback by ab+c
-* **[[SoundManager2 | http://www.schillmania.com/projects/soundmanager2]]** custom <audio> player, flash fallback, API, extensive documentation
+* **[[SoundManager2 | http://www.schillmania.com/projects/soundmanager2]]** custom `<audio>` player, flash fallback, API, extensive documentation
 * **[[LeanBack Player - HTML5 audio/video media player |http://www.leanbackplayer.com]]**
   * HTML5 audio/video media player UI, easy to integrate and independent of other JS libraries.
 
@@ -127,7 +127,7 @@ See [[HTML5PLEASE |http://html5please.com]].
 * **[[nwx forms|https://github.com/dperini/nwxforms]]** ([[demo|http://dl.dropbox.com/u/598365/html5forms/html5forms.html]]) by Diego Perini
 * **[HTML5 Form Shim](https://github.com/dsheiko/HTML5-Form-Shim)** by Dmitry Sheiko
 * **[jQuery form shim](http://adodson.com/jquery.form.js/)** by Andrew Dodson: [GitHub](https://github.com/MrSwitch/jquery.form.js)
-* **[[html5widgets |http://www.useragentman.com/blog/2010/07/27/cross-browser-html5-forms-using-modernizr-webforms2-and-html5widgets/]]** by Zoltan Hawryluk: uses webforms2 a few other battle-tested scripts for datepicker and colorpicker.
+* **[[html5widgets |http://www.useragentman.com/blog/2010/07/27/cross-browser-html5-forms-using-modernizr-webforms2-and-html5widgets/]]** by Zoltan Hawryluk: uses **webforms2** a few other battle-tested scripts for datepicker and colorpicker.
 * **[gallery-html5-forms YUI3 gallery module](http://yuilibrary.com/gallery/show/html5-forms)** (HTML5-enable forms for legacy browsers; requires YUI3) by Matt Snider (doesn't include `type=number` or `type=range`)
 * **[selectedOptions multiple `<select>` shim](https://gist.github.com/4212217)** by Brett Zamir
 * **[`oninput` event shim](http://benalpert.com/2013/06/18/a-near-perfect-oninput-shim-for-ie-8-and-9.html)** by Ben Alpert
@@ -149,13 +149,13 @@ See [[HTML5PLEASE |http://html5please.com]].
 * **[[formvalidation.js|https://github.com/chemerisuk/formvalidation.js/]]** by Maksim Chemerisuk
 * **[jquery.html5form](http://www.matiasmancini.com.ar/jquery-plugin-ajax-form-validation-html5.html)** by Matias Mancini
 
-### Web Forms : input placeholder
+### Web Forms : `<input placeholder="…">`
 
-* **[Placeholder](https://github.com/UmbraEngineering/Placeholder)** (multiple different placeholder implementations for different use cases) by James Brumond
+* **[Placeholder](https://github.com/UmbraEngineering/Placeholder)** by James Brumond (multiple different placeholder implementations for different use cases) 
 * **[Placeholder jQuery plugin](http://github.com/mathiasbynens/jquery-placeholder)** by Mathias Bynens
 * **[Placeholder Enhanced](https://github.com/dciccale/placeholder-enhanced)** by Denis Ciccale
 * **[jquery-placeholder](https://github.com/diy/jquery-placeholder)** by Brian Reavis (doesn't set `input`'s value)
-* **[jquery.HTML5Support](https://github.com/amiel/html5support)** (supports `placeholder` and `autofocus`) by Amiel Martin
+* **[jquery.HTML5Support](https://github.com/amiel/html5support)** by Amiel Martin (supports `placeholder` and `autofocus`) 
 * **[jquery.placeholder.js](https://github.com/serby/jquery.placeholder.js)** by Paul Serby
 * **[Placeholders.js - An HTML5 placeholder attribute polyfill](https://github.com/jamesallardice/Placeholders.js)** by James Allardice (non-jQuery, works in IE6+, and also now allows for placeholders that don't disappear on focus)
 * **[placeholder-augment](https://github.com/jethrolarson/placeholder-augment)** by Jethro Larson (jQuery, IE6,  iPhone, android, etc. Placeholders don't disappear on focus.)
@@ -169,7 +169,7 @@ See [[HTML5PLEASE |http://html5please.com]].
 ## Web Workers
 * *(Personally I can't think of a good reason to use fake workers... Just sayin')*
 * **[[fakeworker |http://code.google.com/p/fakeworker-js/]]**
-* **[[web worker api shim |http://html5-shims.googlecode.com/svn/trunk/demo/workers.html]]**
+* **[[Web Worker API shim |http://html5-shims.googlecode.com/svn/trunk/demo/workers.html]]**
 * **[[Simulated Web Workers |https://github.com/timdream/simworker]]** by Timothy Guan-tin Chien
   * Web Workers for IEs and Mobile Safari; uses `iframes` to create separate environments for workers
 * **[[EasyWebWorker |https://github.com/ramesaliyev/EasyWebWorker]]** by Rameş Aliyev
@@ -188,7 +188,7 @@ See [[HTML5PLEASE |http://html5please.com]].
   * Fallback to comet long-polling
 * **[[Portal |https://github.com/flowersinthesand/portal]]** by Donghwan Kim
   * Server agnostic and supports Sharing connection, WebSocket, Server-Sent Events, Streaming and Long polling.
-* **[[DataChannel polyfill|https://github.com/piranna/DataChannel-polyfill]]** by Jesús Leganés Combarro "Piranna"
+* **[[DataChannel polyfill|https://github.com/piranna/DataChannel-polyfill]]** by Jesús Leganés Combarro “Piranna”
   * Add support for WebRTC DataChannels using a WebSockets proxy server as backend
 
 ## Geo-Location
@@ -209,9 +209,12 @@ See [[HTML5PLEASE |http://html5please.com]].
 * **[[heyoffline.js |http://oskarkrawczyk.github.com/heyoffline.js]]** by oskarkrawczyk
 
 ### HTML5 History API (pushState, replaceState, popState)
-* **[[History.js|https://github.com/browserstate/history.js]]** by Benjamin Lupton - (optional `hashchange` fallback for HTML4 browsers) 
-* **[[HTML5-History-API|https://github.com/devote/HTML5-History-API]]** by Dmitriy Pakhtinov - lightweight and fully standardize compliant implementation of History API with IE6+ support and `hashchange` implementation
-* * **[[PJAX|http://pjax.heroku.com]]** (`pushState` + ajax = pjax) by Chris Wanstrath (not a polyfill)
+* **[[History.js|https://github.com/browserstate/history.js]]** by Benjamin Lupton 
+    * (optional `hashchange` fallback for HTML4 browsers) 
+* **[[HTML5-History-API|https://github.com/devote/HTML5-History-API]]** by Dmitriy Pakhtinov 
+    * Lightweight, and fully standards-compliant implementation of History API with IE6+ support and `hashchange` implementation
+* * **[[PJAX|http://pjax.heroku.com]]** by Chris Wanstrath
+    * (`pushState` + ajax = pjax)  (not a polyfill)
 
 ### `hashchange` Event
 * **[`hashchange` jQuery event ](http://benalman.com/projects/jquery-hashchange-plugin/)** by Ben Alman
@@ -263,12 +266,12 @@ See [[HTML5PLEASE |http://html5please.com]].
 
 ## `<datalist>`
 * **[jQuery HTML5 `datalist` plugin](http://miketaylr.com/code/datalist.html)** by miketaylr. 
-* **[Relevant Dropdowns](http://css-tricks.com/15346-relevant-dropdowns-polyfill-for-datalist/)** by Chris Coyier.
+* **[Relevant Dropdowns](http://css-tricks.com/15346-relevant-dropdowns-polyfill-for-datalist/)** by Chris Coyier
 * **[`datalist` fallback](http://adactio.com/journal/4272/)** by adactio. Not a polyfill, but it's done with <abbr title="Progressive Enhancement">PE</abbr>. 
 * **[Webshims Lib](http://afarkas.github.com/webshim/demos/)** has support for `datalist` element (includes `input[list]`, `input[selectedOption]`, `datalist[options]`) by Alexander Farkas
 
 ## `<ol reversed>`
-* **[[Polyfill for `reversed` attribute on ordered lists|https://github.com/impressivewebs/HTML5-Reverse-Ordered-Lists]]** by Louis Lazaris. Also integrates with the `start` attribute, which has 100% browser support. See also: [[Reverse Ordered Lists in HTML5|http://www.impressivewebs.com/reverse-ordered-lists-html5/]]
+* **[Polyfill for `reversed` attribute on ordered lists](https://github.com/impressivewebs/HTML5-Reverse-Ordered-Lists)** by Louis Lazaris. Also integrates with the `start` attribute, which has 100% browser support. See also: [[Reverse Ordered Lists in HTML5|http://www.impressivewebs.com/reverse-ordered-lists-html5/]]
 * **[A vanilla-js polyfill (with `start` attribute support)](https://gist.github.com/1671548)**
 
 ## `<style scoped>`
@@ -286,8 +289,8 @@ See [[HTML5PLEASE |http://html5please.com]].
   * Creates the FileReader part of the [FileAPI](http://www.w3.org/TR/FileAPI/) via Silverlight for drag and drop files
 * **[[FileSaver.js|https://github.com/eligrey/FileSaver.js]]** by Eli Grey
   * Implements `saveAs()`
-  * Includes BlobBuilder shim
-* **[[mOxie|https://github.com/moxiecode/moxie]]** Polyfill pulled out from Plupload
+  * Includes `BlobBuilder` shim
+* **[[mOxie|https://github.com/moxiecode/moxie]]** Polyfill extracted from Plupload
   * FileReader, drag and drop
   * XHR2 shim for storing on IE<10, FormData
   * Flash fallback
@@ -302,7 +305,7 @@ See [[HTML5PLEASE |http://html5please.com]].
   * Working with Images: IE6+, FF 3.6+, Chrome 10+, Opera 11.1+, Safari 5.4+
 * **[[idb.filesystem.js|https://github.com/ebidel/idb.filesystem.js]]** by Eric Bidelman
   * HTML5 Filesystem API polyfill that uses IndexedDB as a storage layer.
-* **[[window.saveAs|https://gist.github.com/3552985]]** by Andrew Dodson
+* **[[`window.saveAs`|https://gist.github.com/3552985]]** by Andrew Dodson
   * Simple shim (for IE10 current Chrome and FireFox)
 
 ## Binary and Typed data
@@ -338,22 +341,22 @@ See [[HTML5PLEASE |http://html5please.com]].
   * specs: [[incubator group proposed spec|http://chromium.googlecode.com/svn/trunk/samples/audio/specification/specification.html]], [[Mozilla Audio Data API (temporary)|https://wiki.mozilla.org/Audio_Data_API]] 
 
 ## `classList`
-* **[[classList.js |http://purl.eligrey.com/github/classList.js]]** by Eli Grey.
-* **[[Minimal classList shim |https://gist.github.com/1381839]]** by Devon Govett.
+* **[[classList.js |http://purl.eligrey.com/github/classList.js]]** by Eli Grey
+* **[[Minimal `classList` shim |https://gist.github.com/1381839]]** by Devon Govett
 
 ## Cross-Document/Domain Messaging (`postMessage`)
 * **[[easyXDM | http://easyxdm.net/]]** by Sean Kinsey
   * Implements XDM and RPC in most browsers since IE6. Also ships with an endpoint for exposing ajax across the domain boundary.
-* **[[postMessage jquery plugin |http://benalman.com/projects/jquery-postmessage-plugin/]]** by Ben Alman.
+* **[[postMessage jquery plugin |http://benalman.com/projects/jquery-postmessage-plugin/]]** by Ben Alman
 
 ## Cross-Origin Resource Sharing (CORS)<a id="CORS"/>
 * **[[XDomain |https://github.com/jpillora/xdomain]]** by Jaime Pillora
   * Transparently enable cross-domain XMLHttpRequest by adding a small `proxy.html` on the destination domain*
-* **[[pmxdr |http://purl.eligrey.com/github/pmxdr]]** by Eli Grey.
+* **[[pmxdr |http://purl.eligrey.com/github/pmxdr]]** by Eli Grey
   * Implements a CORS-compliant cross-domain `XMLHttpRequest` with `postMessage`. Note that sites being requested must have a pmxdr host.
-* **[[libxdr |http://purl.eligrey.com/github/libxdr]]** by Eli Grey.
+* **[[libxdr |http://purl.eligrey.com/github/libxdr]]** by Eli Grey
   * Implements a CORS `XMLHttpRequest` drop-in using pmxdr.
-* **[[postmessage-proxied-xhr (PPX) |https://github.com/toolness/postmessage-proxied-xhr/#readme]]** by Atul Varma.
+* **[[postmessage-proxied-xhr (PPX) |https://github.com/toolness/postmessage-proxied-xhr/#readme]]** by Atul Varma
 * **[[flXHR |https://github.com/flensed/flXHR]]** by Kyle Simpson
   * Provides XHR API using Flash transport mechanism. Target server must have a `crossdomain.xml` policy file.
 
@@ -385,15 +388,15 @@ See [[HTML5PLEASE |http://html5please.com]].
   * Implements the W3C [Touch Events](http://www.w3.org/TR/touch-events/) API for IE Mobile and Tablets
 
 ## Pointer Events (CSS)
-* **[Pointer Events Polyfill](https://github.com/kmewhort/pointer_events_polyfill)** by Kent Mewhort.
+* **[Pointer Events Polyfill](https://github.com/kmewhort/pointer_events_polyfill)** by Kent Mewhort
   * Implements `pointer-events: none` in IE and other non-supporting browsers.
 
 ## DOM Range and Selection
 * **[selecting](https://github.com/EvandroLG/selecting)** by EvandroLG
   * A library that allows you to access the text selected by the user
-* **[Rangy](https://github.com/timdown/rangy)** by Tim Down.
+* **[Rangy](https://github.com/timdown/rangy)** by Tim Down
   * Implements [DOM Range and Selection](http://html5.org/specs/dom-range.html) APIs in IE < 9.
-* **[selection-polyfill](https://github.com/luwes/selection-polyfill)** by Wesley Luyten.
+* **[selection-polyfill](https://github.com/luwes/selection-polyfill)** by Wesley Luyten
 
 ## DOM Parsing and Serialization
 * **[insertAdjacentHTML.js](https://gist.github.com/1276030)** by Eli Grey, implements [`insertAdjacentHTML`](http://html5.org/specs/dom-parsing.html#dom-element-insertadjacenthtml)
@@ -429,16 +432,16 @@ See [[HTML5PLEASE |http://html5please.com]].
   * Allows array-like accessors on strings created via `new String()` (admittedly, not very useful)
 
 ## ECMAScript 6 (Harmony)
-* **[[es6-shim |http://github.com/paulmillr/es6-shim/]]** by Paul Miller.
-* **[`WeakMap`, `Map`, `Set`, `HashMap` - ES6 Collections ](https://github.com/Benvie/ES6-Harmony-Collections-Shim)** by Brandon Benvie.
-* **[[ES6 `Map` Shim |https://github.com/eriwen/es6-map-shim]]** by Eric Wendelin.
+* **[[es6-shim |http://github.com/paulmillr/es6-shim/]]** by Paul Miller
+* **[`WeakMap`, `Map`, `Set`, `HashMap` - ES6 Collections ](https://github.com/Benvie/ES6-Harmony-Collections-Shim)** by Brandon Benvie
+* **[ES6 `Map` Shim](https://github.com/eriwen/es6-map-shim)** by Eric Wendelin
   * Destructive shim that follows the latest specification as closely as possible.
-* **[[ECMAScript 6 polyfil |https://github.com/monolithed/ECMAScript-6]]** by Alexander Guinness.
-* **[`Function.create` ](https://github.com/walling/Function.create.js)** by Bjarke Walling.
-* **[`String.prototype.contains` ](https://github.com/robertkowalski/contains.js)** by Robert Kowalski.
+* **[[ECMAScript 6 polyfil |https://github.com/monolithed/ECMAScript-6]]** by Alexander Guinness
+* **[`Function.create` ](https://github.com/walling/Function.create.js)** by Bjarke Walling
+* **[`String.prototype.contains` ](https://github.com/robertkowalski/contains.js)** by Robert Kowalski
 * **[`Object.observe()` shim](https://github.com/KapIT/observe-shim)** by Kap IT
 * **[[ES6 shim|https://github.com/inexorabletash/polyfill/blob/master/es6.js]]** by inexorabletash
-* **[[ES6 `Map`, `Set`, `WeakMap`|https://github.com/EliSnow/Blitz-Collections]]** by EliSnow
+* **[ES6 `Map`, `Set`, `WeakMap`](https://github.com/EliSnow/Blitz-Collections)** by EliSnow
 * **[es6-promise](https://github.com/jakearchibald/ES6-Promises)** - Polyfill for JavaScript Promises, based on RSVP.js but matches ES6 API
 
 
@@ -459,7 +462,7 @@ See [[HTML5PLEASE |http://html5please.com]].
 #### Selectors, [L3-spec](http://www.w3.org/TR/selectors/), [L4-spec](http://www.w3.org/TR/selectors4/)
 * **[[selectivizr |http://selectivizr.com]]** by Keith Clark
 * **[[cssParentSelector |http://demo.idered.pl/jQuery.cssParentSelector/]]** by Kasper Mikiewicz
-* **[[CSS3/4 `querySelectorAll` and matches polyfill |https://github.com/termi/CSS_selector_engine]]** by Егор Халимоненко. Pure JS with optional IE6/7 support. Currently CSS4 Selector API supporting:
+* **[CSS3/4 `querySelectorAll` and `matches` polyfill](https://github.com/termi/CSS_selector_engine)** by Егор Халимоненко. Pure JS with optional IE6/7 support. Currently CSS4 Selector API supporting:
   * subject of a selector: `div! a[href*=twitter]`
   * `:scope` pseudo-class: `:scope>*:nth-child(2n+1)`
   * nodesRef: `document.querySelector("a", <div>)` -> `<a>` child of `<div>`
@@ -650,9 +653,9 @@ See [[HTML5PLEASE |http://html5please.com]].
  * Add DOM4 methods `append`, `prepend`, `after`, `before`, `replace`, `remove`, `match` in all browsers
  * Provide bugs fixing for DOM and ES in IE, Opera, Chrome, FF
  * and more with low cost: 
-   * ≈8KiB for W3C browsers
-   * ≈16KiB for IE8
-   * ≈18KiB for IE6/7 [gzip]
+    * ≈8KiB for W3C browsers
+    * ≈16KiB for IE8
+    * ≈18KiB for IE6/7 [gzip]
 
 ## Everything!
 
