@@ -4,20 +4,17 @@ The general idea is that: we, as developers, should be able to develop with the 
 
 ----
 
-<dl>
-    <dt>Looking to conditionally load these scripts (client-side), based on feature detects?</dt>
-    <dd>See [**Modernizr**](http://www.modernizr.com).</dd>
-</dl>
+**Looking to conditionally load these scripts (client-side), based on feature detects?**
 
-<dl>
-    <dt>Looking for a guide to write your own polyfills?</dt>
-    <dd>See [*Writing Cross-Browser JavaScript Polyfills*](http://addyosmani.com/blog/writing-polyfills/). </dd>
-</dl>
+See [**Modernizr**](http://www.modernizr.com).
 
-<dl>
-    <dt>Looking for a alphabetical guide on HTML5, CSS3, etc. features, and how to use them? </dt>
-    <dd>See [**HTML5PLEASE**](http://html5please.com).</dd>
-</dl>
+**Looking for a guide to write your own polyfills?**
+
+See [*Writing Cross-Browser JavaScript Polyfills*](http://addyosmani.com/blog/writing-polyfills/).
+
+**Looking for a alphabetical guide on HTML5, CSS3, etc. features, and how to use them?** 
+
+See [**HTML5PLEASE**](http://html5please.com).
 
 ----
 
