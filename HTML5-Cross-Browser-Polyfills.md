@@ -258,6 +258,9 @@ See [**HTML5PLEASE**](http://html5please.com).
 * **[Deets - jQuery UI Widget based fallback + enhancements](https://github.com/Akkuma/jquery-deets)** by Gregory Waxman
 * **[better-details-polyfill](https://github.com/chemerisuk/better-details-polyfill)** by Maksim Chemerisuk
 
+## `<dialog>`
+* **[dialog-polyfill](https://github.com/GoogleChrome/dialog-polyfill)** by Google
+
 ## `<meter>`
 * **[`<meter>` fallback](https://gist.github.com/667320)** by strings28
 * **[`<meter>` jQuery plugin/shim](https://github.com/xjamundx/HTML5-Meter-Shim)** by xjamundx
