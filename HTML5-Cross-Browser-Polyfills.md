@@ -564,8 +564,7 @@ See [**HTML5PLEASE**](http://html5please.com).
 * **[[CSS Template Layout jQuery plug-in |http://css-template-layout.googlecode.com]]** by Alexis Deveria
 
 ### Regions, [spec](http://www.w3.org/TR/css3-regions/)
-* **[[CSS Regions Polyfill|http://adobe-webplatform.github.com/css-regions-polyfill/]]** - by Mihai Corlan & Razvan Caliman
-  * JavaScript library for enabling support for [[CSS Regions proposal|http://dev.w3.org/csswg/css3-regions/]]. _**Attention:** work in progress!_
+* **[[CSS Regions Polyfill|https://github.com/FremyCompany/css-regions-polyfill]]** - by François Remy
 
 ## CSS, effects modules
 
