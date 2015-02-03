@@ -516,7 +516,7 @@ See [**HTML5PLEASE**](http://html5please.com).
 
 ## CSS, responsive design modules
 
-#### Media Queries, [spec](http://www.w3.org/TR/css3-mediaqueries/)
+#### Media Queries Level 3, [spec](http://www.w3.org/TR/css3-mediaqueries/)
 * **[[css3-mediaqueries-js |http://code.google.com/p/css3-mediaqueries-js/]]**
 * **[[Respond |https://github.com/scottjehl/Respond]]** by Scott Jehl
   * A fast & lightweight polyfill for min/max-width CSS3 Media Queries (for IE 6-8, and more)
@@ -528,6 +528,10 @@ See [**HTML5PLEASE**](http://html5please.com).
   * Some media query and cross-browser responsive design helpers, abstracted from jQuery Mobile
 * **[pointeraccuracy.js](https://github.com/n-fuse/pointeraccuracy.js)** by n-fuse
   * Implementation of the `pointer` media query
+
+#### Media Queries Level 4, [spec](http://dev.w3.org/csswg/mediaqueries-4/)
+* **[mq4-hover-hover-shim](https://github.com/cvrebert/mq4-hover-hover-shim)**
+  * A shim for the [`hover: hover`](http://dev.w3.org/csswg/mediaqueries-4/#hover) media query
 
 #### Conditional rules, [spec](http://www.w3.org/TR/css3-conditional/)
 * **[[CSS.supports() | https://gist.github.com/codler/03a0995195aa2859465f]]** by Han Lin Yap
