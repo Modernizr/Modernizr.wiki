@@ -67,6 +67,7 @@ See [**HTML5PLEASE**](http://html5please.com).
 * **[[store.js |https://github.com/marcuswestin/store.js]]** by Marcus Westin
 * **[[PersistJS |http://pablotron.org/?cid=1557]]** by Paul Duncan
 * **[[Squirrel.js |https://github.com/easy-designs/Squirrel.js]]** by Aaron Gustafson
+* **[[jStorage |https://github.com/andris9/jStorage]]** by Andris Reinman
 
 ## Sectioning Elements
 * **[[html5shiv |http://github.com/afarkas/html5shiv]]** by afarkas, Jon Neal & community
