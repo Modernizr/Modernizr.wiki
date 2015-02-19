@@ -200,7 +200,7 @@ See [**HTML5PLEASE**](http://html5please.com).
   * Add support for WebRTC DataChannels using a WebSockets proxy server as backend
 
 ## Geo-Location
-* **[Webshims Lib](https://github.com/aFarkas/webshim/blob/master/demos/demos/geolocation.html)** by Alexander Farkas
+* **[Webshims Lib](http://afarkas.github.io/webshim/demos/index.html#Geolocation)** by Alexander Farkas
 * [geolocation polyfill](http://www.calormen.com/polyfill/#geo) by Joshua Bell
 * **[[geolocation shim |https://gist.github.com/paulirish/366184]]** by Paul Irish
 * **[[geo-location-javascript |http://code.google.com/p/geo-location-javascript/]]**
@@ -279,7 +279,7 @@ See [**HTML5PLEASE**](http://html5please.com).
 * **[jQuery HTML5 `datalist` plugin](http://miketaylr.com/code/datalist.html)** by miketaylr. 
 * **[Relevant Dropdowns](http://css-tricks.com/15346-relevant-dropdowns-polyfill-for-datalist/)** by Chris Coyier
 * **[`datalist` fallback](http://adactio.com/journal/4272/)** by adactio. Not a polyfill, but it's done with <abbr title="Progressive Enhancement">PE</abbr>. 
-* **[Webshims Lib](http://afarkas.github.com/webshim/demos/)** has support for `datalist` element (includes `input[list]`, `input[selectedOption]`, `datalist[options]`) by Alexander Farkas
+* **[Webshims Lib](http://afarkas.github.io/webshim/demos/)** has support for `datalist` element (includes `input[list]`, `input[selectedOption]`, `datalist[options]`) by Alexander Farkas
 
 ## `<ol reversed>`
 * **[Polyfill for `reversed` attribute on ordered lists](https://github.com/impressivewebs/HTML5-Reverse-Ordered-Lists)** by Louis Lazaris. Also integrates with the `start` attribute, which has 100% browser support. See also: [[Reverse Ordered Lists in HTML5|http://www.impressivewebs.com/reverse-ordered-lists-html5/]]
@@ -656,7 +656,7 @@ See [**HTML5PLEASE**](http://html5please.com).
 
 ## Mixed!
 
-* **[Webshims Lib](http://afarkas.github.com/webshim/demos/)** several Polyfills using lightweight capability based loading concept (shiv, innershiv, canvas, forms, ES5, `localStorage`/`sessionStorage`, JSON, geolocation) by Alexander Farkas
+* **[Webshims Lib](http://afarkas.github.io/webshim/demos/)** several Polyfills using lightweight capability based loading concept (shiv, innershiv, canvas, forms, ES5, `localStorage`/`sessionStorage`, JSON, geolocation) by Alexander Farkas
 * **[Assorted file formats](https://github.com/bebraw/jswiki/wiki/File-Formats)** decoding of several file formats done in Javascript, documented on the excellent [jswiki](https://github.com/bebraw/jswiki/wiki)
 * **[Polyfill.js](https://github.com/kbjr/polyfill.js)** Polyfills loaded dynamically based on need (list of available polyfills on the linked page) by James Brumond
 * **[ES5/DOM shim](https://github.com/termi/ES5-DOM-SHIM)** implements [DOM API](http://dvcs.w3.org/hg/domcore/raw-file/tip/Overview.html) and EcmaScript 5 (and some from ES6), and bug fixing in IE6+ and other browsers:
