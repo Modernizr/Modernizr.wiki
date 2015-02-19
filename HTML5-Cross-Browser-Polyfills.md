@@ -129,7 +129,7 @@ See [**HTML5PLEASE**](http://html5please.com).
 * **[[db.js |https://github.com/WebReflection/db#asyncstorage--a-developer-friendly-asynchronous-storage]]**   by Andrea Giammarchi *Non-HTML5 API*
 
 ## Web Forms
-* **[Webshims Lib](http://afarkas.github.com/webshim/demos/)** Several Polyfills including Constraint Validation and several input-widgets by Alexander Farkas (author of `html5shiv`)
+* **[Webshims Lib](http://afarkas.github.io/webshim/demos/)** Several Polyfills including Constraint Validation and several input-widgets by Alexander Farkas (author of `html5shiv`)
 * **[[H5F |http://github.com/ryanseddon/H5F]]** by Ryan Seddon
 * **[[webforms2|https://github.com/westonruter/webforms2]]** by Weston Ruter
 * **[[nwx forms|https://github.com/dperini/nwxforms]]** ([[demo|http://dl.dropbox.com/u/598365/html5forms/html5forms.html]]) by Diego Perini
