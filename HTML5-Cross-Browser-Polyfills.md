@@ -652,7 +652,7 @@ See [**HTML5PLEASE**](http://html5please.com).
 * **[P.js](https://github.com/EvandroLG/P)** - An agnostic, cross-browser and very lightweight library to help you to work with Promise in JavaScript.
 * **[pointeraccuracy.js](https://github.com/n-fuse/pointeraccuracy.js)** - Implementation of the `pointer` media query
 * **[`scrollTo(x, y, 'smooth')`](https://github.com/iamdustan/smoothscroll)** – CSSOM View smooth scroll polyfill
-* **[`window.location.origin` fix for IE](http://tosbourn.com/2013/08/javascript/a-fix-for-window-location-origin-in-internet-explorer/)** - A fix to allow you to use window.location.origin consistently
+* **[`window.location.origin` fix for IE](http://tosbourn.com/a-fix-for-window-location-origin-in-internet-explorer/)** - A fix to allow you to use window.location.origin consistently
 
 ## Mixed!
 
