@@ -336,7 +336,7 @@ See [**HTML5PLEASE**](http://html5please.com).
 * [[jebgl|http://code.google.com/p/jebgl/]] Uses a Java applet to emulate.
 * [[webgl-compat|https://github.com/sinisterchipmunk/webgl-compat]] maps the API to 2D canvas
 * [[cwebgl|http://code.google.com/p/cwebgl/]]
-* [[IEWebGL|http://iewebgl.com]]
+* [[IEWebGL|https://github.com/iewebgl]]
 
 ## MathML
 * **[[MathJax|http://www.mathjax.org]]**
