@@ -70,7 +70,7 @@ Firefox fires it too lately (when the download of the response completed and not
 * <del>`pointer-events` false positive in Opera</del>
   * [fixed in pull request #386](https://github.com/Modernizr/Modernizr/pull/386)
 * `position:fixed` support in iOS and Android
-
+* @rules [prefix inconsistencies](https://github.com/Modernizr/Modernizr/pull/1132#issuecomment-49923209) in IE/Opera requiring browser engine inferences.
 
 ### Edge cases
 * IE CSS bug where certain types of positioning of an `<input type=text>` element can cause that element's autocomplete box to not render at the same location as the actual input box.
@@ -84,7 +84,6 @@ Firefox fires it too lately (when the download of the response completed and not
   * Testable, but typically not feasible to test just to avoid code forking.
 * Hardware Acceleration
   * Whether a CSS transition can use (or did use) [accelerated compositing](https://trac.webkit.org/wiki/QtWebKitGraphics#Acceleratedcompositing). If an effect isn't going to be hardware-accelerated, then a setTimeout animation is often more performant than a non-accelerated CSS transition. No reliable way to measure the framerate of a CSS transition. 
-
 
 ## This might not be a complete list
 
