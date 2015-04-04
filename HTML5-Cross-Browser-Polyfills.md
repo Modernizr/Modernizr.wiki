@@ -563,6 +563,7 @@ See [**HTML5PLEASE**](http://html5please.com).
   * Flexible box model - _legacy spec from 2009_. (flexbox) Supports: `box-orient`, `box-align`, `box-direction`, `box-pack`, `box-flex`, `box-ordinal-group`
 
 #### Grid Layout, [spec](http://www.w3.org/TR/css3-grid-layout/)
+* **[[Grid Layout Polyfill |https://github.com/FremyCompany/css-grid-polyfill]]** by François REMY
 * **[[Grid Layout Polyfill |https://github.com/codler/Grid-Layout-Polyfill]]** by Han Lin Yap
 
 #### Template Layout, [spec](http://www.w3.org/TR/css3-layout/)
