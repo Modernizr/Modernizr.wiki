@@ -175,7 +175,7 @@ See [**HTML5PLEASE**](http://html5please.com).
 * **[accessifyhtml5.js](https://github.com/yatil/accessifyhtml5.js)**
 
 ## Web Workers
-* *(Personally I can't think of a good reason to use fake workers... Just sayin')*
+*(Personally I can't think of a good reason to use fake workers... Just sayin')*
 * **[[fakeworker |http://code.google.com/p/fakeworker-js/]]**
 * **[[Web Worker API shim |http://html5-shims.googlecode.com/svn/trunk/demo/workers.html]]**
 * **[[Simulated Web Workers |https://github.com/timdream/simworker]]** by Timothy Guan-tin Chien
