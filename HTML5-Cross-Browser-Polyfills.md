@@ -207,6 +207,9 @@ See [**HTML5PLEASE**](http://html5please.com).
   * Mobile-centric: non-standard Blackberry and WebOS tricks
 * **[[Geolocation-API-Polyfill |https://github.com/manuelbieh/Geolocation-API-Polyfill]]** by Manuel Bieh
 
+## Beacon
+* **[Navigator.sendBeacon](https://github.com/miguelmota/Navigator.sendBeacon)** by Miguel Mota
+
 ## Application Cache
 * **[[html5-gears |http://code.google.com/p/html5-gears/]]** by Brad Neuberg
 
