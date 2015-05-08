@@ -392,7 +392,7 @@ See [**HTML5PLEASE**](http://html5please.com).
 * [**`document.currentScript`**](https://github.com/JamesMGreene/document.currentScript) by James M. Greene
 
 ## Pointer Events (API)
-* **[Hand.js](http://handjs.codeplex.com/)** by DeltaKosh
+* **[Hand.js](https://github.com/Deltakosh/handjs)** by DeltaKosh
   * Implements the [Pointer Events](http://www.w3.org/Submission/pointer-events/) API
 * **[Pointy.js](https://github.com/vistaprint/PointyJS)** by Vistaprint
   * Implements the [Pointer Events](http://www.w3.org/Submission/pointer-events/) API
