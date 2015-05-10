@@ -16,6 +16,10 @@ See [*Writing Cross-Browser JavaScript Polyfills*](http://addyosmani.com/blog/wr
 
 See [**HTML5PLEASE**](http://html5please.com).
 
+**Looking for a polyfill combinator?** 
+
+See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
+
 ----
 
 # The No-Nonsense Guide to HTML5 Fallbacks
