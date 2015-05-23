@@ -400,6 +400,8 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
   * Implements the [Pointer Events](http://www.w3.org/Submission/pointer-events/) API
 * **[Pointy.js](https://github.com/vistaprint/PointyJS)** by Vistaprint
   * Implements the [Pointer Events](http://www.w3.org/Submission/pointer-events/) API
+* **[Pointer Events Polyfill](https://github.com/jquery/pep)** by jQuery
+  * Implements the [Pointer Events](http://www.w3.org/TR/pointerevents/) API
 
 ## Touch Events (API)
 * **[ie-touch.js](https://github.com/WebReflection/ie-touch#ie-touch)** by Andrea Giammarchi
