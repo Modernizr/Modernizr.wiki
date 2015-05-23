@@ -538,7 +538,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
   * Implementation of the `pointer` media query
 
 #### Media Queries Level 4, [spec](http://dev.w3.org/csswg/mediaqueries-4/)
-* **[mq4-hover-hover-shim](https://github.com/cvrebert/mq4-hover-hover-shim)**
+* **[mq4-hover-shim](https://github.com/twbs/mq4-hover-shim)**
   * A shim for the [`hover: hover`](http://dev.w3.org/csswg/mediaqueries-4/#hover) media query
 
 #### Conditional rules, [spec](http://www.w3.org/TR/css3-conditional/)
