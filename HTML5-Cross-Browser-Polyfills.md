@@ -63,7 +63,6 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 * **[In-memory stub polyfill](https://gist.github.com/juliocesar/926500)** by Julio Cesar Ody
 * **[`sessionStorage`](http://code.google.com/p/sessionstorage/)** by Andrea Giammarchi 
 * **[[Amplify.js |http://amplifyjs.com]]** by appendTo 
-* **[[YUI3 CacheOffline |http://developer.yahoo.com/yui/3/cache/#offline]]** by YUI team
 * **[[textStorage.js |https://gist.github.com/1221115]]** by sofish *Using `localStorage` API* *Fallback for IE6+*
 
 ### Non HTML5 API Solutions
