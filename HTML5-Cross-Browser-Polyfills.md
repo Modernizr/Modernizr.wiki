@@ -60,7 +60,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 * **[mortzdk/localStorage](https://github.com/mortzdk/localStorage)** by Morten Houmøller Nygaard
 * **[inexorabletash polyfill](https://github.com/inexorabletash/polyfill/blob/master/obsolete/storage.js)** by Joshua Bell (based on Remy Sharp's gist)
 * **[cookie-based polyfill](http://gist.github.com/350433)** by Remy Sharp
-* **[In-memory stub polyfill](https://gist.github.com/juliocesar/926500) by Julio Cesar Ody
+* **[In-memory stub polyfill](https://gist.github.com/juliocesar/926500)** by Julio Cesar Ody
 * **[`sessionStorage`](http://code.google.com/p/sessionstorage/)** by Andrea Giammarchi 
 * **[[Amplify.js |http://amplifyjs.com]]** by appendTo 
 * **[[YUI3 CacheOffline |http://developer.yahoo.com/yui/3/cache/#offline]]** by YUI team
