@@ -285,7 +285,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 
 ## `<datalist>`
 * **[jQuery HTML5 `datalist` plugin](http://miketaylr.com/code/datalist.html)** by miketaylr. 
-* **[Relevant Dropdowns](http://css-tricks.com/15346-relevant-dropdowns-polyfill-for-datalist/)** by Chris Coyier
+* **[Relevant Dropdowns](https://css-tricks.com/relevant-dropdowns-polyfill-for-datalist/)** by Chris Coyier
 * **[`datalist` fallback](http://adactio.com/journal/4272/)** by adactio. Not a polyfill, but it's done with <abbr title="Progressive Enhancement">PE</abbr>. 
 * **[Webshims Lib](http://afarkas.github.io/webshim/demos/)** has support for `datalist` element (includes `input[list]`, `input[selectedOption]`, `datalist[options]`) by Alexander Farkas
 
