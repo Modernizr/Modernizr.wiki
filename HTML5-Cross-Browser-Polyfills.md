@@ -296,6 +296,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 ## `<style scoped>`
 * **[[Scoped Styles |http://github.com/thingsinjars/jQuery-Scoped-CSS-plugin]]** by Simon Madine
   * jQuery Plugin to enable the scoped attribute on style blocks so they only affect their parent element's children.
+* **[[Scoper |https://github.com/thomaspark/scoper]]** by Thomas Park
 
 ## `<picture>` and `<img srcset>`
 * **[[picturefill |http://scottjehl.github.io/picturefill/]]** by Scott Jehl
