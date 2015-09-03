@@ -682,6 +682,8 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
     * ≈8KiB for W3C browsers
     * ≈16KiB for IE8
     * ≈18KiB for IE6/7 [gzip]
+* **[aight](https://github.com/shawnbot/aight)**, a collection of shims and shams for IE8 and 9, and a nifty CLI tool to make your scripts IE8-friendly.
+
 
 ## Everything!
 
