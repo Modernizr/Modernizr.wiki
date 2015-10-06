@@ -277,7 +277,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 
 ## Support for `<output>`, `<progress>`, `<menu>`, `<command>`,  `<keygen>` elements
 * **[`<progress>` polyfill](https://github.com/LeaVerou/HTML5-Progress-polyfill)** by Lea Verou
-* **[`<menu type="context">` polyfill](https://github.com/medialize/jQuery-contextMenu)** by Rodney Rehm
+* **[`<menu type="context">` polyfill](https://github.com/swisnl/jQuery-contextMenu)** by Björn Brala and Rodney Rehm
 
 ## `dataset` property (for use with custom `data-*` attributes)
 * **[`dataset` shim](https://github.com/code42day/dataset)**
