@@ -665,7 +665,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 * **[pointeraccuracy.js](https://github.com/n-fuse/pointeraccuracy.js)** - Implementation of the `pointer` media query
 * **[`scrollTo(x, y, 'smooth')`](https://github.com/iamdustan/smoothscroll)** – CSSOM View smooth scroll polyfill
 * **[`window.location.origin` fix for IE](http://tosbourn.com/a-fix-for-window-location-origin-in-internet-explorer/)** - A fix to allow you to use window.location.origin consistently
-
+* **[`W3C Manifest`](https://github.com/boyofgreen/manUp.js/)** W3C Manifest polyfill support for Safari iOS, Windows Phone 8+, Windows 8+, Firefox OS 1.1+, the Android browser and Chrome for Android.
 ## Mixed!
 
 * **[Webshims Lib](http://afarkas.github.io/webshim/demos/)** several Polyfills using lightweight capability based loading concept (shiv, innershiv, canvas, forms, ES5, `localStorage`/`sessionStorage`, JSON, geolocation) by Alexander Farkas
