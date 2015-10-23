@@ -86,8 +86,6 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
   * *Uses Flowplayer SWF for fallback.*
 * **[[mediaelement.js |http://mediaelementjs.com]]** by John Dyer
   * SWF player that mimics HTML5 media API. Consistent UI across browsers and flash. `<track>` support.
-* **[[SublimeVideo |http://sublimevideo.net/]]**
-  * World's first zero maintenance HTML5 video player as a service solution.
 * **[[video.js |http://videojs.com]]** by Zencoder
   * Device fixes. `<track>` support
 * **[[LeanBack Player - HTML5 audio/video media player |http://www.leanbackplayer.com]]**
