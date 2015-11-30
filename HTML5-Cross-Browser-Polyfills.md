@@ -657,6 +657,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 * **[`requestAnimationFrame`](http://paulirish.com/2011/requestanimationframe-for-smart-animating/)** by Erik Möller
 * **[Overthrow](https://github.com/filamentgroup/Overthrow)** - `overflow:auto` detection and polyfill
 * **[iScroll](https://github.com/cubiq/iscroll)** - The `overflow:scroll` for mobile webkit
+* **[Scroll Snap](https://github.com/ckrack/scrollsnap-polyfill)** - CSS scroll snapping
 * **[`RadioNodeList` polyfill](https://gist.github.com/1647489)**
 * **[screenfull.js](https://github.com/sindresorhus/screenfull.js)** - Simple wrapper for cross-browser usage of the JavaScript Fullscreen API
 * `<marquee scrollamount="100%">blink</marquee>` - HTML-only polyfill for the no longer supported `<blink>` element.
