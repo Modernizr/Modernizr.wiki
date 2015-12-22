@@ -453,16 +453,14 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 
 ## ECMAScript 6 (Harmony)
 * **[[es6-shim |http://github.com/paulmillr/es6-shim/]]** by Paul Miller
-* **[`WeakMap`, `Map`, `Set`, `HashMap` - ES6 Collections ](https://github.com/Benvie/ES6-Harmony-Collections-Shim)** by Brandon Benvie
-* **[ES6 `Map` Shim](https://github.com/eriwen/es6-map-shim)** by Eric Wendelin
-  * Destructive shim that follows the latest specification as closely as possible.
-* **[[ECMAScript 6 polyfil |https://github.com/monolithed/ECMAScript-6]]** by Alexander Guinness
+* **[[core-js |https://github.com/zloirock/core-js]]** by Denis Pushkarev
+* **[`WeakMap`, `Map`, `Set`, `HashMap` - ES6 Collections ](https://github.com/Benvie/harmony-collections)** by Brandon Benvie
 * **[`Function.create` ](https://github.com/walling/Function.create.js)** by Bjarke Walling
 * **[`String.prototype.contains` ](https://github.com/robertkowalski/contains.js)** by Robert Kowalski
-* **[`Object.observe()` shim](https://github.com/KapIT/observe-shim)** by Kap IT
+* **[`Object.observe` polyfill](https://github.com/MaxArt2501/object-observe)** by Massimo Artizzu
 * **[[ES6 shim|https://github.com/inexorabletash/polyfill/blob/master/es6.js]]** by inexorabletash
 * **[ES6 `Map`, `Set`, `WeakMap`](https://github.com/EliSnow/Blitz-Collections)** by EliSnow
-* **[es6-promise](https://github.com/jakearchibald/ES6-Promises)** - Polyfill for JavaScript Promises, based on RSVP.js but matches ES6 API
+* **[es6-promise](https://github.com/jakearchibald/es6-promise)** - Polyfill for JavaScript Promises, based on RSVP.js but matches ES6 API
 
 
 ## CSS Prefix generators
