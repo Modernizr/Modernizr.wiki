@@ -570,6 +570,8 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 #### Flexible Box Layout, [spec](http://www.w3.org/TR/css3-flexbox/)
 * **[[Flexie |http://github.com/doctyper/flexie]]** by Richard Herrera
   * Flexible box model - _legacy spec from 2009_. (flexbox) Supports: `box-orient`, `box-align`, `box-direction`, `box-pack`, `box-flex`, `box-ordinal-group`
+* **[[Flexibility |https://github.com/10up/flexibility]]** - Flexbox for IE 8/9 (requires special prefixed CSS)
+* Any Flexbox polyfill should also be paired with a post-processor like **[[Autoprefixer|https://github.com/postcss/autoprefixer]]** for generating rules compatible with IE10 and old iOS Safari
 
 #### Grid Layout, [spec](http://www.w3.org/TR/css3-grid-layout/)
 * **[[Grid Layout Polyfill |https://github.com/FremyCompany/css-grid-polyfill]]** by François REMY
