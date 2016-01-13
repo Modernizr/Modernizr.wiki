@@ -91,4 +91,4 @@ Firefox fires it too lately (when the download of the response completed and not
 
 Add to the list if you know more Undetectables. Likewise, link to possible solutions if you think an item listed here can be feature-detected.
 
-Contributors: paulirish, jaubourg, rwaldron, zachleat, snover, devongovett, rgrove, savetheclocktower, getify, garann, jdalton, michaelbrundage, necolas, mislav, davidcalhoun
+Contributors: paulirish, jaubourg, rwaldron, zachleat, snover, devongovett, rgrove, savetheclocktower, getify, garann, jdalton, michaelbrundage, necolas, mislav, davidcalhoun, ivansanchez
