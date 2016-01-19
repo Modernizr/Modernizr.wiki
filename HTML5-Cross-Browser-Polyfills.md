@@ -156,7 +156,6 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 
 ### Web Forms : validation
 
-* **[[h5Validate|http://ericleads.com/h5validate/]]** by Eric Hamilton
 * **[[better-form-validation|https://github.com/chemerisuk/better-form-validation/]]** by Maksim Chemerisuk
 * **[jquery.html5form](http://www.matiasmancini.com.ar/jquery-plugin-ajax-form-validation-html5.html)** by Matias Mancini
 
