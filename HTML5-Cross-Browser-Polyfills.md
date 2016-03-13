@@ -280,6 +280,8 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 ## `dataset` property (for use with custom `data-*` attributes)
 * **[`dataset` shim](https://github.com/code42day/dataset)**
 * **[`dataset` fallback rewritten](https://gist.github.com/4093766#file_html5_dataset.js)** by Brett Zamir
+* **[`element-dataset`](https://github.com/epiloque/element-dataset)** with cross browser tests
+
 
 ## `<datalist>`
 * **[jQuery HTML5 `datalist` plugin](http://miketaylr.com/code/datalist.html)** by miketaylr. 
