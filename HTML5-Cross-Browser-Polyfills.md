@@ -361,6 +361,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
   * specs: [[incubator group proposed spec|http://chromium.googlecode.com/svn/trunk/samples/audio/specification/specification.html]], [[Mozilla Audio Data API (temporary)|https://wiki.mozilla.org/Audio_Data_API]] 
 
 ## `classList`
+* **[[classList.js |https://github.com/remy/polyfills/blob/master/classList.js]]** by Remy Sharp
 * **[[classList.js |http://purl.eligrey.com/github/classList.js]]** by Eli Grey
 * **[[Minimal `classList` shim |https://gist.github.com/1381839]]** by Devon Govett
 
