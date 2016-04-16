@@ -597,27 +597,33 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
   * CSS `filter` effects for Chrome 20+, Safari 6+, Firefox 4+, IE 6–9 and some mobile browsers.
 
 ## CSS, generated content
+
 * **[[CSS Polyfills|https://github.com/philschatz/css-polyfills.js]]** by philschatz
   * Implements many of the CSS selectors and rules defined in CSS3 Generated and Replaced Content Module and CSS3 Generated Content for Paged Media Module
 
 ## Microdata API
+
 * **[[microdatajs | http://gitorious.org/microdatajs]]** by Philip Jägenstedt
 * **[[Microdata-JS | https://github.com/termi/Microdata-JS]]** by Егор Халимоненко
   * Pure JS (Extending Element.prototype with IE6+ support)
 
 ## Notification API
+
 * **[[notification.js| http://adodson.com/notification.js]]** by Andrew Dodson
 * **[`desktop-notify`]( https://github.com/ttsvetko/HTML5-Desktop-Notifications)** by Tsvetan Tsvetkov (uses deprecated syntax - createNotification)
 * **[[html5-notifications| https://gist.github.com/Asmod4n/6030828]]** by Hendrik Beskow
 
 ## XBL
+
 * **[[xbl.js|https://github.com/ilinsky/xbl]]** by Sergey Ilinsky
 
 ## `<link rel="prefetch|prerender" ...`
 * **[[jiagra|https://github.com/samyk/jiagra]]** by Samy Kamkar
   * A psuedo-polyfill for preloading pages to browser cache
 
+
 ## Flash 
+
 * **[[Mozilla Shumway|https://github.com/mozilla/shumway]]** 
   * Flash VM and runtime written in JavaScript.
 * **[[Google Swiffy|http://swiffy.googlelabs.com]]**
@@ -627,10 +633,12 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 
 
 ## Visibility
+
 * **[[Visibility.js|https://github.com/ai/visibility.js]]** by Andrey Sitnik
 * **[[visibly.js|https://github.com/addyosmani/visibly.js]]** by Addy Osmani
 * **[[Page Visibility shim for jQuery|https://github.com/mathiasbynens/jquery-visibility]]** by Mathias Bynens
   * The [[HTML5 Page Visibility API|http://www.w3.org/TR/page-visibility/]] allows you to determine whether your web page is visible to the user, is hidden in background tab, or is prerendering. visibility.js deals with vendor-prefixes and provides a fallback for browsers without this API by assuming the page is always visible. However, this is a wrapper more than a polyfill.
+
 
 ## Web Performance
 
@@ -639,14 +647,18 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 * **[[Core Estimator|https://github.com/oftn/core-estimator]]** by Eli Grey, Devin Samarin, and Yorick van Pelt
   * A polyfill for [`navigator.hardwareConcurrency`](https://wiki.whatwg.org/wiki/Navigator_HW_Concurrency).
 
+
 ## Hyphenation
+
 * **[[hyphenator|http://code.google.com/p/hyphenator/]]** by Mathias Nater 
   * [[CSS3|http://www.w3.org/TR/css3-text/#hyphenation]] defines six properties and an at-rule that influence hyphenation.  `hyphenator` is a JavaScript implementation with pattern files for many languages.
+
 
 ## GamePad API
 
 * **[[JavaScript Joystick|https://code.google.com/p/javascript-joystick/]]** by Carl Woffenden
 * **[[Boomstick|https://github.com/STRd6/Boomstick]]** by Daniel X. Moore
+
 
 ## Media Fragments
 
@@ -655,7 +667,9 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 * **[[mediafragments.js|https://github.com/tomayac/Media-Fragments-URI]]** Polyfill that lets you place deep links into videos and audios simply by using a specific `t`(ime) parameter from their URIs. 
   * The library implements the [[temporal media fragments|http://www.w3.org/TR/media-frags/#naming-time]] dimension of the W3C Media Fragments URI specification.
 
+
 ## Other
+
 * **[`AnimationFrame`](https://github.com/kof/animation-frame)** even better animation frame by Oleg Slobodskoi
 * **[`requestAnimationFrame`](http://paulirish.com/2011/requestanimationframe-for-smart-animating/)** by Erik Möller
 * **[Overthrow](https://github.com/filamentgroup/Overthrow)** - `overflow:auto` detection and polyfill
@@ -670,7 +684,10 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 * **[`scrollTo(x, y, 'smooth')`](https://github.com/iamdustan/smoothscroll)** – CSSOM View smooth scroll polyfill
 * **[`window.location.origin` fix for IE](http://tosbourn.com/a-fix-for-window-location-origin-in-internet-explorer/)** - A fix to allow you to use window.location.origin consistently
 * **[`W3C Manifest`](https://github.com/boyofgreen/manUp.js/)** W3C Manifest polyfill support for Safari iOS, Windows Phone 8+, Windows 8+, Firefox OS 1.1+, the Android browser and Chrome for Android.
-## Mixed!
+* **[[console-polyfill|https://github.com/paulmillr/console-polyfill]]** by Paul Miller. Adds no-operation console methods to environments where console is not available. Basically makes console safe to use.
+
+
+## Multi
 
 * **[Webshims Lib](http://afarkas.github.io/webshim/demos/)** several Polyfills using lightweight capability based loading concept (shiv, innershiv, canvas, forms, ES5, `localStorage`/`sessionStorage`, JSON, geolocation) by Alexander Farkas
 * **[Assorted file formats](https://github.com/bebraw/jswiki/wiki/File-Formats)** decoding of several file formats done in Javascript, documented on the excellent [jswiki](https://github.com/bebraw/jswiki/wiki)
@@ -687,14 +704,9 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
     * ≈16KiB for IE8
     * ≈18KiB for IE6/7 [gzip]
 * **[aight](https://github.com/shawnbot/aight)**, a collection of shims and shams for IE8 and 9, and a nifty CLI tool to make your scripts IE8-friendly.
-
-
-## Everything!
-
-* **[[console-polyfill|https://github.com/paulmillr/console-polyfill]]** by Paul Miller. Adds no-operation console methods to environments where console is not available. Basically makes console safe to use.
 * **[[ie7.js, ie8.js, ie9.js |http://code.google.com/p/ie7-js/]]** by Dean Edwards
   * A JavaScript library to make MSIE behave like a modern browser.  Many fixes including PNG transparency, CSS styles/selectors, rendering bug fixes, etc.
-* **[[CSS3PIE|http://css3pie.com]]**
+
 
 ## Contributors
 
