@@ -12,7 +12,7 @@ See [**Modernizr**](http://www.modernizr.com).
 
 See [*Writing Cross-Browser JavaScript Polyfills*](http://addyosmani.com/blog/writing-polyfills/).
 
-**Looking for a alphabetical guide on HTML5, CSS3, etc. features, and how to use them?** 
+**Looking for an alphabetical guide on HTML5, CSS3, etc. features, and how to use them?** 
 
 See [**HTML5PLEASE**](http://html5please.com).
 
