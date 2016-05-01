@@ -264,6 +264,12 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 
 # Browser State Management
 
+### Visibility
+* **[[Visibility.js|https://github.com/ai/visibility.js]]** by Andrey Sitnik
+* **[[visibly.js|https://github.com/addyosmani/visibly.js]]** by Addy Osmani
+* **[[Page Visibility shim for jQuery|https://github.com/mathiasbynens/jquery-visibility]]** by Mathias Bynens
+  * The [[HTML5 Page Visibility API|http://www.w3.org/TR/page-visibility/]] allows you to determine whether your web page is visible to the user, is hidden in background tab, or is prerendering. visibility.js deals with vendor-prefixes and provides a fallback for browsers without this API by assuming the page is always visible. However, this is a wrapper more than a polyfill.
+
 ### Offline & Online Events
 * **[[offline-event.js |https://github.com/remy/polyfills/blob/master/offline-events.js]]** by Remy Sharp (Opera not supported. Safari doesn't update `navigator.onLine` property.)
 * **[[heyoffline.js |http://oskarkrawczyk.github.com/heyoffline.js]]** by oskarkrawczyk
@@ -740,14 +746,6 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
   * Webapp converts SWF to HTML+JS. Supports subset of SWF 8 and ActionScript 2.0, and webkit-only output.
 * **[[Gordon|https://github.com/tobeytailor/gordon/wiki/]]** 
   * Javascript that interprets SWFs live. Plays only SWF1 files completely, as well as most of the SWF2 features.
-
-
-
-# Visibility
-* **[[Visibility.js|https://github.com/ai/visibility.js]]** by Andrey Sitnik
-* **[[visibly.js|https://github.com/addyosmani/visibly.js]]** by Addy Osmani
-* **[[Page Visibility shim for jQuery|https://github.com/mathiasbynens/jquery-visibility]]** by Mathias Bynens
-  * The [[HTML5 Page Visibility API|http://www.w3.org/TR/page-visibility/]] allows you to determine whether your web page is visible to the user, is hidden in background tab, or is prerendering. visibility.js deals with vendor-prefixes and provides a fallback for browsers without this API by assuming the page is always visible. However, this is a wrapper more than a polyfill.
 
 
 
