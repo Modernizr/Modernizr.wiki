@@ -1,4 +1,4 @@
-# The No-Nonsense Guide to HTML5 Fallbacks
+> The No-Nonsense Guide to HTML5 Fallbacks
 
 So here we're collecting all the shims, fallbacks, and polyfills in order to implant HTML5 functionality in browsers that don't natively support them.
 
@@ -20,7 +20,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 
 ----
 
-## SVG
+# SVG
 * **[[svgweb |http://code.google.com/p/svgweb/]]** by Brad Neuberg & others
   * Fallback via Flash
 * **[[Raphaël |http://raphaeljs.com]]** by Dmitry Baranovsky
@@ -42,7 +42,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 
 
 
-## Canvas
+# Canvas
 * **[[FlashCanvas |http://flashcanvas.net/]]** by Shinya Muramatsu
   * Reported to have [[33x better performance|https://github.com/paulirish/lazyweb-requests/issues#issue/21]] than excanvas
 * **[[excanvas |http://code.google.com/p/explorercanvas/]]** by Google, Erik Arvidsson
@@ -54,7 +54,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 
 
 
-## Web Storage (`LocalStorage` and `SessionStorage`)
+# Web Storage (`LocalStorage` and `SessionStorage`)
 * **[mortzdk/localStorage](https://github.com/mortzdk/localStorage)** by Morten Houmøller Nygaard
 * **[inexorabletash polyfill](https://github.com/inexorabletash/polyfill/blob/master/obsolete/storage.js)** by Joshua Bell
   * based on Remy Sharp's gist
@@ -76,7 +76,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 
 
 
-## Sectioning Elements
+# Sectioning Elements
 * **[[html5shiv |http://github.com/afarkas/html5shiv]]** by afarkas, Jon Neal & community
   * Enables for print use, as well
 * **[~~innerShiv~~](http://jdbartlett.github.com/innershiv)** by Joe Bartlett
@@ -85,7 +85,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 
 
 
-## Video
+# Video
 * **[[html5media |http://github.com/etianen/html5media]]** 
   * Uses Flowplayer SWF for fallback.
 * **[[mediaelement.js |http://mediaelementjs.com]]** by John Dyer
@@ -107,7 +107,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 
 
 
-## Audio
+# Audio
 * **[[SoundJS | http://www.createjs.com/#!/SoundJS]]**
   * SoundJS provides a simple API and powerful features that abstract away the difficulties in varied browser audio support. Optional flash fallback for older browser support.  Extensive documentation and active community.
 * **[[audioJS | http://github.com/EvandroLG/audioJS]]**
@@ -132,7 +132,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
   * specs: [[incubator group proposed spec|http://chromium.googlecode.com/svn/trunk/samples/audio/specification/specification.html]], [[Mozilla Audio Data API (temporary)|https://wiki.mozilla.org/Audio_Data_API]]
 
 
-## IndexedDB
+# IndexedDB
 * **[[IndexedDB Polyfill | http://nparashuram.com/IndexedDBShim]] by [[Parashuram| http://nparashuram.com]]**
   * Polyfill for IndexedDB on WebSql
   * Tested on IndexedDB libraries like [[PouchDB|http://pouchdb.com]], [[JqueryIndexedDB Plugin| http://nparashuram.com/jquery-indexeddb/]], [[Linq2IndexedDB|http://linq2indexeddb.codeplex.com]] and [[DBJS|http://aaronpowell.github.com/db.js/]]
@@ -142,7 +142,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 
 
 
-## Web SQL Database
+# Web SQL Database
 * **[[clientdb.js |http://bitbucket.org/malde/bespin-malde/src/16664c5e59e4/frontend/js/db/clientdb.js]]**   *Requires gears.* *Non-HTML5 API*
 * **[[webstorageportabilitylayer |http://code.google.com/p/webstorageportabilitylayer/]]** *Requires gears.* *Non-HTML5 API*
 * **[[SQLjs |http://code.google.com/p/sqljs/]]** *Requires gears.* *Non-HTML5 API*
@@ -156,7 +156,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 
 
 
-## Web Forms
+# Web Forms
 * **[Webshims Lib](http://afarkas.github.io/webshim/demos/)** by Alexander Farkas
   * Several Polyfills including Constraint Validation and several input-widgets
 * **[[H5F |http://github.com/ryanseddon/H5F]]** by Ryan Seddon
@@ -218,12 +218,12 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 
 
 
-## Accessibility / ARIA
+# Accessibility / ARIA
 * **[accessifyhtml5.js](https://github.com/yatil/accessifyhtml5.js)**
 
 
 
-## Web Workers
+# Web Workers
 *(Personally I can't think of a good reason to use fake workers... Just sayin')*
 * **[[fakeworker |http://code.google.com/p/fakeworker-js/]]**
 * **[[Web Worker API shim |http://html5-shims.googlecode.com/svn/trunk/demo/workers.html]]**
@@ -233,7 +233,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 
 
 
-## Web Sockets
+# Web Sockets
 * **[[SockJS | https://github.com/sockjs/sockjs-client]]** by Marek Majkowski
 * **[[socket.io | http://socket.io/]]** by Guillermo Rauch
   * Abstracts API and adds features
@@ -252,7 +252,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 
 
 
-## Geo-Location
+# Geo-Location
 * **[Webshims Lib](http://afarkas.github.io/webshim/demos/index.html#Geolocation)** by Alexander Farkas
 * **[geolocation polyfill](http://www.calormen.com/polyfill/#geo)** by Joshua Bell
 * **[[geolocation shim |https://gist.github.com/paulirish/366184]]** by Paul Irish
@@ -262,17 +262,17 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 
 
 
-## Beacon
+# Beacon
 * **[Navigator.sendBeacon](https://github.com/miguelmota/Navigator.sendBeacon)** by Miguel Mota
 
 
 
-## Application Cache
+# Application Cache
 * **[[html5-gears |http://code.google.com/p/html5-gears/]]** by Brad Neuberg
 
 
 
-## Browser State Management
+# Browser State Management
 
 #### Offline & Online Events
 * **[[offline-event.js |https://github.com/remy/polyfills/blob/master/offline-events.js]]** by Remy Sharp (Opera not supported. Safari doesn't update `navigator.onLine` property.)
@@ -296,30 +296,30 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 
 
 
-## Drag and drop
+# Drag and drop
 * **[[Drag drop shim | https://github.com/timruffles/ios-html5-drag-drop-shim]]** by Tim Ruffles
 
 
 
-## requestAnimationFrame
+# requestAnimationFrame
 * **[`AnimationFrame`](https://github.com/kof/animation-frame)** even better animation frame by Oleg Slobodskoi
 * **[`requestAnimationFrame`](http://paulirish.com/2011/requestanimationframe-for-smart-animating/)** by Erik Möller
 
 
 
-## Animated PNG (APNG)
+# Animated PNG (APNG)
 * **[APNG-Canvas](https://github.com/davidmz/apng-canvas)** by Давид Мзареулян
 * **[png.js](https://github.com/devongovett/png.js)** by Devon Govett
   * Parses and renders PNGs both animated and static to a canvas element with putImageData
 
 
 
-## Ruby
+# Ruby
 * **[Cross-browser ruby annotations using CSS](http://www.useragentman.com/blog/2010/10/29/cross-browser-html5-ruby-annotations-using-css/)** by Zoltan Hawryluk
 
 
 
-## `<details>` and `<summary>`
+# `<details>` and `<summary>`
 * **[Accessible `<details>` fallback via jQuery](http://mathiasbynens.be/notes/html5-details-jquery)** by Mathias Bynens ([repository](https://github.com/mathiasbynens/jquery-details))
 * **[Another `<details>` alternative, also based on jQuery](https://github.com/manuelbieh/Details-Polyfill)** by Manuel Bieh
 * **[jquery-details](http://akral.bitbucket.org/details-tag/)** by Denis Sokolov
@@ -329,7 +329,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 
 
 
-## New tag
+# New tag
 
 #### `<dialog>`
 * **[dialog-polyfill](https://github.com/GoogleChrome/dialog-polyfill)** by Google
@@ -365,7 +365,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 
 
 
-## File API
+# File API
 * **[[dropfile.js|https://github.com/MrSwitch/dropfile]]** by Andrew Dodson
   * Creates the FileReader part of the [FileAPI](http://www.w3.org/TR/FileAPI/) via Silverlight for drag and drop files
 * **[[FileSaver.js|https://github.com/eligrey/FileSaver.js]]** by Eli Grey
@@ -391,26 +391,26 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 
 
 
-## Binary and Typed data
+# Binary and Typed data
 * **[[jDataView|https://github.com/vjeux/jDataView/]]** by vjeux
   * `DataView` polyfill for structured data
 * [Typed Arrays](http://www.calormen.com/polyfill/#typedarray) by Joshua Bell
 
 
 
-## Base64 (`window.atob` and `window.btoa`)
+# Base64 (`window.atob` and `window.btoa`)
 * [David Chambers’ `window.btoa` and `window.atob` polyfill](https://github.com/davidchambers/Base64.js)
 
 
 
-## WebRTC / `getUserMedia()`
+# WebRTC / `getUserMedia()`
 * [[getUserMedia.js |https://github.com/addyosmani/getUserMedia.js]] by Addy Osmani provides a cross-browser shim for `getUserMedia()` camera access.
 * [[webrtc4all |https://code.google.com/p/webrtc4all/]] by Doubango Telecom provides the WebRTC APIs for Safari, Opera Classic and IE via an NPAPI/ActiveX plugin.
 * [[Temasys WebRTC Plugin |https://temasys.atlassian.net/wiki/display/TWPP/WebRTC+Plugins/]] by Temasys provides the WebRTC APIs for Safari and IE via an NPAPI/ActiveX plugin.
 
 
 
-## WebGL
+# WebGL
 * [[jebgl|http://code.google.com/p/jebgl/]]
   * Uses a Java applet to emulate.
 * [[webgl-compat|https://github.com/sinisterchipmunk/webgl-compat]]
@@ -420,19 +420,19 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 
 
 
-## MathML
+# MathML
 * **[[MathJax|http://www.mathjax.org]]**
 
 
 
-## Cross-Document/Domain Messaging (`postMessage`)
+# Cross-Document/Domain Messaging (`postMessage`)
 * **[[easyXDM | http://easyxdm.net/]]** by Sean Kinsey
   * Implements XDM and RPC in most browsers since IE6. Also ships with an endpoint for exposing ajax across the domain boundary.
 * **[[postMessage jquery plugin |http://benalman.com/projects/jquery-postmessage-plugin/]]** by Ben Alman
 
 
 
-## Cross-Origin Resource Sharing (CORS)
+# Cross-Origin Resource Sharing (CORS)
 * **[[XDomain |https://github.com/jpillora/xdomain]]** by Jaime Pillora
   * Transparently enable cross-domain XMLHttpRequest by adding a small `proxy.html` on the destination domain*
 * **[[pmxdr |http://purl.eligrey.com/github/pmxdr]]** by Eli Grey
@@ -445,7 +445,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 
 
 
-## DOM & Events
+# DOM & Events
 * **[Flow](https://code.google.com/p/flowjs/)**
   * implements DOM3 in IE6+
 * **[DOM-shim](https://github.com/Raynos/DOM-shim)**
@@ -518,7 +518,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 
 
 
-## ECMAScript
+# ECMAScript
 
 #### Arrays
 * **[`Array.prototype.slice`](https://gist.github.com/brettz9/6093105)** adds ability to treat DOM elements as arrays. This behavior is not required by any standard given that it applies to host object behavior (which is implementation-dependent), but it is not forbidden either.
@@ -562,7 +562,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 
 
 
-## CSS Prefix generators
+# CSS Prefix generators
 * **[[cssFx|http://imsky.github.com/cssFx/]]** - by Ivan Malopinsky
   * Standalone, lightweight, client-side JS; supports almost all CSS3 properties
 * **[[CSS Crush|http://the-echoplex.net/csscrush/]]**
@@ -576,7 +576,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 
 
 
-## CSS, core modules
+# CSS, core modules
 
 #### Selectors, [L3-spec](http://www.w3.org/TR/selectors/), [L4-spec](http://www.w3.org/TR/selectors4/)
 * **[[selectivizr |http://selectivizr.com]]** by Keith Clark
@@ -627,7 +627,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 
 
 
-## CSS, responsive design modules
+# CSS, responsive design modules
 
 #### Media Queries Level 3, [spec](http://www.w3.org/TR/css3-mediaqueries/)
 * **[[css3-mediaqueries-js |http://code.google.com/p/css3-mediaqueries-js/]]**
@@ -654,7 +654,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 
 
 
-## CSS, text modules
+# CSS, text modules
 
 #### Text decoration, [spec](http://www.w3.org/TR/css-text-decor-3/)
 * **[[jQuery Text Shadow|https://github.com/heygrady/textshadow]]** by heygrady
@@ -662,14 +662,14 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 
 
 
-## CSS, font modules
+# CSS, font modules
 
 #### Font events, [spec](http://dev.w3.org/csswg/css-font-load-events-3/)
 * **[[fontloader|https://github.com/bramstein/fontloader]]** by Bram Stein
 
 
 
-## CSS, layout modules
+# CSS, layout modules
 
 #### Multi-column Layout, [spec](http://www.w3.org/TR/css3-multicol/)
 * **[[CSS3 - Multi Column |https://github.com/BetleyWhitehorne/CSS3MultiColumn]]** Updated for HTML5 tags
@@ -694,7 +694,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 
 
 
-## CSS, effects modules
+# CSS, effects modules
 
 #### Transforms, [spec](http://www.w3.org/TR/css3-transforms/)
 * **[[Transformie |https://github.com/pbakaus/transformie]]** by Paul Bakaus
@@ -706,38 +706,38 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 
 
 
-## CSS, generated content
+# CSS, generated content
 * **[[CSS Polyfills|https://github.com/philschatz/css-polyfills.js]]** by philschatz
   * Implements many of the CSS selectors and rules defined in CSS3 Generated and Replaced Content Module and CSS3 Generated Content for Paged Media Module
 
 
 
-## Microdata API
+# Microdata API
 * **[[microdatajs | http://gitorious.org/microdatajs]]** by Philip Jägenstedt
 * **[[Microdata-JS | https://github.com/termi/Microdata-JS]]** by Егор Халимоненко
   * Pure JS (Extending Element.prototype with IE6+ support)
 
 
 
-## Notification API
+# Notification API
 * **[[notification.js| http://adodson.com/notification.js]]** by Andrew Dodson
 * **[`desktop-notify`]( https://github.com/ttsvetko/HTML5-Desktop-Notifications)** by Tsvetan Tsvetkov (uses deprecated syntax - createNotification)
 * **[[html5-notifications| https://gist.github.com/Asmod4n/6030828]]** by Hendrik Beskow
 
 
 
-## XBL
+# XBL
 * **[[xbl.js|https://github.com/ilinsky/xbl]]** by Sergey Ilinsky
 
 
 
-## `<link rel="prefetch|prerender" ...`
+# `<link rel="prefetch|prerender" ...`
 * **[[jiagra|https://github.com/samyk/jiagra]]** by Samy Kamkar
   * A psuedo-polyfill for preloading pages to browser cache
 
 
 
-## Flash 
+# Flash 
 * **[[Mozilla Shumway|https://github.com/mozilla/shumway]]** 
   * Flash VM and runtime written in JavaScript.
 * **[[Google Swiffy|http://swiffy.googlelabs.com]]**
@@ -747,7 +747,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 
 
 
-## Visibility
+# Visibility
 * **[[Visibility.js|https://github.com/ai/visibility.js]]** by Andrey Sitnik
 * **[[visibly.js|https://github.com/addyosmani/visibly.js]]** by Addy Osmani
 * **[[Page Visibility shim for jQuery|https://github.com/mathiasbynens/jquery-visibility]]** by Mathias Bynens
@@ -755,7 +755,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 
 
 
-## Web Performance
+# Web Performance
 * **[[UserTiming.js|https://github.com/nicjansma/usertiming.js]]** by Nic Jansma
 * **[`performance.now()`](https://gist.github.com/paulirish/5438650)** by Paul Irish
 * **[[Core Estimator|https://github.com/oftn/core-estimator]]** by Eli Grey, Devin Samarin, and Yorick van Pelt
@@ -763,19 +763,19 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 
 
 
-## Hyphenation
+# Hyphenation
 * **[[hyphenator|http://code.google.com/p/hyphenator/]]** by Mathias Nater 
   * [[CSS3|http://www.w3.org/TR/css3-text/#hyphenation]] defines six properties and an at-rule that influence hyphenation.  `hyphenator` is a JavaScript implementation with pattern files for many languages.
 
 
 
-## GamePad API
+# GamePad API
 * **[[JavaScript Joystick|https://code.google.com/p/javascript-joystick/]]** by Carl Woffenden
 * **[[Boomstick|https://github.com/STRd6/Boomstick]]** by Daniel X. Moore
 
 
 
-## Media Fragments
+# Media Fragments
 * **[[xywh.js|https://github.com/tomayac/xywh.js]]**
   * Polyfill that lets you crop images and videos simply by using specific `x`, `y`, `w`(idth), and `h`(eight) parameters from their URIs. 
   * The library implements the [[spatial media fragments|http://www.w3.org/TR/media-frags/#naming-space]] dimension of the W3C Media Fragments URI specification.
@@ -785,7 +785,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 
 
 
-## Other
+# Other
 * **[Overthrow](https://github.com/filamentgroup/Overthrow)**
   * `overflow:auto` detection and polyfill
 * **[iScroll](https://github.com/cubiq/iscroll)**
@@ -810,7 +810,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 
 
 
-## Collection
+# Collection
 * **[Webshims Lib](http://afarkas.github.io/webshim/demos/)** several Polyfills using lightweight capability based loading concept (shiv, innershiv, canvas, forms, ES5, `localStorage`/`sessionStorage`, JSON, geolocation) by Alexander Farkas
 * **[Assorted file formats](https://github.com/bebraw/jswiki/wiki/File-Formats)** decoding of several file formats done in Javascript, documented on the excellent [jswiki](https://github.com/bebraw/jswiki/wiki)
 * **[Polyfill.js](https://github.com/kbjr/polyfill.js)** Polyfills loaded dynamically based on need (list of available polyfills on the linked page) by James Brumond
@@ -832,6 +832,6 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 
 
 
-## Contributors
+# Contributors
 Edited and maintained by [[Paul Irish |http://paulirish.com]]. 
 Contributions from [[Jonathan Cook |http://code.google.com/p/html5-shims/wiki/LinksandResources]], [[Mark Boas |http://www.html5patch.com]], [[Michael Behan |http://twitter.com/#!/irishbehan]], [Mathias Bynens](http://mathiasbynens.be/), [Eli Grey](http://eligrey.com), Øyvind Sean Kinsey, and others.
