@@ -1,3 +1,5 @@
+# The No-Nonsense Guide to HTML5 Fallbacks
+
 So here we're collecting all the shims, fallbacks, and polyfills in order to implant HTML5 functionality in browsers that don't natively support them.
 
 The general idea is that: We, as developers, should be able to develop with the HTML5 APIs, and scripts can create the methods and objects that should exist. Developing in this future-proof way means as users upgrade, your code doesn't have to change but users will move to the better, native experience cleanly.
@@ -17,10 +19,6 @@ See [**HTML5PLEASE**](http://html5please.com).
 See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 
 ----
-
-# The No-Nonsense Guide to HTML5 Fallbacks
-
-
 
 ## SVG
 * **[[svgweb |http://code.google.com/p/svgweb/]]** by Brad Neuberg & others
