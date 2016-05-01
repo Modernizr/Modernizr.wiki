@@ -223,16 +223,6 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 
 
 
-# Web Workers
-*(Personally I can't think of a good reason to use fake workers... Just sayin')*
-* **[[fakeworker |http://code.google.com/p/fakeworker-js/]]**
-* **[[Web Worker API shim |http://html5-shims.googlecode.com/svn/trunk/demo/workers.html]]**
-* **[[Simulated Web Workers |https://github.com/timdream/simworker]]** by Timothy Guan-tin Chien
-  * Web Workers for IEs and Mobile Safari; uses `iframes` to create separate environments for workers
-* **[[EasyWebWorker |https://github.com/ramesaliyev/EasyWebWorker]]** by Rameş Aliyev
-
-
-
 # Web Sockets
 * **[[SockJS | https://github.com/sockjs/sockjs-client]]** by Marek Majkowski
 * **[[socket.io | http://socket.io/]]** by Guillermo Rauch
@@ -517,6 +507,14 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 
 
 # ECMAScript
+
+### Web Workers
+*(Personally I can't think of a good reason to use fake workers... Just sayin')*
+* **[[fakeworker |http://code.google.com/p/fakeworker-js/]]**
+* **[[Web Worker API shim |http://html5-shims.googlecode.com/svn/trunk/demo/workers.html]]**
+* **[[Simulated Web Workers |https://github.com/timdream/simworker]]** by Timothy Guan-tin Chien
+  * Web Workers for IEs and Mobile Safari; uses `iframes` to create separate environments for workers
+* **[[EasyWebWorker |https://github.com/ramesaliyev/EasyWebWorker]]** by Rameş Aliyev
 
 ### Arrays
 * **[`Array.prototype.slice`](https://gist.github.com/brettz9/6093105)** adds ability to treat DOM elements as arrays. This behavior is not required by any standard given that it applies to host object behavior (which is implementation-dependent), but it is not forbidden either.
@@ -828,7 +826,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 * **[[ie7.js, ie8.js, ie9.js |http://code.google.com/p/ie7-js/]]** by Dean Edwards
   * A JavaScript library to make MSIE behave like a modern browser. Many fixes including PNG transparency, CSS styles/selectors, rendering bug fixes, etc.
 
-
+----
 
 # Contributors
 Edited and maintained by [[Paul Irish |http://paulirish.com]]. 
