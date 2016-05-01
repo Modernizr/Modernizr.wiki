@@ -165,7 +165,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 * **[[webforms2|https://github.com/westonruter/webforms2]]** by Weston Ruter
 * **[[nwx forms|https://github.com/dperini/nwxforms]]** ([[demo|http://dl.dropbox.com/u/598365/html5forms/html5forms.html]]) by Diego Perini
 * **[HTML5 Form Shim](https://github.com/dsheiko/HTML5-Form-Shim)** by Dmitry Sheiko
-* **[jQuery form shim](http://adodson.com/jquery.form.js/)** [GitHub](https://github.com/MrSwitch/jquery.form.js) by Andrew Dodson
+* **[jQuery form shim](http://adodson.com/jquery.form.js/)** ([GitHub](https://github.com/MrSwitch/jquery.form.js)) by Andrew Dodson
 * **[[html5widgets |http://www.useragentman.com/blog/2010/07/27/cross-browser-html5-forms-using-modernizr-webforms2-and-html5widgets/]]** by Zoltan Hawryluk
   * uses **webforms2** a few other battle-tested scripts for datepicker and colorpicker.
 * **[gallery-html5-forms YUI3 gallery module](http://yuilibrary.com/gallery/show/html5-forms)** by Matt Snider
@@ -256,7 +256,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 
 ## Geo-Location
 * **[Webshims Lib](http://afarkas.github.io/webshim/demos/index.html#Geolocation)** by Alexander Farkas
-* [geolocation polyfill](http://www.calormen.com/polyfill/#geo) by Joshua Bell
+* **[geolocation polyfill](http://www.calormen.com/polyfill/#geo)** by Joshua Bell
 * **[[geolocation shim |https://gist.github.com/paulirish/366184]]** by Paul Irish
 * **[[geo-location-javascript |http://code.google.com/p/geo-location-javascript/]]**
   * Mobile-centric: non-standard Blackberry and WebOS tricks
