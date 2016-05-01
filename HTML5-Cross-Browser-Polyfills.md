@@ -467,16 +467,16 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 * **[`navigator.language`](https://gist.github.com/brettz9/6150009)** very simple shim by Brett Zamir
 * **[`document.currentScript`](https://github.com/JamesMGreene/document.currentScript)** by James M. Greene
 
-## `classList`
+#### `classList`
 * **[[classList.js |https://github.com/remy/polyfills/blob/master/classList.js]]** by Remy Sharp
 * **[[classList.js |http://purl.eligrey.com/github/classList.js]]** by Eli Grey
 * **[[Minimal `classList` shim |https://gist.github.com/1381839]]** by Devon Govett
 
 #### EventSource
-* **[`EventSource` ](https://github.com/remy/polyfills/blob/master/EventSource.js)** by Remy Sharp
-* **[`jQuery.EventSource` ](http://github.com/rwldrn/jquery.eventsource)** by Rick Waldron
-* **[`EventSource` ](https://github.com/Yaffle/EventSource/blob/master/eventsource.js)** by Yaffle
-* **[`EventSource` ](https://github.com/amvtek/EventSource)** by AmvTek
+* **[`EventSource`](https://github.com/remy/polyfills/blob/master/EventSource.js)** by Remy Sharp
+* **[`jQuery.EventSource`](http://github.com/rwldrn/jquery.eventsource)** by Rick Waldron
+* **[`EventSource`](https://github.com/Yaffle/EventSource/blob/master/eventsource.js)** by Yaffle
+* **[`EventSource`](https://github.com/amvtek/EventSource)** by AmvTek
   * Provides in-browser **Unit Tests** suite
   * Documents what needs to be considered when patching `EventSource`
 
