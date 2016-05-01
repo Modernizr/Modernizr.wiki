@@ -37,7 +37,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 * **[[fabric.js |http://github.com/kangax/fabric.js]]** by kangax
   * Render SVG via `canvas`
 
-#### SVG SMIL
+### SVG SMIL
 * **[FakeSmile](http://leunen.me/fakesmile/)** by David Leunen
 
 
@@ -65,7 +65,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 * **[[textStorage.js |https://gist.github.com/1221115]]** by sofish
   * Using `localStorage` API, Fallback for IE6+
 
-#### Non HTML5 API Solutions
+### Non HTML5 API Solutions
 * **[[ssw |http://github.com/molily/javascript-client-side-session-storage]]** by Matthias Schäfer
 * **[`$.store`](https://github.com/medialize/jQuery-store)** by Rodney Rehm
 * **[[lawnchair |https://github.com/brianleroux/lawnchair]]** by Brian Leroux
@@ -97,7 +97,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 * **[[video for everybody| http://web.archive.org/web/20101205155004/http://camendesign.com/code/video_for_everybody]]** by Kroc Camen ([original](http://camendesign.com/code/video_for_everybody))
   * The granddaddy of `<video>` fallbacks. Markup-based solution; works *without* Javascript! A must read.
 
-#### VTT: Video Timed Track (subtitles)
+### VTT: Video Timed Track (subtitles)
 * **[[videosub |http://www.storiesinflight.com/js_videosub/]]**
 * **[[JSCaptions |https://bitbucket.org/tagawa/jscaptions]]** by Daniel Davis
 * **[[Captionator |https://github.com/cgiffard/Captionator]]** by Christopher Giffard
@@ -121,7 +121,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 * **[[LeanBack Player - HTML5 audio/video media player |http://www.leanbackplayer.com]]**
   * HTML5 audio/video media player UI, easy to integrate and independent of other JS libraries.
   
-#### Audio Data API
+### Audio Data API
 * **[WAAPISim](https://github.com/g200kg/WAAPISim)** by g200kg
   * Uses Audio Data API in Firefox. Falls back to Flash in Opera, IE.
 * **[[XAudioJS |https://github.com/grantgalitz/XAudioJS]]** by Grant Galitz
@@ -149,7 +149,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 * **[[DomSQL |http://code.google.com/p/dom-storage-query-language/]]** *Non-HTML5 API*
 * **[[localForage | https://github.com/mozilla/localForage]]** by Mozilla
 
-#### Local Database Abstractions (non-HTML5 APIs, but useful)
+### Local Database Abstractions (non-HTML5 APIs, but useful)
 * **[[localStorageDB |https://github.com/knadh/localStorageDB]]**   *Non-HTML5 API*
 * **[[LocalStorageDB.js |https://github.com/easy-designs/LocalStorageDB.js]]**   *Non-HTML5 API*
 * **[[db.js |https://github.com/WebReflection/db#asyncstorage--a-developer-friendly-asynchronous-storage]]**   by Andrea Giammarchi *Non-HTML5 API*
@@ -172,7 +172,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 * **[`oninput` event shim](http://benalpert.com/2013/06/18/a-near-perfect-oninput-shim-for-ie-8-and-9.html)** by Ben Alpert
 * **[`form` attribute polyfill](http://stackoverflow.com/a/26696165/214325)** by ChiChou
 
-#### Web Forms: individual input types
+### Web Forms: individual input types
 * **[jscolor](https://github.com/jo/JSColor)** Polyfill version of [jscolor by Jan Odvárko](https://github.com/odvarko/JSColor). by Johannes J. Schmidt
 * **[nodep-date-input-polyfill](https://www.npmjs.com/package/nodep-date-input-polyfill)** by Brian Blakely
 * **[better-dateinput-polyfill](https://github.com/chemerisuk/better-dateinput-polyfill)** by Maksim Chemerisuk
@@ -183,11 +183,11 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 * **[`<input type=range>` shim for Firefox](https://github.com/fryn/html5slider)** by Frank Yan
 * **[`<input type=number>` shim](https://github.com/jonstipe/number-polyfill)** by jonstipe
 
-#### Web Forms: validation
+### Web Forms: validation
 * **[[better-form-validation|https://github.com/chemerisuk/better-form-validation/]]** by Maksim Chemerisuk
 * **[jquery.html5form](http://www.matiasmancini.com.ar/jquery-plugin-ajax-form-validation-html5.html)** by Matias Mancini
 
-#### Web Forms: `<input placeholder="…">`
+### Web Forms: `<input placeholder="…">`
 * **[Placeholder](https://github.com/UmbraEngineering/Placeholder)** by James Brumond
   * multiple different placeholder implementations for different use cases
 * **[Placeholder jQuery plugin](http://github.com/mathiasbynens/jquery-placeholder)** by Mathias Bynens
@@ -208,7 +208,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 * **[HTML5 placeholder polyfill](https://github.com/ginader/HTML5-placeholder-polyfill)** by Dirk Ginader
   * jQuery powered with a focus on accessibility
 
-#### `<datalist>`
+### `<datalist>`
 * **[jQuery HTML5 `datalist` plugin](http://miketaylr.com/code/datalist.html)** by miketaylr. 
 * **[Relevant Dropdowns](https://css-tricks.com/relevant-dropdowns-polyfill-for-datalist/)** by Chris Coyier
 * **[`datalist` fallback](http://adactio.com/journal/4272/)** by adactio.
@@ -274,11 +274,11 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 
 # Browser State Management
 
-#### Offline & Online Events
+### Offline & Online Events
 * **[[offline-event.js |https://github.com/remy/polyfills/blob/master/offline-events.js]]** by Remy Sharp (Opera not supported. Safari doesn't update `navigator.onLine` property.)
 * **[[heyoffline.js |http://oskarkrawczyk.github.com/heyoffline.js]]** by oskarkrawczyk
 
-#### HTML5 History API (pushState, replaceState, popState)
+### HTML5 History API (pushState, replaceState, popState)
 * **[[History.js|https://github.com/browserstate/history.js]]** by Benjamin Lupton 
     * (optional `hashchange` fallback for HTML4 browsers) 
 * **[[HTML5-History-API|https://github.com/devote/HTML5-History-API]]** by Dmitriy Pakhtinov 
@@ -286,7 +286,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 * * **[[PJAX|http://pjax.heroku.com]]** by Chris Wanstrath
     * (`pushState` + ajax = pjax) (not a polyfill)
 
-#### `hashchange` Event
+### `hashchange` Event
 * **[`hashchange` jQuery event ](http://benalman.com/projects/jquery-hashchange-plugin/)** by Ben Alman
 * **[`HistoryManager` Mootools Plugin ](http://mootools.net/forge/p/historymanager/)** by Arieh Glazer
 * **[[SWFAddress |http://www.asual.com/swfaddress/]]** (popular among Flash developers) & **[[jQuery Address |http://www.asual.com/jquery/address/]]** by Asual DZZD
@@ -319,7 +319,9 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 
 
 
-# `<details>` and `<summary>`
+# New tag
+
+### `<details>` and `<summary>`
 * **[Accessible `<details>` fallback via jQuery](http://mathiasbynens.be/notes/html5-details-jquery)** by Mathias Bynens ([repository](https://github.com/mathiasbynens/jquery-details))
 * **[Another `<details>` alternative, also based on jQuery](https://github.com/manuelbieh/Details-Polyfill)** by Manuel Bieh
 * **[jquery-details](http://akral.bitbucket.org/details-tag/)** by Denis Sokolov
@@ -327,37 +329,33 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 * **[Deets - jQuery UI Widget based fallback + enhancements](https://github.com/Akkuma/jquery-deets)** by Gregory Waxman
 * **[better-details-polyfill](https://github.com/chemerisuk/better-details-polyfill)** by Maksim Chemerisuk
 
-
-
-# New tag
-
-#### `<dialog>`
+### `<dialog>`
 * **[dialog-polyfill](https://github.com/GoogleChrome/dialog-polyfill)** by Google
 
-#### `<meter>`
+### `<meter>`
 * **[`<meter>` fallback](https://gist.github.com/667320)** by strings28
 * **[`<meter>` jQuery plugin/shim](https://github.com/xjamundx/HTML5-Meter-Shim)** by xjamundx
 * **[`<meter>` Dojo Toolkit module](http://codepen.io/whymarrh/pen/rjawK)** by Whymarrh Whitby
 
-#### `<output>`, `<progress>`, `<menu>`, `<command>`, `<keygen>`
+### `<output>`, `<progress>`, `<menu>`, `<command>`, `<keygen>`
 * **[`<progress>` polyfill](https://github.com/LeaVerou/HTML5-Progress-polyfill)** by Lea Verou
 * **[`<menu type="context">` polyfill](https://github.com/swisnl/jQuery-contextMenu)** by Björn Brala and Rodney Rehm
 
-#### `dataset` property (for use with custom `data-*` attributes)
+### `dataset` property (for use with custom `data-*` attributes)
 * **[`dataset` shim](https://github.com/code42day/dataset)**
 * **[`dataset` fallback rewritten](https://gist.github.com/4093766#file_html5_dataset.js)** by Brett Zamir
 * **[`element-dataset`](https://github.com/epiloque/element-dataset)** with cross browser tests
 
-#### `<ol reversed>`
+### `<ol reversed>`
 * **[Polyfill for `reversed` attribute on ordered lists](https://github.com/impressivewebs/HTML5-Reverse-Ordered-Lists)** by Louis Lazaris. Also integrates with the `start` attribute, which has 100% browser support. See also: [[Reverse Ordered Lists in HTML5|http://www.impressivewebs.com/reverse-ordered-lists-html5/]]
 * **[A vanilla-js polyfill (with `start` attribute support)](https://gist.github.com/1671548)**
 
-#### `<style scoped>`
+### `<style scoped>`
 * **[[Scoped Styles |http://github.com/thingsinjars/jQuery-Scoped-CSS-plugin]]** by Simon Madine
   * jQuery Plugin to enable the scoped attribute on style blocks so they only affect their parent element's children.
 * **[[Scoper |https://github.com/thomaspark/scoper]]** by Thomas Park
 
-#### `<picture>` and `<img srcset>`
+### `<picture>` and `<img srcset>`
 * **[[picturefill |http://scottjehl.github.io/picturefill/]]** by Scott Jehl
   * A polyfill for `<picture>`, `srcset` and `sizes`.
 * **[[respimage |https://github.com/aFarkas/respimage]]** by Alexander Farkas
@@ -465,12 +463,12 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 * **[`navigator.language`](https://gist.github.com/brettz9/6150009)** very simple shim by Brett Zamir
 * **[`document.currentScript`](https://github.com/JamesMGreene/document.currentScript)** by James M. Greene
 
-#### `classList`
+### `classList`
 * **[[classList.js |https://github.com/remy/polyfills/blob/master/classList.js]]** by Remy Sharp
 * **[[classList.js |http://purl.eligrey.com/github/classList.js]]** by Eli Grey
 * **[[Minimal `classList` shim |https://gist.github.com/1381839]]** by Devon Govett
 
-#### EventSource
+### EventSource
 * **[`EventSource`](https://github.com/remy/polyfills/blob/master/EventSource.js)** by Remy Sharp
 * **[`jQuery.EventSource`](http://github.com/rwldrn/jquery.eventsource)** by Rick Waldron
 * **[`EventSource`](https://github.com/Yaffle/EventSource/blob/master/eventsource.js)** by Yaffle
@@ -478,7 +476,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
   * Provides in-browser **Unit Tests** suite
   * Documents what needs to be considered when patching `EventSource`
 
-#### Pointer Events (API)
+### Pointer Events (API)
 * **[Hand.js](https://github.com/Deltakosh/handjs)** by DeltaKosh
   * Implements the [Pointer Events](http://www.w3.org/Submission/pointer-events/) API
 * **[Pointy.js](https://github.com/vistaprint/PointyJS)** by Vistaprint
@@ -486,31 +484,31 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 * **[Pointer Events Polyfill](https://github.com/jquery/pep)** by jQuery (originally part of Google Polymer)
   * Implements the [Pointer Events](http://www.w3.org/TR/pointerevents/) API
 
-#### Touch Events (API)
+### Touch Events (API)
 * **[ie-touch.js](https://github.com/WebReflection/ie-touch#ie-touch)** by Andrea Giammarchi
   * Implements the W3C [Touch Events](http://www.w3.org/TR/touch-events/) API for IE Mobile and Tablets
 
-#### Pointer Events (CSS)
+### Pointer Events (CSS)
 * **[Pointer Events Polyfill](https://github.com/kmewhort/pointer_events_polyfill)** by Kent Mewhort
   * Implements `pointer-events: none` in IE and other non-supporting browsers.
 
-#### DOM Range and Selection
+### DOM Range and Selection
 * **[selecting](https://github.com/EvandroLG/selecting)** by EvandroLG
   * A library that allows you to access the text selected by the user
 * **[Rangy](https://github.com/timdown/rangy)** by Tim Down
   * Implements [DOM Range and Selection](http://html5.org/specs/dom-range.html) APIs in IE < 9.
 * **[selection-polyfill](https://github.com/luwes/selection-polyfill)** by Wesley Luyten
 
-#### New Events
+### New Events
 * **[`transitionEnd`](https://github.com/EvandroLG/transitionEnd/)**
   * Agnostic, cross-browser lib. Work with the `transitionend` event.
 
-#### DOM Parsing and Serialization
+### DOM Parsing and Serialization
 * **[insertAdjacentHTML.js](https://gist.github.com/1276030)** by Eli Grey, implements [`insertAdjacentHTML`](http://html5.org/specs/dom-parsing.html#dom-element-insertadjacenthtml)
 * **[outerHTML.js](https://gist.github.com/1044128)** by Eli Grey, implements [`outerHTML`](http://html5.org/specs/dom-parsing.html#dom-element-outerhtml)
 * **[DOMParser HTML extension](https://gist.github.com/1129031)** by Eli Grey, implements [DOMParser `text/html` support](http://html5.org/specs/dom-parsing.html#the-domparser-interface)
 
-#### XPath
+### XPath
 * **[js-xpath](http://nchc.dl.sourceforge.net/project/js-xpath/js-xpath/1.0.0/xpath.js)** 
   * Provides `document` with `evaluate`, `createNSResolver`, `createExpression`
   * Adds support for `XPathResult`, `XPathNSResolver`, and `XPathExpression`.
@@ -520,13 +518,13 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 
 # ECMAScript
 
-#### Arrays
+### Arrays
 * **[`Array.prototype.slice`](https://gist.github.com/brettz9/6093105)** adds ability to treat DOM elements as arrays. This behavior is not required by any standard given that it applies to host object behavior (which is implementation-dependent), but it is not forbidden either.
 * **[[Array Generics | https://github.com/plusdude/array-generics]]** 
   * Implementation of standard Array methods (introduced in ECMAScript 5th edition) and shorthand generics (JavaScript 1.8.5) 
   * Browser support: Internet Explorer 6+, Firefox 1.5+, Chrome, Safari, Opera.
 
-#### ECMAScript 5
+### ECMAScript 5
 * `Array.prototype` methods from MDN: 
 **[`indexOf` ]( https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/indexOf)**, **[`lastIndexOf` ]( https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/lastIndexOf)**, **[`forEach` ]( https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/forEach)**, **[`every` ]( https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/every)**, **[`filter` ]( https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/filter)**, **[`some` ]( https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/some)**, **[`map` ]( https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/map)**, **[`reduce` ]( https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/reduce)**, **[`reduceRight` ]( https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/reduceRight)**
 * **[`Function.prototype.bind` ]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/bind)** from MDN.
@@ -542,7 +540,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 * **[[String.js |https://gist.github.com/4050063]]** by Brett Zamir
   * Allows array-like accessors on strings created via `new String()` (admittedly, not very useful)
 
-#### ECMAScript 6 (Harmony)
+### ECMAScript 6 (Harmony)
 * **[[es6-shim |http://github.com/paulmillr/es6-shim/]]** by Paul Miller
 * **[[core-js |https://github.com/zloirock/core-js]]** by Denis Pushkarev
 * **[`WeakMap`, `Map`, `Set`, `HashMap` - ES6 Collections](https://github.com/Benvie/harmony-collections)** by Brandon Benvie
@@ -552,7 +550,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 * **[[ES6 shim|https://github.com/inexorabletash/polyfill/blob/master/es6.js]]** by inexorabletash
 * **[ES6 `Map`, `Set`, `WeakMap`](https://github.com/EliSnow/Blitz-Collections)** by EliSnow
 
-#### Promise
+### Promise
 * **[es6-promise](https://github.com/jakearchibald/es6-promise)**
   * Polyfill for JavaScript Promises, based on RSVP.js but matches ES6 API
 * **[P.js](https://github.com/EvandroLG/P)** 
@@ -578,7 +576,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 
 # CSS, core modules
 
-#### Selectors, [L3-spec](http://www.w3.org/TR/selectors/), [L4-spec](http://www.w3.org/TR/selectors4/)
+### Selectors, [L3-spec](http://www.w3.org/TR/selectors/), [L4-spec](http://www.w3.org/TR/selectors4/)
 * **[[selectivizr |http://selectivizr.com]]** by Keith Clark
 * **[[cssParentSelector |http://demo.idered.pl/jQuery.cssParentSelector/]]** by Kasper Mikiewicz
 * **[CSS3/4 `querySelectorAll` and `matches` polyfill](https://github.com/termi/CSS_selector_engine)** by Егор Халимоненко. Pure JS with optional IE6/7 support. Currently CSS4 Selector API supporting:
@@ -586,7 +584,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
   * `:scope` pseudo-class: `:scope>*:nth-child(2n+1)`
   * nodesRef: `document.querySelector("a", <div>)` -> `<a>` child of `<div>`
 
-#### Values and Units, [spec](http://www.w3.org/TR/css3-values/)
+### Values and Units, [spec](http://www.w3.org/TR/css3-values/)
 * **[[CSS3 - REM Unit conversion |https://github.com/chuckcarpenter/REM-unit-polyfill]]** by Chuck Carpenter and Lucas Serven
   * Evaluates stylesheets for `REM` declarations, converts them to pixels and appends to the `HEAD`. Has no dependencies, but can easily be implemented with Modernizr/Yepnope for loading. 
 * **[[Units|https://github.com/heygrady/Units]]** by Grady Kuhnline
@@ -600,14 +598,14 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
   * `min()` and `max()` jQuery plugin polyfill
   * Includes JSCSSP, so it's a bit large
 
-#### Image Values and Replaced Content, [L3-spec](http://www.w3.org/TR/css3-images/), [L4-spec](http://www.w3.org/TR/css4-images/)
+### Image Values and Replaced Content, [L3-spec](http://www.w3.org/TR/css3-images/), [L4-spec](http://www.w3.org/TR/css4-images/)
 * **[[jQuery.object-fit.js|https://github.com/steveworkman/jquery-object-fit]]** by Steve Workman (fork of Simon Schmid's work)
   * CSS3 object-fit via jQuery plugin API. Currently supports: `object-fit: contain|cover;` (for [[developing standard|http://dev.w3.org/csswg/css3-images/#object-fit]])
 * **[[object-fit.js|https://github.com/anselmh/object-fit]]** by Anselm Hannemann (and Christian Schaefer)
   * CSS3 `object-fit` via vanilla JS polyfill. Currently supports: `object-fit: contain|cover|fill` (for [[CR standard|http://www.w3.org/TR/css3-images/#the-object-fit]])
 * **[[-image-set on img elements |https://github.com/fabdrol/retina-img-set]]** by Fabian Tollenaar
 
-#### Backgrounds and Borders, [spec](http://www.w3.org/TR/css3-background/)
+### Backgrounds and Borders, [spec](http://www.w3.org/TR/css3-background/)
 * **[[CSS3 PIE |http://css3pie.com]]** by Jason Johnston
   * CSS3 decoration rendering for IE 6-9. Supports: `border-radius`, `box-shadow`, multiple backgrounds, linear gradients, `border-image`
 * **[[background-size polyfill|https://github.com/louisremi/background-size-polyfill]]** by Louis-Rémi Babé
@@ -615,7 +613,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 * **[[background-size emu|https://github.com/Metafalica/background-size-emu]]** by Metafalica
   * a better `background-size` polyfill that doesn't need an `.htc` script
 
-#### Basic user interface, [spec](http://www.w3.org/TR/css3-ui/)
+### Basic user interface, [spec](http://www.w3.org/TR/css3-ui/)
 * **[[jQuery Text Overflow plugin|http://www.bramstein.com/projects/text-overflow/]]** by Devon Govett, Andrew A. Kononykhin, Micky Hulse
   * `text-overflow` via jQuery plugin API (for [[developing standard|http://dev.w3.org/csswg/css3-ui/#text-overflow]])
 * **[[borderBoxModel|https://github.com/albertogasparin/borderBoxModel]]** by Alberto Gasparin
@@ -629,7 +627,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 
 # CSS, responsive design modules
 
-#### Media Queries Level 3, [spec](http://www.w3.org/TR/css3-mediaqueries/)
+### Media Queries Level 3, [spec](http://www.w3.org/TR/css3-mediaqueries/)
 * **[[css3-mediaqueries-js |http://code.google.com/p/css3-mediaqueries-js/]]**
 * **[[Respond |https://github.com/scottjehl/Respond]]** by Scott Jehl
   * A fast & lightweight polyfill for min/max-width CSS3 Media Queries (for IE 6-8, and more)
@@ -642,11 +640,11 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 * **[pointeraccuracy.js](https://github.com/n-fuse/pointeraccuracy.js)** by n-fuse
   * Implementation of the `pointer` media query
 
-#### Media Queries Level 4, [spec](http://dev.w3.org/csswg/mediaqueries-4/)
+### Media Queries Level 4, [spec](http://dev.w3.org/csswg/mediaqueries-4/)
 * **[mq4-hover-shim](https://github.com/twbs/mq4-hover-shim)**
   * A shim for the [`hover: hover`](http://dev.w3.org/csswg/mediaqueries-4/#hover) media query
 
-#### Conditional rules, [spec](http://www.w3.org/TR/css3-conditional/)
+### Conditional rules, [spec](http://www.w3.org/TR/css3-conditional/)
 * **[[CSS.supports() | https://gist.github.com/codler/03a0995195aa2859465f]]** by Han Lin Yap
 * **[[CSS.supports polyfill | https://github.com/termi/CSS.supports/]]** by Егор Халимоненко
 * **[[@supports polyfill | https://github.com/kjarmicki/fq-polyfill]]** by Krystian Jarmicki
@@ -656,7 +654,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 
 # CSS, text modules
 
-#### Text decoration, [spec](http://www.w3.org/TR/css-text-decor-3/)
+### Text decoration, [spec](http://www.w3.org/TR/css-text-decor-3/)
 * **[[jQuery Text Shadow|https://github.com/heygrady/textshadow]]** by heygrady
   * `text-shadow` action via jQuery plugin API
 
@@ -664,43 +662,43 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 
 # CSS, font modules
 
-#### Font events, [spec](http://dev.w3.org/csswg/css-font-load-events-3/)
+### Font events, [spec](http://dev.w3.org/csswg/css-font-load-events-3/)
 * **[[fontloader|https://github.com/bramstein/fontloader]]** by Bram Stein
 
 
 
 # CSS, layout modules
 
-#### Multi-column Layout, [spec](http://www.w3.org/TR/css3-multicol/)
+### Multi-column Layout, [spec](http://www.w3.org/TR/css3-multicol/)
 * **[[CSS3 - Multi Column |https://github.com/BetleyWhitehorne/CSS3MultiColumn]]** Updated for HTML5 tags
   * Supports: `column-count`, `column-width`, `column-gap`, `column-rule`
  **[[Original by |http://www.csscripting.com/css-multi-column/]]** by Cédric Savarese
 
-#### Flexible Box Layout, [spec](http://www.w3.org/TR/css3-flexbox/)
+### Flexible Box Layout, [spec](http://www.w3.org/TR/css3-flexbox/)
 * **[[Flexie |http://github.com/doctyper/flexie]]** by Richard Herrera
   * Flexible box model - _legacy spec from 2009_. (flexbox) Supports: `box-orient`, `box-align`, `box-direction`, `box-pack`, `box-flex`, `box-ordinal-group`
 * **[[Flexibility |https://github.com/10up/flexibility]]** - Flexbox for IE 8/9 (requires special prefixed CSS)
 * Any Flexbox polyfill should also be paired with a post-processor like **[[Autoprefixer|https://github.com/postcss/autoprefixer]]** for generating rules compatible with IE10 and old iOS Safari
 
-#### Grid Layout, [spec](http://www.w3.org/TR/css3-grid-layout/)
+### Grid Layout, [spec](http://www.w3.org/TR/css3-grid-layout/)
 * **[[Grid Layout Polyfill |https://github.com/FremyCompany/css-grid-polyfill]]** by François REMY
 * **[[Grid Layout Polyfill |https://github.com/codler/Grid-Layout-Polyfill]]** by Han Lin Yap
 
-#### Template Layout, [spec](http://www.w3.org/TR/css3-layout/)
+### Template Layout, [spec](http://www.w3.org/TR/css3-layout/)
 * **[[CSS Template Layout jQuery plug-in |http://css-template-layout.googlecode.com]]** by Alexis Deveria
 
-#### Regions, [spec](http://www.w3.org/TR/css3-regions/)
+### Regions, [spec](http://www.w3.org/TR/css3-regions/)
 * **[[CSS Regions Polyfill|https://github.com/FremyCompany/css-regions-polyfill]]** - by François Remy
 
 
 
 # CSS, effects modules
 
-#### Transforms, [spec](http://www.w3.org/TR/css3-transforms/)
+### Transforms, [spec](http://www.w3.org/TR/css3-transforms/)
 * **[[Transformie |https://github.com/pbakaus/transformie]]** by Paul Bakaus
 * **[[CSS Sandpaper |http://www.useragentman.com/blog/2010/03/09/cross-browser-css-transforms-even-in-ie/]]** by Zoltan Hawryluk
 
-#### Filter Effects, [spec](http://www.w3.org/TR/filter-effects/)
+### Filter Effects, [spec](http://www.w3.org/TR/filter-effects/)
 * **[[Polyfilter - a CSS Filters Polyfill|https://github.com/Schepp/CSS-Filters-Polyfill]]** by Christian "Schepp" Schaefer
   * CSS `filter` effects for Chrome 20+, Safari 6+, Firefox 4+, IE 6–9 and some mobile browsers.
 
@@ -755,7 +753,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 
 
 
-# Web Performance
+# Web Performance (Profile)
 * **[[UserTiming.js|https://github.com/nicjansma/usertiming.js]]** by Nic Jansma
 * **[`performance.now()`](https://gist.github.com/paulirish/5438650)** by Paul Irish
 * **[[Core Estimator|https://github.com/oftn/core-estimator]]** by Eli Grey, Devin Samarin, and Yorick van Pelt
