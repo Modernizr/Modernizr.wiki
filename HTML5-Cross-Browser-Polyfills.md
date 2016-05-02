@@ -487,6 +487,8 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 ### Pointer Events (CSS)
 * **[Pointer Events Polyfill](https://github.com/kmewhort/pointer_events_polyfill)** by Kent Mewhort
   * Implements `pointer-events: none` in IE and other non-supporting browsers.
+* **[jquery.pointer-events-polyfill](https://github.com/screeny05/jquery.pointer-events-polyfill)** by Sebastian Langer
+  * Adds `pointer-events: none|all;` drop-in-support for all non-supporting browsers.
 
 ### DOM Range and Selection
 * **[selecting](https://github.com/EvandroLG/selecting)** by EvandroLG
