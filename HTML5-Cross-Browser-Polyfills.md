@@ -782,6 +782,8 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 
 
 # Other
+* **[Permission API](https://github.com/jimmywarting/browser-su)**
+  * Extended version that stay consistent with the `navigator.permission` API
 * **[Overthrow](https://github.com/filamentgroup/Overthrow)**
   * `overflow:auto` detection and polyfill
 * **[iScroll](https://github.com/cubiq/iscroll)**
