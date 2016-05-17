@@ -595,6 +595,8 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
   * Evaluates stylesheets for `REM` declarations, converts them to pixels and appends to the `HEAD`. Has no dependencies, but can easily be implemented with Modernizr/Yepnope for loading. 
 * **[[Units|https://github.com/heygrady/Units]]** by Grady Kuhnline
   * Units is a JavaScript library for converting between angle and length units (including the `rem` unit). Both are intended for use within other libraries that need to convert between acceptable CSS units when creating polyfills.
+* **[viewport-units-buggyfill](https://github.com/rodneyrehm/viewport-units-buggyfill) by Rodney Rehm
+  * Viewport units in Safari and IE9, and slightly hackier mode that puts them in `calc()`
 * **[vminpoly](https://github.com/saabi/vminpoly)** by Sebastian Ferreyra 
   * A polyfill for CSS units `vw`, `vh` & `vmin`.
 * **[Prefixfree - Viewport Relative Units Plugin](http://leaverou.github.io/prefixfree/#plugins)** by Lea Verou
