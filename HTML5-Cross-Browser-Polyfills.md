@@ -23,7 +23,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 # SVG
 * **[[svgweb |http://code.google.com/p/svgweb/]]** by Brad Neuberg & others
   * Fallback via Flash
-* **[[Raphaël |http://raphaeljs.com]]** by Dmitry Baranovsky
+* **[[Snap.SVG |http://snapsvg.io/]]** from scratch by the author of Raphaël (Dmitry Baranovskiy)
   * Abstracted API. Adds features. Fallback for IE via VML.
 * **[[Ample SDK |http://www.amplesdk.com/examples/svg/]]** by Sergey Ilinsky
 * **[[canvg |http://code.google.com/p/canvg/]]** by Gabe Lerner
