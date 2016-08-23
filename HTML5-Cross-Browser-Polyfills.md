@@ -318,6 +318,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 # New tag
 
 ### `<details>` and `<summary>`
+* **[Details Element Polyfill](https://github.com/javan/details-element-polyfill)** by Javan Makhmali
 * **[Accessible `<details>` fallback via jQuery](http://mathiasbynens.be/notes/html5-details-jquery)** by Mathias Bynens ([repository](https://github.com/mathiasbynens/jquery-details))
 * **[Another `<details>` alternative, also based on jQuery](https://github.com/manuelbieh/Details-Polyfill)** by Manuel Bieh
 * **[jquery-details](http://akral.bitbucket.org/details-tag/)** by Denis Sokolov
