@@ -334,7 +334,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 * **[`<meter>` jQuery plugin/shim](https://github.com/xjamundx/HTML5-Meter-Shim)** by xjamundx
 * **[`<meter>` Dojo Toolkit module](http://codepen.io/whymarrh/pen/rjawK)** by Whymarrh Whitby
 
-### `<output>`, `<progress>`, `<menu>`, `<command>`, `<keygen>`
+### `<output>`, `<progress>`, `<menu>`, `<command>`
 * **[`<progress>` polyfill](https://github.com/LeaVerou/HTML5-Progress-polyfill)** by Lea Verou
 * **[`<menu type="context">` polyfill](https://github.com/swisnl/jQuery-contextMenu)** by Björn Brala and Rodney Rehm
 
