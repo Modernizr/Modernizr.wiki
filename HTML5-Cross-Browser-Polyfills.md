@@ -186,6 +186,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 ### Web Forms: validation
 * **[[better-form-validation|https://github.com/chemerisuk/better-form-validation/]]** by Maksim Chemerisuk
 * **[jquery.html5form](http://www.matiasmancini.com.ar/jquery-plugin-ajax-form-validation-html5.html)** by Matias Mancini
+* **[HyperForm](https://github.com/hyperform/hyperform/)**
 
 ### Web Forms: `<input placeholder="…">`
 * **[Placeholder](https://github.com/UmbraEngineering/Placeholder)** by James Brumond
