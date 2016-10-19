@@ -171,6 +171,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 * **[selectedOptions multiple `<select>` shim](https://gist.github.com/4212217)** by Brett Zamir
 * **[`oninput` event shim](http://benalpert.com/2013/06/18/a-near-perfect-oninput-shim-for-ie-8-and-9.html)** by Ben Alpert
 * **[`form` attribute polyfill](http://stackoverflow.com/a/26696165/214325)** by ChiChou
+* **[FormData](https://github.com/jimmywarting/FormData)** by Jimmy Wärting
 
 ### Web Forms: individual input types
 * **[jscolor](https://github.com/jo/JSColor)** Polyfill version of [jscolor by Jan Odvárko](https://github.com/odvarko/JSColor). by Johannes J. Schmidt
