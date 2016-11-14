@@ -344,6 +344,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 * **[`dataset` shim](https://github.com/code42day/dataset)**
 * **[`dataset` fallback rewritten](https://gist.github.com/4093766#file_html5_dataset.js)** by Brett Zamir
 * **[`element-dataset`](https://github.com/epiloque/element-dataset)** with cross browser tests
+* **[`dataset` ponyfill](https://github.com/awcross/elem-dataset)** by Alex Cross
 
 ### `<ol reversed>`
 * **[Polyfill for `reversed` attribute on ordered lists](https://github.com/impressivewebs/HTML5-Reverse-Ordered-Lists)** by Louis Lazaris. Also integrates with the `start` attribute, which has 100% browser support. See also: [[Reverse Ordered Lists in HTML5|http://www.impressivewebs.com/reverse-ordered-lists-html5/]]
