@@ -332,6 +332,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 * **[dialog-polyfill](https://github.com/GoogleChrome/dialog-polyfill)** by Google
 
 ### `<meter>`
+* **[`<meter>` meter-polyfill](https://github.com/fisker/meter-polyfill)** by fisker Cheung
 * **[`<meter>` fallback](https://gist.github.com/667320)** by strings28
 * **[`<meter>` jQuery plugin/shim](https://github.com/xjamundx/HTML5-Meter-Shim)** by xjamundx
 * **[`<meter>` Dojo Toolkit module](http://codepen.io/whymarrh/pen/rjawK)** by Whymarrh Whitby
