@@ -1,4 +1,4 @@
-Due to low demand/priority these are likely not in Modernizr, but there are available for exploring.
+Due to low demand/priority these are likely not in Modernizr, but they are available for exploring.
 
 * [[font smoothing |http://www.useragentman.com/blog/2009/11/29/how-to-detect-font-smoothing-using-javascript/]], [[font-smoothing css prop |http://github.com/Modernizr/Modernizr/pull/114]]
 * mp3 play detection via data uri [[http://gist.github.com/253174]]
