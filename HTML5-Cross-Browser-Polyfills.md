@@ -521,7 +521,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 # ECMAScript
 
 ### Web Workers
-*(Personally I can't think of a good reason to use fake workers... Just sayin')*
+*Fake workers are useful for unit testing or for fallback behavior on non-supporting browsers*
 * **[[fakeworker |http://code.google.com/p/fakeworker-js/]]**
 * **[[Web Worker API shim |http://html5-shims.googlecode.com/svn/trunk/demo/workers.html]]**
 * **[[Simulated Web Workers |https://github.com/timdream/simworker]]** by Timothy Guan-tin Chien
