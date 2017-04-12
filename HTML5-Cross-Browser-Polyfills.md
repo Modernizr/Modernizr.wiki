@@ -301,6 +301,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 # requestAnimationFrame
 * **[`AnimationFrame`](https://github.com/kof/animation-frame)** even better animation frame by Oleg Slobodskoi
 * **[`requestAnimationFrame`](http://paulirish.com/2011/requestanimationframe-for-smart-animating/)** by Erik Möller
+* **[`raf.js`](https://github.com/ngryman/raf.js)** dependency-free polyfill by Nicolas Gryman
 
 
 
