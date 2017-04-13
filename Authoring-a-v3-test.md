@@ -7,6 +7,7 @@ In Modernizr 3, we use a new [AMD](https://github.com/amdjs/amdjs-api/wiki/AMD) 
 * `Modernizr.addTest()` and `Modernizr.addAsyncTest()` should still be called on the `Modernizr` object
 * Add it to the correct location inside of `/feature-detects/` and its subfolders.
 * Add a metadata block and documentation block
+* Add you detect to [config-all.json](https://github.com/Modernizr/Modernizr/blob/master/lib/config-all.json)
 
 [EXAMPLE](/Modernizr/Modernizr/blob/master/feature-detects/a/download.js)
 
