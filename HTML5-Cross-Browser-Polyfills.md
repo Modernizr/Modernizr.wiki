@@ -560,6 +560,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 * **[`Object.observe` polyfill](https://github.com/MaxArt2501/object-observe)** by Massimo Artizzu
 * **[[ES6 shim|https://github.com/inexorabletash/polyfill/blob/master/es6.js]]** by inexorabletash
 * **[ES6 `Map`, `Set`, `WeakMap`](https://github.com/EliSnow/Blitz-Collections)** by EliSnow
+* **[`Object.assign` polyfill](https://github.com/msn0/object-assign-mdn)** by Michał Jezierski - implementation from [MDN article](https://developer.mozilla.org/pl/docs/Web/JavaScript/Referencje/Obiekty/Object/assign#Polyfill)
 
 ### Promise
 * **[es6-promise](https://github.com/jakearchibald/es6-promise)**
@@ -568,6 +569,8 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
   * An agnostic, cross-browser and very lightweight library to help you to work with Promise in JavaScript.
 * **[rsvp.js](https://github.com/tildeio/rsvp.js)**
   * Implementation of Promises/A with mixin for turning objects into event targets.
+* **[lie](https://github.com/calvinmetcalf/lie)**
+  * lie is a small, performant promise library implementing the Promises/A+ spec (Version 1.1).
 
 
 
