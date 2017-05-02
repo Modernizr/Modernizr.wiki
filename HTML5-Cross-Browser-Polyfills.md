@@ -6,16 +6,16 @@ The general idea is that: We, as developers, should be able to develop with the 
 
 ---
 
-* **Looking to conditionally load these scripts (client-side), based on feature detects?**
+* **Looking to conditionally load these scripts (client-side), based on feature detects?**  
   See [**Modernizr**](http://www.modernizr.com).
 
-* **Looking for a guide to write your own polyfills?**
+* **Looking for a guide to write your own polyfills?**  
   See [**Writing Cross-Browser JavaScript Polyfills**](http://addyosmani.com/blog/writing-polyfills/).
 
-* **Looking for an alphabetical guide on HTML5, CSS3, etc. features, and how to use them?**
+* **Looking for an alphabetical guide on HTML5, CSS3, etc. features, and how to use them?**  
   See [**HTML5PLEASE**](http://html5please.com).
 
-* **Looking for a polyfill combinator?**
+* **Looking for a polyfill combinator?**  
   See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 
 ---
@@ -315,12 +315,12 @@ The general idea is that: We, as developers, should be able to develop with the 
 * **[HTML5-History-API](https://github.com/devote/HTML5-History-API)** by Dmitriy Pakhtinov
   * Lightweight, and fully standards-compliant implementation of History API with IE6+ support and `hashchange` implementation
 * * **[PJAX](http://pjax.heroku.com)** by Chris Wanstrath
-      * (`pushState` + ajax = pjax) (not a polyfill)
+  * (`pushState` + ajax = pjax) (not a polyfill)
 
 ### `hashchange` Event
 
-* **[`hashchange` jQuery event](http://benalman.com/projects/jquery-hashchange-plugin/) **by Ben Alman
-* **[`HistoryManager` Mootools Plugin](http://mootools.net/forge/p/historymanager/) **by Arieh Glazer
+* **[`hashchange` jQuery event](http://benalman.com/projects/jquery-hashchange-plugin/)** by Ben Alman
+* **[`HistoryManager` Mootools Plugin](http://mootools.net/forge/p/historymanager/)** by Arieh Glazer
 * **[SWFAddress](http://www.asual.com/swfaddress/)** (popular among Flash developers) & **[jQuery Address](http://www.asual.com/jquery/address/)** by Asual DZZD
 * **[jQuery Ajaxy](http://balupton.com/projects/jquery-ajaxy)** by Benjamin Lupton
 * **[Hasher](https://github.com/millermedeiros/hasher/)** by Miller Medeiros
@@ -605,7 +605,7 @@ _Fake workers are useful for unit testing or for fallback behavior on non-suppor
 
 ### ECMAScript 5
 
-* `Array.prototype` methods from MDN: **[`indexOf`](https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/indexOf) **, **[`lastIndexOf`](https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/lastIndexOf) **, **[`forEach`](https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/forEach) **, **[`every`](https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/every) **, **[`filter`](https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/filter) **, **[`some`](https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/some) **, **[`map`](https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/map) **, **[`reduce`](https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/reduce) **, **[`reduceRight`](https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/reduceRight)**
+* **`Array.prototype`** methods from MDN: [`indexOf`](https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/indexOf), [`lastIndexOf`](https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/lastIndexOf), [`forEach`](https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/forEach), [`every`](https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/every), [`filter`](https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/filter), [`some`](https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/some), [`map`](https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/map), [`reduce`](https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/reduce), [`reduceRight`](https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/reduceRight)
 * **[`Function.prototype.bind`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/bind) **from MDN.
 * **[es5-shim](http://github.com/kriskowal/es5-shim/)** by Kris Kowal, Tom Robinson, community.
 * **[Xccessors](http://purl.eligrey.com/github/Xccessors)** by Eli Grey.
