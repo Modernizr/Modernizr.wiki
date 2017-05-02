@@ -261,6 +261,10 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 # Application Cache
 * **[[html5-gears |http://code.google.com/p/html5-gears/]]** by Brad Neuberg
 
+### `<link rel="prefetch|prerender" ...`
+* **[[jiagra|https://github.com/samyk/jiagra]]** by Samy Kamkar
+  * A psuedo-polyfill for preloading pages to browser cache
+
 
 
 # Browser State Management
@@ -603,7 +607,7 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
   * Evaluates stylesheets for `REM` declarations, converts them to pixels and appends to the `HEAD`. Has no dependencies, but can easily be implemented with Modernizr/Yepnope for loading. 
 * **[[Units|https://github.com/heygrady/Units]]** by Grady Kuhnline
   * Units is a JavaScript library for converting between angle and length units (including the `rem` unit). Both are intended for use within other libraries that need to convert between acceptable CSS units when creating polyfills.
-* **[viewport-units-buggyfill](https://github.com/rodneyrehm/viewport-units-buggyfill) by Rodney Rehm
+* **[viewport-units-buggyfill](https://github.com/rodneyrehm/viewport-units-buggyfill)** by Rodney Rehm
   * Viewport units in Safari and IE9, and slightly hackier mode that puts them in `calc()`
 * **[vminpoly](https://github.com/saabi/vminpoly)** by Sebastian Ferreyra 
   * A polyfill for CSS units `vw`, `vh` & `vmin`.
@@ -745,12 +749,6 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 
 
 
-# `<link rel="prefetch|prerender" ...`
-* **[[jiagra|https://github.com/samyk/jiagra]]** by Samy Kamkar
-  * A psuedo-polyfill for preloading pages to browser cache
-
-
-
 # Flash 
 * **[[Mozilla Shumway|https://github.com/mozilla/shumway]]** 
   * Flash VM and runtime written in JavaScript.
@@ -823,13 +821,13 @@ See [**Polyfiller**](https://github.com/Polyfiller/polyfiller).
 * **[Assorted file formats](https://github.com/bebraw/jswiki/wiki/File-Formats)** decoding of several file formats done in Javascript, documented on the excellent [jswiki](https://github.com/bebraw/jswiki/wiki)
 * **[Polyfill.js](https://github.com/kbjr/polyfill.js)** Polyfills loaded dynamically based on need (list of available polyfills on the linked page) by James Brumond
 * **[ES5/DOM shim](https://github.com/termi/ES5-DOM-SHIM)** implements [DOM API](http://dvcs.w3.org/hg/domcore/raw-file/tip/Overview.html) and EcmaScript 5 (and some from ES6), and bug fixing in IE6+ and other browsers:
- * Add methods such [`add`/`remove`]`EventListener`, `querySelector`[`All`], `setSelectionRange`, etc in IE6+
- * Add `Element`/`Node` properties such `classList`, `children`, [`first`/`last`]`ElementChild`, `reversed`, `control`, `labels`, etc in IE6+
- * Add methods such `insertAdjacentHTML` (old FF), `stopImmediatePropagation` (Opera < 12) and properties `reversed`, `control`, `labels`, etc in W3C browsers
- * Add ES5/6 methods in all browsers
- * Add DOM4 methods `append`, `prepend`, `after`, `before`, `replace`, `remove`, `match` in all browsers
- * Provide bugs fixing for DOM and ES in IE, Opera, Chrome, FF
- * and more with low cost: 
+  * Add methods such [`add`/`remove`]`EventListener`, `querySelector`[`All`], `setSelectionRange`, etc in IE6+
+  * Add `Element`/`Node` properties such `classList`, `children`, [`first`/`last`]`ElementChild`, `reversed`, `control`, `labels`, etc in IE6+
+  * Add methods such `insertAdjacentHTML` (old FF), `stopImmediatePropagation` (Opera < 12) and properties `reversed`, `control`, `labels`, etc in W3C browsers
+  * Add ES5/6 methods in all browsers
+  * Add DOM4 methods `append`, `prepend`, `after`, `before`, `replace`, `remove`, `match` in all browsers
+  * Provide bugs fixing for DOM and ES in IE, Opera, Chrome, FF
+  * and more with low cost: 
     * ≈8KiB for W3C browsers
     * ≈16KiB for IE8
     * ≈18KiB for IE6/7 [gzip]
