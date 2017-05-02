@@ -314,7 +314,7 @@ The general idea is that: We, as developers, should be able to develop with the 
   - (optional `hashchange` fallback for HTML4 browsers)
 - **[HTML5-History-API](https://github.com/devote/HTML5-History-API)** by Dmitriy Pakhtinov
   - Lightweight, and fully standards-compliant implementation of History API with IE6+ support and `hashchange` implementation
-- * **[PJAX](http://pjax.heroku.com)** by Chris Wanstrath
+- **[PJAX](http://pjax.heroku.com)** by Chris Wanstrath
   - (`pushState` + ajax = pjax) (not a polyfill)
 
 #### `hashchange` Event
