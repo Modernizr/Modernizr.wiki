@@ -232,6 +232,7 @@ The general idea is that: We, as developers, should be able to develop with the 
 
 #### `<datalist>`
 
+- **[Minimal and library dependency-free vanilla JavaScript polypill](https://github.com/mfranzke/datalist-polypill)** by Maximilian Franzke
 - **[Relevant Dropdowns](https://css-tricks.com/relevant-dropdowns-polyfill-for-datalist/)** by Chris Coyier
 - **[`datalist` fallback](http://adactio.com/journal/4272/)** by adactio.
   - Not a polyfill, but it's done with <abbr title="Progressive Enhancement">PE</abbr>.
