@@ -38,7 +38,7 @@ Modernizr - a JavaScript library allowing you to use CSS3 & HTML5 while maintain
 * diveintohtml5 [peeks pokes and pointers](http://diveintohtml5.info/peeks-pokes-and-pointers.html) & [detect everything](http://diveintohtml5.info/everything.html) *(deprecated)*
 
 ### Device detection projects: 
-* [Categorizr](https://github.com/bjankord/Categorizr) modern device detection script that categorizes devices into 4 categories; desktop, tv, tablet, or mobile
+* [Categorizr](https://github.com/bjankord/Categorizr) modern device detection script that categorizes devices into 4 categories; desktop, tv, tablet, or mobile. This project is no longer being maintained or actively developed. 
 * Detector by dmolsen
 
 ## Related projects
