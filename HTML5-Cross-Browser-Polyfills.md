@@ -7,7 +7,7 @@ The general idea is that: We, as developers, should be able to develop with the 
 ---
 
 - **Looking to conditionally load these scripts (client-side), based on feature detects?**  
-  See [**Modernizr**](http://www.modernizr.com).
+  See [**Modernizr**](https://modernizr.com).
 
 - **Looking for a guide to write your own polyfills?**  
   See [**Writing Cross-Browser JavaScript Polyfills**](http://addyosmani.com/blog/writing-polyfills/).
