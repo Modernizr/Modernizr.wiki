@@ -97,7 +97,7 @@ The general idea is that: We, as developers, should be able to develop with the 
 
 - **[mwEmbed Video Player](https://github.com/kaltura/mwEmbed/)** and [PlayKit-js](https://github.com/kaltura/playkit-js) by [Kaltura](https://vpaas.kaltura.com/).
   - Open Source libraries that provide a complete video player library including support for all video streaming formats, accessibility, captions, plugins, interactivity and more. See the [Player Showcase](http://player.kaltura.com).
-  - See comparison between the two stacks: (mwEmbed vs. PlayKit-js](https://github.com/kaltura/kaltura-player-js/blob/mwEmbed-vs-playkitjs/docs/mwembed-playkitjs-parity.md).
+  - See comparison between the two stacks: [mwEmbed vs. PlayKit-js](https://github.com/kaltura/kaltura-player-js/blob/mwEmbed-vs-playkitjs/docs/mwembed-playkitjs-parity.md).
 - **[html5media](http://github.com/etianen/html5media)**
   - Uses Flowplayer SWF for fallback.
 - **[mediaelement.js](http://mediaelementjs.com)** by John Dyer
