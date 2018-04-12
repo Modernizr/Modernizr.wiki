@@ -177,9 +177,9 @@ The general idea is that: We, as developers, should be able to develop with the 
 
 ## Web Forms
 
-- **[Webshims Lib](http://afarkas.github.io/webshim/demos/)** by Alexander Farkas
+- **[Webshims Lib](http://afarkas.github.io/webshim/demos/)** by Alexander Farkas (not compatible with jQuery 3)
   - Several Polyfills including Constraint Validation and several input-widgets
-- **[H5F](http://github.com/ryanseddon/H5F)** by Ryan Seddon
+- **[H5F](http://github.com/ryanseddon/H5F)** by Ryan Seddon (deprecated, use [hyperform](https://github.com/hyperform/hyperform) instead)
 - **[webforms2](https://github.com/westonruter/webforms2)** by Weston Ruter
 - **[nwx forms](https://github.com/dperini/nwxforms)** ([demo](http://dl.dropbox.com/u/598365/html5forms/html5forms.html)) by Diego Perini
 - **[HTML5 Form Shim](https://github.com/dsheiko/HTML5-Form-Shim)** by Dmitry Sheiko
