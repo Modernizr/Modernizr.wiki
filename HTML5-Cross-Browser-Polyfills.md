@@ -844,10 +844,10 @@ _Fake workers are useful for unit testing or for fallback behavior on non-suppor
 
 - **[Mozilla Shumway](https://github.com/mozilla/shumway)**
   - Flash VM and runtime written in JavaScript.
-- **[Google Swiffy](http://swiffy.googlelabs.com)**
-  - Webapp converts SWF to HTML+JS. Supports subset of SWF 8 and ActionScript 2.0, and webkit-only output.
 - **[Gordon](https://github.com/tobeytailor/gordon/wiki/)**
   - Javascript that interprets SWFs live. Plays only SWF1 files completely, as well as most of the SWF2 features.
+- **[Google Swiffy](http://swiffy.googlelabs.com)**
+  - **Deprecated:** See [Link] (https://developers.google.com/swiffy/)
 
 
 
